@@ -12,6 +12,588 @@
   ],
   "questionSets": [
     {
+      "id": "daily_questions_2026_11_29",
+      "label": "Daily Questions - 29 Nov 2026",
+      "shortLabel": "Daily 29 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-29.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-29.json",
+      "isoDate": "2026-11-29",
+      "subjects": [
+        "Polity & Governance",
+        "Economy",
+        "Environment",
+        "Science & Technology",
+        "Society"
+      ],
+      "bundleId": "daily_questions_2026_11_29",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-29"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "environment",
+        "science-technology",
+        "society"
+      ],
+      "topicIds": [
+        "polity/constitution-amendment-procedure-art-334a",
+        "economy/crr-daily-maintenance",
+        "environment/kennedy-judgment-fdst-otfd",
+        "science-technology/tiangong-shenzhou-24",
+        "society/population-policy-and-panchayat-disqualification",
+        "polity/article-82-freeze-history",
+        "environment/otfd-definition"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_28",
+      "label": "Daily Questions - 28 Nov 2026",
+      "shortLabel": "Daily 28 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-28.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-28.json",
+      "isoDate": "2026-11-28",
+      "subjects": [
+        "International Relations",
+        "Polity & Governance",
+        "Environment",
+        "Internal Security",
+        "Science & Technology"
+      ],
+      "bundleId": "daily_questions_2026_11_28",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-28"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "polity",
+        "environment",
+        "internal-security",
+        "science-technology"
+      ],
+      "topicIds": [
+        "international-relations/iora-council-of-ministers-mahasagar",
+        "polity/validating-acts-pension-and-regularised-service",
+        "environment/access-and-benefit-sharing-nba",
+        "internal-security/project-17a-naval-shipbuilding",
+        "science-technology/itu-plenipotentiary-conference",
+        "environment/cbd-nagoya-protocol",
+        "polity/validation-of-laws-judicial-review"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_27",
+      "label": "Daily Questions - 27 Nov 2026",
+      "shortLabel": "Daily 27 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-27.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-27.json",
+      "isoDate": "2026-11-27",
+      "subjects": [
+        "International Relations",
+        "Economy",
+        "Internal Security",
+        "Agriculture",
+        "Art & Culture",
+        "Polity & Governance"
+      ],
+      "bundleId": "daily_questions_2026_11_27",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-27"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "economy",
+        "internal-security",
+        "agriculture",
+        "culture",
+        "polity"
+      ],
+      "topicIds": [
+        "international-relations/us-section-301-excess-capacity-tariffs",
+        "economy/ibc-committee-of-creditors",
+        "internal-security/lwe-trends-and-government-claims",
+        "agriculture/white-revolution-2-0-milk-production",
+        "culture/kashi-tamil-sangamam-thirukkural",
+        "polity/97th-amendment-art-43b",
+        "internal-security/salwa-judum-judgment"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_26",
+      "label": "Daily Questions - 26 Nov 2026",
+      "shortLabel": "Daily 26 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 6,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-26.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-26.json",
+      "isoDate": "2026-11-26",
+      "subjects": [
+        "International Relations",
+        "Economy",
+        "Polity & Governance",
+        "Science & Technology"
+      ],
+      "bundleId": "daily_questions_2026_11_26",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-26"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "economy",
+        "polity",
+        "science-technology"
+      ],
+      "topicIds": [
+        "international-relations/india-japan-2-2-dialogue",
+        "economy/forex-reserve-management-report",
+        "polity/gram-sabha-consent-in-scheduled-areas",
+        "science-technology/antivenom-and-the-big-four-snakes",
+        "polity/fifth-and-sixth-schedules",
+        "international-relations/1950-treaty-and-defence-cooperation"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_25",
+      "label": "Daily Questions - 25 Nov 2026",
+      "shortLabel": "Daily 25 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-25.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-25.json",
+      "isoDate": "2026-11-25",
+      "subjects": [
+        "Economy",
+        "Geography",
+        "International Relations",
+        "Environment",
+        "Science & Technology"
+      ],
+      "bundleId": "daily_questions_2026_11_25",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-25"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "geography",
+        "international-relations",
+        "environment",
+        "science-technology"
+      ],
+      "topicIds": [
+        "economy/cie-manufacturing-incentive-scheme",
+        "geography/kamarajar-port-container-terminal",
+        "international-relations/ganga-water-treaty-1996-expiry",
+        "environment/world-landslide-forum-2026",
+        "science-technology/cemp-no-stars",
+        "geography/farakka-barrage",
+        "environment/landslide-institutions"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_24",
+      "label": "Daily Questions - 24 Nov 2026",
+      "shortLabel": "Daily 24 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 6,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-24.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-24.json",
+      "isoDate": "2026-11-24",
+      "subjects": [
+        "International Relations",
+        "Environment",
+        "Polity & Governance",
+        "Economy"
+      ],
+      "bundleId": "daily_questions_2026_11_24",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-24"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "environment",
+        "polity",
+        "economy"
+      ],
+      "topicIds": [
+        "international-relations/new-start-lapse",
+        "environment/small-hydro-power-scheme",
+        "polity/renaming-of-states-article-3",
+        "economy/crude-oil-import-dependence",
+        "polity/articles-1-4",
+        "economy/help-and-oalp"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_23",
+      "label": "Daily Questions - 23 Nov 2026",
+      "shortLabel": "Daily 23 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 6,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-23.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-23.json",
+      "isoDate": "2026-11-23",
+      "subjects": [
+        "International Relations",
+        "Economy",
+        "Society"
+      ],
+      "bundleId": "daily_questions_2026_11_23",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-23"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "economy",
+        "society"
+      ],
+      "topicIds": [
+        "international-relations/icj-gambia-v-myanmar-genocide-judgment",
+        "economy/index-of-core-industries-oct-2026",
+        "society/hpv-vaccination-campaign",
+        "international-relations/india-nepal-2026-visit-outcomes",
+        "international-relations/icj-composition-and-jurisdiction",
+        "economy/base-effect"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_22",
+      "label": "Daily Questions - 22 Nov 2026",
+      "shortLabel": "Daily 22 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-22.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-22.json",
+      "isoDate": "2026-11-22",
+      "subjects": [
+        "Reports & Indices",
+        "Internal Security",
+        "International Relations",
+        "Polity & Governance",
+        "Economy",
+        "Science & Technology"
+      ],
+      "bundleId": "daily_questions_2026_11_22",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-22"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "reports-and-indices",
+        "internal-security",
+        "international-relations",
+        "polity",
+        "economy",
+        "science-technology"
+      ],
+      "topicIds": [
+        "reports-and-indices/ccpi-india-rank-and-category-weights",
+        "internal-security/pralay-quasi-ballistic-missile",
+        "international-relations/india-somalia-foreign-office-consultations",
+        "polity/constitutional-amendment-procedure-summoning-and-prorogation",
+        "economy/urban-metro-projects",
+        "polity/delimitation-and-article-82",
+        "science-technology/igmdp"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_21",
+      "label": "Daily Questions - 21 Nov 2026",
+      "shortLabel": "Daily 21 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-21.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-21.json",
+      "isoDate": "2026-11-21",
+      "subjects": [
+        "Environment",
+        "Economy",
+        "Polity & Governance",
+        "Society",
+        "International Relations",
+        "Geography"
+      ],
+      "bundleId": "daily_questions_2026_11_21",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-21"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "environment",
+        "economy",
+        "polity",
+        "society",
+        "international-relations",
+        "geography"
+      ],
+      "topicIds": [
+        "environment/vgf-scheme-for-grid-scale-energy-storage",
+        "economy/capex-support-for-lithium-and-nickel-processing",
+        "polity/fast-track-special-courts-scheme",
+        "society/labour-codes-layoff-threshold",
+        "international-relations/maritime-chokepoints-and-trade",
+        "geography/strait-of-hormuz",
+        "polity/seventh-schedule-labour-subjects"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_20",
+      "label": "Daily Questions - 20 Nov 2026",
+      "shortLabel": "Daily 20 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-20.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-20.json",
+      "isoDate": "2026-11-20",
+      "subjects": [
+        "Polity & Governance",
+        "Science & Technology",
+        "Geography",
+        "Agriculture",
+        "Society"
+      ],
+      "bundleId": "daily_questions_2026_11_20",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-20"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "science-technology",
+        "geography",
+        "agriculture",
+        "society"
+      ],
+      "topicIds": [
+        "polity/bhakra-beas-power-settlement",
+        "science-technology/gslv-cryogenic-stage-nvs-04",
+        "geography/cyclone-classification-and-naming",
+        "agriculture/international-coconut-community",
+        "society/bonded-labour-release-sop",
+        "science-technology/navic-irnss",
+        "polity/right-against-exploitation-art-23"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_19",
+      "label": "Daily Questions - 19 Nov 2026",
+      "shortLabel": "Daily 19 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 6,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-19.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-19.json",
+      "isoDate": "2026-11-19",
+      "subjects": [
+        "International Relations",
+        "Agriculture",
+        "Polity & Governance"
+      ],
+      "bundleId": "daily_questions_2026_11_19",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-19"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "agriculture",
+        "polity"
+      ],
+      "topicIds": [
+        "international-relations/sco-civilisational-dialogue-forum-2026",
+        "agriculture/third-advance-estimates-2025-26",
+        "polity/form-7-and-sir",
+        "international-relations/jcec-and-trade-targets",
+        "international-relations/sco-institutions",
+        "polity/article-324-election-commission"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_18",
+      "label": "Daily Questions - 18 Nov 2026",
+      "shortLabel": "Daily 18 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-18.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-18.json",
+      "isoDate": "2026-11-18",
+      "subjects": [
+        "International Relations",
+        "Environment",
+        "Economy",
+        "Polity & Governance",
+        "Geography"
+      ],
+      "bundleId": "daily_questions_2026_11_18",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-18"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "environment",
+        "economy",
+        "polity",
+        "geography"
+      ],
+      "topicIds": [
+        "international-relations/quad-leaders-meeting-manila-nov-2026",
+        "environment/solar-capacity-and-manufacturing-gap",
+        "economy/rbi-domestic-money-transfer-directions-2026",
+        "polity/dpdp-act-s-44-3-vs-rti-s-8-1-j",
+        "geography/kutch-earthquake-2001-reconstruction-model",
+        "polity/dm-act-2005-authorities",
+        "polity/right-to-information-and-art-19-1-a"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_17",
+      "label": "Daily Questions - 17 Nov 2026",
+      "shortLabel": "Daily 17 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-17.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-17.json",
+      "isoDate": "2026-11-17",
+      "subjects": [
+        "Economy",
+        "International Relations",
+        "Science & Technology",
+        "Polity & Governance",
+        "Environment"
+      ],
+      "bundleId": "daily_questions_2026_11_17",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-17"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "international-relations",
+        "science-technology",
+        "polity",
+        "environment"
+      ],
+      "topicIds": [
+        "economy/wpi-new-series-base-2022-23-october-2026",
+        "international-relations/23rd-asean-india-summit-eas-manila",
+        "science-technology/gaganyaan-g1-uncrewed-flight",
+        "polity/article-21-compensation-for-wrongful-incarceration",
+        "environment/international-big-cat-alliance-project-tiger-ntca",
+        "polity/public-law-compensation-rudul-sah",
+        "economy/wpi-vs-cpi-coverage"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "daily_questions_2026_11_16",
+      "label": "Daily Questions - 16 Nov 2026",
+      "shortLabel": "Daily 16 Nov",
+      "category": "Daily Questions",
+      "sourceType": "daily",
+      "questionCount": 7,
+      "durationMinutes": 10,
+      "path": "daily/daily_questions/daily_questions_2026-11-16.json",
+      "sourcePath": "daily/daily_questions/daily_questions_2026-11-16.json",
+      "isoDate": "2026-11-16",
+      "subjects": [
+        "Economy",
+        "Science & Technology",
+        "Art & Culture",
+        "Environment",
+        "International Relations",
+        "Polity & Governance",
+        "Geography"
+      ],
+      "bundleId": "daily_questions_2026_11_16",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-16"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "science-technology",
+        "culture",
+        "environment",
+        "international-relations",
+        "polity",
+        "geography"
+      ],
+      "topicIds": [
+        "economy/national-health-accounts-2023-24",
+        "science-technology/in-space-space-economy-fdi-limits",
+        "culture/piprahwa-relics-kapilavastu",
+        "environment/cbdr-rc-cop31-india-statement",
+        "international-relations/india-egypt-economic-ties",
+        "polity/seventh-schedule-health",
+        "geography/suez-canal"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
       "id": "daily_questions_2026_11_15",
       "label": "Daily Questions - 15 Nov 2026",
       "shortLabel": "Daily 15 Nov",
@@ -7527,6 +8109,474 @@
       "provenance": "generated"
     },
     {
+      "id": "pib_questions_2026_11_29",
+      "label": "PIB Questions - 29 Nov 2026",
+      "shortLabel": "PIB 29 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-29.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-29.json",
+      "isoDate": "2026-11-29",
+      "subjects": [
+        "Society",
+        "Art & Culture",
+        "Economy"
+      ],
+      "bundleId": "pib_questions_2026_11_29",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-29"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "society",
+        "culture",
+        "economy"
+      ],
+      "topicIds": [
+        "society/national-overseas-scholarship-st",
+        "culture/kashi-tamil-sangamam-5-0",
+        "economy/nh-projects-for-west-bengal-morth"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_28",
+      "label": "PIB Questions - 28 Nov 2026",
+      "shortLabel": "PIB 28 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-28.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-28.json",
+      "isoDate": "2026-11-28",
+      "subjects": [
+        "Society",
+        "Polity & Governance",
+        "Economy"
+      ],
+      "bundleId": "pib_questions_2026_11_28",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-28"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "society",
+        "polity",
+        "economy"
+      ],
+      "topicIds": [
+        "society/navya-2-0-mwcd-msde",
+        "polity/delimitation-and-constitutional-freeze-on-seats",
+        "economy/psb-asset-quality-slippage-ratio"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_27",
+      "label": "PIB Questions - 27 Nov 2026",
+      "shortLabel": "PIB 27 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-27.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-27.json",
+      "isoDate": "2026-11-27",
+      "subjects": [
+        "Environment",
+        "Society",
+        "Agriculture"
+      ],
+      "bundleId": "pib_questions_2026_11_27",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-27"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "environment",
+        "society",
+        "agriculture"
+      ],
+      "topicIds": [
+        "environment/nba-and-abs-benefit-sharing",
+        "society/prohibition-of-child-marriage-act-2006",
+        "agriculture/advance-estimates-and-msp"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_26",
+      "label": "PIB Questions - 26 Nov 2026",
+      "shortLabel": "PIB 26 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-26.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-26.json",
+      "isoDate": "2026-11-26",
+      "subjects": [
+        "Polity & Governance",
+        "Agriculture",
+        "Environment"
+      ],
+      "bundleId": "pib_questions_2026_11_26",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-26"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "agriculture",
+        "environment"
+      ],
+      "topicIds": [
+        "polity/constitution-day-and-eighth-schedule",
+        "agriculture/national-milk-day",
+        "environment/ivory-trafficking-legal-status-of-elephants"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_25",
+      "label": "PIB Questions - 25 Nov 2026",
+      "shortLabel": "PIB 25 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-25.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-25.json",
+      "isoDate": "2026-11-25",
+      "subjects": [
+        "Economy",
+        "Polity & Governance",
+        "International Relations"
+      ],
+      "bundleId": "pib_questions_2026_11_25",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-25"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "polity",
+        "international-relations"
+      ],
+      "topicIds": [
+        "economy/kamarajar-port-second-container-terminal-dbfot",
+        "polity/samavesh-and-e-anudaan-portals",
+        "international-relations/india-nepal-state-visit-november-2026"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_24",
+      "label": "PIB Questions - 24 Nov 2026",
+      "shortLabel": "PIB 24 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-24.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-24.json",
+      "isoDate": "2026-11-24",
+      "subjects": [
+        "Economy",
+        "Polity & Governance"
+      ],
+      "bundleId": "pib_questions_2026_11_24",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-24"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "polity"
+      ],
+      "topicIds": [
+        "economy/ncs-one-portal-and-occupational-shortage-index",
+        "economy/small-hydro-power",
+        "polity/waqf-management-and-umeed-portal"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_23",
+      "label": "PIB Questions - 23 Nov 2026",
+      "shortLabel": "PIB 23 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-23.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-23.json",
+      "isoDate": "2026-11-23",
+      "subjects": [
+        "Society",
+        "Internal Security",
+        "Science & Technology"
+      ],
+      "bundleId": "pib_questions_2026_11_23",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-23"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "society",
+        "internal-security",
+        "science-technology"
+      ],
+      "topicIds": [
+        "society/hpv-vaccination-campaign",
+        "internal-security/ndrf",
+        "science-technology/bric-and-bioeconomy"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_22",
+      "label": "PIB Questions - 22 Nov 2026",
+      "shortLabel": "PIB 22 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-22.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-22.json",
+      "isoDate": "2026-11-22",
+      "subjects": [
+        "International Relations",
+        "Science & Technology",
+        "Economy"
+      ],
+      "bundleId": "pib_questions_2026_11_22",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-22"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "international-relations",
+        "science-technology",
+        "economy"
+      ],
+      "topicIds": [
+        "international-relations/sco",
+        "science-technology/avian-influenza-vaccine",
+        "economy/base-year-revision-gdp-cpi"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_21",
+      "label": "PIB Questions - 21 Nov 2026",
+      "shortLabel": "PIB 21 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-21.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-21.json",
+      "isoDate": "2026-11-21",
+      "subjects": [
+        "Economy",
+        "Polity & Governance"
+      ],
+      "bundleId": "pib_questions_2026_11_21",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-21"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "polity"
+      ],
+      "topicIds": [
+        "economy/pm-svanidhi",
+        "polity/svamitva-scheme",
+        "economy/epfo-cbt-and-labour-codes"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_20",
+      "label": "PIB Questions - 20 Nov 2026",
+      "shortLabel": "PIB 20 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-20.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-20.json",
+      "isoDate": "2026-11-20",
+      "subjects": [
+        "Internal Security",
+        "Art & Culture"
+      ],
+      "bundleId": "pib_questions_2026_11_20",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-20"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "internal-security",
+        "culture"
+      ],
+      "topicIds": [
+        "internal-security/barak-point-defence-missile-system-upgrade",
+        "culture/culture-ministry-ai-search-platform",
+        "internal-security/nia-anti-terror-conference"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_19",
+      "label": "PIB Questions - 19 Nov 2026",
+      "shortLabel": "PIB 19 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-19.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-19.json",
+      "isoDate": "2026-11-19",
+      "subjects": [
+        "Economy",
+        "Environment",
+        "Society"
+      ],
+      "bundleId": "pib_questions_2026_11_19",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-19"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "environment",
+        "society"
+      ],
+      "topicIds": [
+        "economy/solar-energy-schemes-pm-kusum-solar-parks",
+        "environment/paris-agreement-climate-finance-cop31",
+        "society/naturopathy-day-ayush"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_18",
+      "label": "PIB Questions - 18 Nov 2026",
+      "shortLabel": "PIB 18 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-18.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-18.json",
+      "isoDate": "2026-11-18",
+      "subjects": [
+        "Polity & Governance",
+        "Economy",
+        "Society"
+      ],
+      "bundleId": "pib_questions_2026_11_18",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-18"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "society"
+      ],
+      "topicIds": [
+        "polity/dpdp-act-consent-managers",
+        "economy/cgfmu-pm-mudra-yojana",
+        "society/forest-rights-act-2006"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_17",
+      "label": "PIB Questions - 17 Nov 2026",
+      "shortLabel": "PIB 17 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-17.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-17.json",
+      "isoDate": "2026-11-17",
+      "subjects": [
+        "Economy",
+        "Science & Technology",
+        "Polity & Governance"
+      ],
+      "bundleId": "pib_questions_2026_11_17",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-17"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "science-technology",
+        "polity"
+      ],
+      "topicIds": [
+        "economy/india-mining-week-2026",
+        "science-technology/genome-editing-coe-icar-iihr",
+        "polity/national-sports-board"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "pib_questions_2026_11_16",
+      "label": "PIB Questions - 16 Nov 2026",
+      "shortLabel": "PIB 16 Nov",
+      "category": "PIB Questions",
+      "sourceType": "pib",
+      "questionCount": 3,
+      "durationMinutes": 10,
+      "path": "generated_data/pib_questions/2026-11-16.json",
+      "sourcePath": "generated_data/pib_questions/2026-11-16.json",
+      "isoDate": "2026-11-16",
+      "subjects": [
+        "Society",
+        "Science & Technology"
+      ],
+      "bundleId": "pib_questions_2026_11_16",
+      "relatedNoteIds": [
+        "daily-daily-pib-pib-2026-11-16"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "society",
+        "science-technology"
+      ],
+      "topicIds": [
+        "society/national-health-accounts-2023-24",
+        "science-technology/in-space-and-the-space-economy",
+        "society/pmjvm-and-van-dhan-vikas-kendras"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
       "id": "pib_questions_2026_11_15",
       "label": "PIB Questions - 15 Nov 2026",
       "shortLabel": "PIB 15 Nov",
@@ -13114,6 +14164,170 @@
       "provenance": "generated"
     },
     {
+      "id": "weekly_quiz_2026_11_29",
+      "label": "Weekly Recall Quiz - 29 Nov 2026",
+      "shortLabel": "Weekly Quiz 29 Nov",
+      "category": "Weekly Quiz",
+      "sourceType": "weekly-quiz",
+      "questionCount": 15,
+      "durationMinutes": 25,
+      "path": "weekly/weekly_quiz/weekly_questions_2026-11-29.json",
+      "sourcePath": "weekly/weekly_quiz/weekly_questions_2026-11-29.json",
+      "isoDate": "2026-11-29",
+      "subjects": [
+        "Polity & Governance",
+        "Economy",
+        "Modern History",
+        "Environment",
+        "International Relations",
+        "Art & Culture"
+      ],
+      "bundleId": "weekly_quiz_2026_11_29",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "history",
+        "environment",
+        "international-relations",
+        "culture"
+      ],
+      "topicIds": [
+        "polity/governor-7th-am-two-states-oath-by-hc-cj-no-pardon-of-death-sentence-art-161-art-200-reservation",
+        "polity/legislative-council-art-169-creation-max-one-third-min-40-1-12-graduates-14-day-money-bill-delay",
+        "polity/high-court-art-226-wider-than-32-retirement-62-art-231-common-hc-art-224a-retired-judges",
+        "polity/art-3-renaming-presidential-recommendation-state-views-non-binding-art-4-simple-majority-paschim-banga",
+        "economy/tendulkar-21-9-vs-rangarajan-29-5-2011-12-niti-mpi-on-nfhs-world-bank-3-00-at-2021-ppp",
+        "economy/wto-aoa-boxes-green-not-reducible-de-minimis-10-blue-production-limiting-peace-clause-bali-2013",
+        "economy/cie-scheme-sales-linked-incentive-nov-2026-crude-import-dependence-88-7-core-index-by-oea-dpiit",
+        "history/ncm-calcutta-1920-lajpat-rai-nagpur-ratification-no-changers-vs-swarajists-bardoli-1922",
+        "history/chronology-nehru-report-1928-lahore-1929-gandhi-irwin-1931-poona-pact-1932",
+        "history/cdm-regional-leaders-vedaranyam-rajagopalachari-peshawar-ghaffar-khan-dharasana-naidu-payyanur-kelappan",
+        "environment/caqm-statutory-2021-act-ncap-a-scheme-national-aqi-eight-pollutants-incl-nh3-and-pb",
+        "environment/ccpi-publishers-and-india-28th-loss-and-damage-fund-at-cop28-ncqg-300-bn-by-2035",
+        "international-relations/icj-gambia-v-myanmar-2026-first-state-genocide-finding-genocide-convention-no-appeal-india-not-in-1951-refugee-convention",
+        "international-relations/iora-secretariat-ebene-mauritius-non-member-saarc-states-mahasagar-widens-sagar",
+        "culture/provincial-architecture-gol-gumbaz-bijapur-atala-masjid-jaunpur-adina-mosque-pandua-jahaz-mahal-mandu"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "weekly_quiz_2026_11_27",
+      "label": "Weekly Recall Quiz - 27 Nov 2026",
+      "shortLabel": "Weekly Quiz 27 Nov",
+      "category": "Weekly Quiz",
+      "sourceType": "weekly-quiz",
+      "questionCount": 20,
+      "durationMinutes": 30,
+      "path": "generated_data/weekly_quiz_questions/2026-11-27.json",
+      "sourcePath": "weekly/weekly_quiz/Recall_Quiz_2026-11-27.md",
+      "isoDate": "2026-11-27",
+      "subjects": [
+        "Current Affairs",
+        "Static"
+      ],
+      "bundleId": "weekly_quiz_2026_11_27",
+      "relatedNoteIds": [
+        "weekly-weekly-quiz-recall-quiz-2026-11-27"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "current-affairs",
+        "static"
+      ],
+      "topicIds": [
+        "current-affairs/weekly-recall-quiz",
+        "static/weekly-recall-quiz"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "weekly_quiz_2026_11_22",
+      "label": "Weekly Recall Quiz - 22 Nov 2026",
+      "shortLabel": "Weekly Quiz 22 Nov",
+      "category": "Weekly Quiz",
+      "sourceType": "weekly-quiz",
+      "questionCount": 15,
+      "durationMinutes": 25,
+      "path": "weekly/weekly_quiz/weekly_questions_2026-11-22.json",
+      "sourcePath": "weekly/weekly_quiz/weekly_questions_2026-11-22.json",
+      "isoDate": "2026-11-22",
+      "subjects": [
+        "Economy",
+        "Polity & Governance",
+        "Modern History",
+        "Science & Technology",
+        "International Relations",
+        "Geography",
+        "Reports & Indices"
+      ],
+      "bundleId": "weekly_quiz_2026_11_22",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "economy",
+        "polity",
+        "history",
+        "science-technology",
+        "international-relations",
+        "geography",
+        "reports-and-indices"
+      ],
+      "topicIds": [
+        "economy/wpi-new-series-base-2022-23-oea-dpiit-goods-only-rbi-target-on-cpi",
+        "polity/compensation-for-wrongful-detention-rudul-sah-no-statute-iccpr-art-9-reservation-devilal-gond-2026",
+        "polity/dpdp-act-s-44-3-amends-rti-8-1-j-consent-managers-registered-with-dpb-board-statutory",
+        "polity/pac-15-7-estimates-committee-all-lok-sabha-ministers-barred-copu-and-cag",
+        "polity/sc-jurisdiction-art-131-and-proviso-art-262-2-art-143-advisory-not-binding-bhakra-beas-suit",
+        "economy/msme-composite-criterion-same-thresholds-for-manufacturing-and-services-exports-excluded",
+        "economy/storage-vgf-92-gwh-60-pumped-hydro-40-dcr-bess-lithium-nickel-30-capex-subsidy-ministry-of-mines",
+        "history/pre-congress-associations-east-india-assoc-1866-poona-sarvajanik-sabha-1870-indian-association-1876-madras-mahajan-sabha-1884",
+        "history/surat-1907-rash-behari-ghosh-swadeshi-7-aug-1905-calcutta-1906-swaraj-annulment-1911-under-hardinge",
+        "science-technology/gslv-cryogenic-lox-lh2-hlvm3-gaganyaan-g1-with-vyommitra-pslv-has-no-cryogenic-stage",
+        "science-technology/sdn-1-sdn-2-exemption-2022-genome-edited-rice-2025-geac-under-moefcc",
+        "international-relations/india-nepal-1950-treaty-mahakali-1996-pancheshwar-five-border-states-motihari-amlekhganj-pipeline",
+        "international-relations/sco-belarus-latest-member-rats-tashkent-india-full-member-2017-civilisational-dialogue-forum-delhi-2026",
+        "geography/landforms-by-agent-esker-glacio-fluvial-yardang-wind-hanging-valley-glacial-cirque-glacial",
+        "reports-and-indices/national-health-accounts-2023-24-nhsrc-oope-42-7-ghe-1-43-of-gdp-vs-2-5-target"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "weekly_quiz_2026_11_20",
+      "label": "Weekly Recall Quiz - 20 Nov 2026",
+      "shortLabel": "Weekly Quiz 20 Nov",
+      "category": "Weekly Quiz",
+      "sourceType": "weekly-quiz",
+      "questionCount": 20,
+      "durationMinutes": 30,
+      "path": "generated_data/weekly_quiz_questions/2026-11-20.json",
+      "sourcePath": "weekly/weekly_quiz/Recall_Quiz_2026-11-20.md",
+      "isoDate": "2026-11-20",
+      "subjects": [
+        "Current Affairs",
+        "Environment"
+      ],
+      "bundleId": "weekly_quiz_2026_11_20",
+      "relatedNoteIds": [
+        "weekly-weekly-quiz-recall-quiz-2026-11-20"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "current-affairs",
+        "environment"
+      ],
+      "topicIds": [
+        "current-affairs/weekly-recall-quiz",
+        "environment/weekly-recall-quiz"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
       "id": "weekly_quiz_2026_11_15",
       "label": "Weekly Recall Quiz - 15 Nov 2026",
       "shortLabel": "Weekly Quiz 15 Nov",
@@ -15029,6 +16243,186 @@
         "polity/weekly-recall-quiz"
       ],
       "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "sectional_book-topics_2026_11_29_extra",
+      "label": "Book Topics · Add-on · 2026-11-29",
+      "shortLabel": "Book Topics · 2026-11-29",
+      "category": "Extra Practice",
+      "sourceType": "sectional",
+      "questionCount": 50,
+      "durationMinutes": 80,
+      "path": "generated_data/sectional_questions/book-topics_2026-11-29_chatgpt.json",
+      "sourcePath": "generated_data/sectional_questions/book-topics_2026-11-29_chatgpt.json",
+      "isoDate": "2026-11-29",
+      "variant": "extra-practice",
+      "variantLabel": "Add-on",
+      "isSupplementary": true,
+      "subjects": [
+        "Polity",
+        "Economy",
+        "Modern History",
+        "Environment",
+        "International Relations",
+        "Art & Culture"
+      ],
+      "bundleId": "sectional_book-topics_2026_11_29_extra",
+      "relatedNoteIds": [
+        "weekly-sectional-sectional-book-topics-2026-11-29-chatgpt"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "history",
+        "environment",
+        "international-relations",
+        "culture"
+      ],
+      "topicIds": [
+        "polity/governor-article-159-oath-of-office",
+        "polity/advocate-general-articles-165-and-177",
+        "polity/governor-and-the-state-legislature-arts-168-171-5-104th-amendment-pyq-pattern-2019-stem-type",
+        "polity/state-money-bill-articles-198-199-207",
+        "polity/disqualification-of-mlas-article-192-vs-tenth-schedule",
+        "polity/states-with-legislative-councils",
+        "polity/state-executive-article-map",
+        "polity/high-court-articles-223-and-224",
+        "polity/governor-article-200-provisos-pyq-theme-2025",
+        "polity/legislative-council-article-171-3-electorates",
+        "economy/pm-jan-dhan-yojana-features",
+        "economy/stand-up-india",
+        "economy/shg-bank-linkage-day-nrlm-day-nulm",
+        "economy/inclusive-growth-as-a-plan-objective",
+        "economy/targeting-errors-in-welfare-delivery",
+        "economy/wto-peace-clause-public-stockholding",
+        "economy/neem-coated-urea",
+        "economy/rbi-financial-inclusion-index",
+        "history/karachi-session-1931",
+        "history/regional-spread-of-the-civil-disobedience-movement",
+        "history/swarajists-in-the-legislatures",
+        "history/simon-commission",
+        "history/gandhi-s-eleven-points-1930",
+        "history/chronology-1922-1928",
+        "history/labour-and-the-left-in-the-1920s",
+        "history/debates-after-the-cdm-socialists-inside-the-congress",
+        "history/lahore-session-1929",
+        "environment/biochemical-oxygen-demand",
+        "environment/commission-for-air-quality-management-caqm",
+        "environment/classical-vs-photochemical-smog",
+        "environment/kigali-amendment-to-the-montreal-protocol",
+        "environment/ipcc",
+        "environment/fund-for-responding-to-loss-and-damage",
+        "environment/climate-and-environment-institutions-headquarters",
+        "environment/napcc-missions",
+        "international-relations/channels-of-the-indian-ocean",
+        "international-relations/chinese-built-or-chinese-operated-facilities-in-the-ior",
+        "international-relations/india-s-access-points-in-the-ior",
+        "international-relations/ions-and-ifc-ior",
+        "international-relations/india-china-boundary-western-and-eastern-sectors",
+        "international-relations/kailash-mansarovar-yatra-routes",
+        "international-relations/bilateral-naval-exercises",
+        "culture/modern-architecture-chandigarh",
+        "culture/colonial-buildings-and-architects",
+        "culture/indo-saracenic-style",
+        "culture/hindustani-vocal-forms-and-patrons",
+        "culture/father-of-carnatic-music",
+        "culture/dance-theory-natyashastra-and-abhinaya-darpana",
+        "culture/classical-dance-signature-features",
+        "culture/deccan-indo-islamic-monuments"
+      ],
+      "format": "sectional",
+      "provenance": "generated"
+    },
+    {
+      "id": "sectional_book-topics_2026_11_22_extra",
+      "label": "Book Topics · Add-on · 2026-11-22",
+      "shortLabel": "Book Topics · 2026-11-22",
+      "category": "Extra Practice",
+      "sourceType": "sectional",
+      "questionCount": 50,
+      "durationMinutes": 80,
+      "path": "generated_data/sectional_questions/book-topics_2026-11-22_chatgpt.json",
+      "sourcePath": "generated_data/sectional_questions/book-topics_2026-11-22_chatgpt.json",
+      "isoDate": "2026-11-22",
+      "variant": "extra-practice",
+      "variantLabel": "Add-on",
+      "isSupplementary": true,
+      "subjects": [
+        "Polity",
+        "Economy",
+        "Modern History",
+        "Science & Tech",
+        "International Relations",
+        "Geography"
+      ],
+      "bundleId": "sectional_book-topics_2026_11_22_extra",
+      "relatedNoteIds": [
+        "weekly-sectional-sectional-book-topics-2026-11-22-chatgpt"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "history",
+        "science-and-tech",
+        "international-relations",
+        "geography"
+      ],
+      "topicIds": [
+        "polity/committee-on-government-assurances",
+        "polity/committees-chaired-by-the-speaker",
+        "polity/curative-petition-rupa-ashok-hurra-2002",
+        "polity/articles-127-and-128-ad-hoc-and-retired-judges-pyq-pattern-2021",
+        "polity/contempt-of-court-arts-129-215-and-the-1971-act-pyq-pattern-2022",
+        "polity/continuing-mandamus-vineet-narain",
+        "polity/supreme-court-articles-matching",
+        "polity/doctrines-of-judicial-review-matching",
+        "polity/ninth-schedule-after-i-r-coelho-2007",
+        "polity/removal-of-a-supreme-court-judge-judges-inquiry-act-1968-pyq-pattern-2019",
+        "economy/hdi-components",
+        "economy/gdi-gii-ihdi-and-mpi",
+        "economy/physical-quality-of-life-index-pqli",
+        "economy/kuznets-curve-and-the-environmental-kuznets-curve",
+        "economy/economic-and-industrial-legislation-chronology",
+        "economy/harrod-domar-model-and-icor",
+        "economy/msme-classification-revised-from-1-april-2025-pyq-pattern-2023",
+        "economy/national-manufacturing-policy-2011-and-the-sez-act-2005",
+        "history/indian-association-1876",
+        "history/moderates-and-the-indian-councils-act-1892",
+        "history/swadeshi-national-education-and-samitis-pyq-pattern-2019",
+        "history/swadeshi-outside-bengal-leaders-and-regions",
+        "history/all-india-muslim-league-1906",
+        "history/ghadar-party-associated-revolutionaries-pyq-pattern-2022",
+        "history/revolutionaries-abroad-stuttgart-berlin-kabul",
+        "history/gandhi-in-south-africa-matching",
+        "history/gandhi-s-return-1915",
+        "science-and-tech/escape-velocity",
+        "science-and-tech/pslv-variants-and-poem",
+        "science-and-tech/rocket-propellants-hypergolic-semi-cryogenic",
+        "science-and-tech/synthetic-aperture-radar-sar",
+        "science-and-tech/induced-pluripotent-stem-cells",
+        "science-and-tech/dna-fingerprinting",
+        "science-and-tech/monoclonal-antibodies-hybridoma-technology",
+        "science-and-tech/gm-crops-golden-rice-dmh-11-bt-brinjal",
+        "international-relations/india-nepal-boundary-rivers",
+        "international-relations/kosi-river-and-the-1954-agreement",
+        "international-relations/treaty-of-sugauli-and-the-kali-boundary",
+        "international-relations/gorkha-recruitment-1947-tripartite-agreement",
+        "international-relations/india-russia-far-east-and-the-eastern-maritime-corridor",
+        "international-relations/sco-origins-and-charter",
+        "international-relations/sco-full-members",
+        "geography/karst-depositional-forms",
+        "geography/coastal-depositional-landforms",
+        "geography/estuaries-of-the-narmada-and-tapi",
+        "geography/aeolian-dunes-barchan-seif-longitudinal",
+        "geography/carbonation-and-karst-assertion-reason-pyq-pattern-2024",
+        "geography/endogenic-processes-diastrophism",
+        "geography/fluvial-landforms-incised-meanders-levees-alluvial-fans",
+        "geography/soil-forming-factors-active-vs-passive"
+      ],
+      "format": "sectional",
       "provenance": "generated"
     },
     {
@@ -17379,6 +18773,110 @@
         "polity/composition-of-the-rajya-sabha"
       ],
       "format": "sectional",
+      "provenance": "generated"
+    },
+    {
+      "id": "csat_practice_2026_11_29",
+      "label": "CSAT Practice - 29 Nov 2026",
+      "shortLabel": "CSAT Practice 29 Nov",
+      "category": "CSAT Practice",
+      "sourceType": "csat",
+      "questionCount": 22,
+      "durationMinutes": 35,
+      "path": "generated_data/csat_questions/2026-11-29.json",
+      "sourcePath": "generated_data/csat_questions/2026-11-29.json",
+      "isoDate": "2026-11-29",
+      "paper": "GS Paper II (CSAT)",
+      "marksPerCorrect": 2,
+      "negativeMark": -0.66,
+      "subjects": [
+        "CSAT"
+      ],
+      "bundleId": "csat_practice_2026_11_29",
+      "relatedNoteIds": [
+        "weekly-csat-csat-practice-2026-11-29"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "csat"
+      ],
+      "topicIds": [
+        "csat/main-idea-antibiotics-market-failure-and-incentive-design",
+        "csat/inference-design-of-a-subscription-payment",
+        "csat/assumption-proves-too-much-objection",
+        "csat/central-idea-authenticity-as-purpose-relative",
+        "csat/tone-balanced-analytical-critique",
+        "csat/inference-purposes-can-conflict",
+        "csat/floor-based-arrangement-puzzle",
+        "csat/blood-relations-pointing-statement",
+        "csat/truth-teller-liar-logic",
+        "csat/coding-decoding-progressive-letter-shift",
+        "csat/syllogism-chained-statements",
+        "csat/critical-reasoning-identifying-the-necessary-assumption",
+        "csat/overlapping-sets-exactly-one-mode-trap-union",
+        "csat/overlapping-sets-conditional-percentage-trap-wrong-base",
+        "csat/table-highest-percentage-rise-trap-absolute-rise",
+        "csat/table-pooled-proportion-trap-average-of-percentages",
+        "csat/compassion-within-rules-subordinate-in-personal-crisis",
+        "csat/law-and-order-with-dialogue-protest-over-compensation",
+        "csat/integrity-under-pressure-from-a-superior-backdating",
+        "csat/boats-and-streams-simultaneous-equations-in-reciprocals",
+        "csat/number-theory-remainders-and-cyclicity",
+        "csat/partnership-changing-capital-over-time"
+      ],
+      "format": "drill",
+      "provenance": "generated"
+    },
+    {
+      "id": "csat_practice_2026_11_22",
+      "label": "CSAT Practice - 22 Nov 2026",
+      "shortLabel": "CSAT Practice 22 Nov",
+      "category": "CSAT Practice",
+      "sourceType": "csat",
+      "questionCount": 22,
+      "durationMinutes": 35,
+      "path": "generated_data/csat_questions/2026-11-22.json",
+      "sourcePath": "generated_data/csat_questions/2026-11-22.json",
+      "isoDate": "2026-11-22",
+      "paper": "GS Paper II (CSAT)",
+      "marksPerCorrect": 2,
+      "negativeMark": -0.66,
+      "subjects": [
+        "CSAT"
+      ],
+      "bundleId": "csat_practice_2026_11_22",
+      "relatedNoteIds": [
+        "weekly-csat-csat-practice-2026-11-22"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [
+        "csat"
+      ],
+      "topicIds": [
+        "csat/main-idea-screening-base-rates-and-overdiagnosis",
+        "csat/inference-effect-of-higher-prevalence",
+        "csat/assumption-lead-time-reasoning",
+        "csat/central-idea-moral-luck",
+        "csat/tone-qualified-criticism",
+        "csat/inference-application-to-the-driver-case",
+        "csat/ordering-partial-ranking",
+        "csat/direction-sense-net-displacement",
+        "csat/syllogism-possibility-vs-certainty",
+        "csat/coding-decoding-reverse-then-shift",
+        "csat/conditional-logic-contrapositive-chain",
+        "csat/circular-seating-eight-persons",
+        "csat/pie-share-table-absolute-growth-trap",
+        "csat/pie-share-table-share-fall-vs-absolute-change-trap",
+        "csat/table-nested-percentage-with-average-trap",
+        "csat/table-percentage-greater-than-trap",
+        "csat/whistleblowing-misuse-of-official-vehicle",
+        "csat/rumour-management-communal-tension",
+        "csat/equity-vs-political-pressure-health-camp",
+        "csat/relative-speed-two-trains",
+        "csat/number-theory-inclusion-exclusion",
+        "csat/mensuration-circumscribed-circle"
+      ],
+      "format": "drill",
       "provenance": "generated"
     },
     {
@@ -21327,6 +22825,36 @@
   ],
   "noteDocuments": [
     {
+      "id": "anki-prelims-flashcards-2026-11-29",
+      "cadence": "anki",
+      "title": "Prelims Flashcards",
+      "shortTitle": "Anki - 29 Nov",
+      "date": "2026-11-29",
+      "path": "anki/Prelims_Flashcards_2026-11-29.txt",
+      "bundleId": "anki-prelims-flashcards-2026-11-29",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-29"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "anki-prelims-flashcards-2026-11-22",
+      "cadence": "anki",
+      "title": "Prelims Flashcards",
+      "shortTitle": "Anki - 22 Nov",
+      "date": "2026-11-22",
+      "path": "anki/Prelims_Flashcards_2026-11-22.txt",
+      "bundleId": "anki-prelims-flashcards-2026-11-22",
+      "relatedNoteIds": [
+        "daily-daily-current-affairs-upsc-ca-2026-11-22"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
       "id": "anki-prelims-flashcards-2026-11-15",
       "cadence": "anki",
       "title": "Prelims Flashcards",
@@ -21642,6 +23170,518 @@
       "relatedSetIds": [],
       "subjectIds": [],
       "topicIds": []
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-29",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "29 Nov 2026",
+      "date": "2026-11-29",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-29",
+      "relatedNoteIds": [
+        "anki-prelims-flashcards-2026-11-29"
+      ],
+      "relatedSetIds": [
+        "daily_questions_2026_11_29"
+      ],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "environment",
+        "science-technology",
+        "society"
+      ],
+      "topicIds": [
+        "polity/constitution-amendment-procedure-art-334a",
+        "economy/crr-daily-maintenance",
+        "environment/kennedy-judgment-fdst-otfd",
+        "science-technology/tiangong-shenzhou-24",
+        "society/population-policy-and-panchayat-disqualification",
+        "polity/article-82-freeze-history",
+        "environment/otfd-definition"
+      ],
+      "atlasWeekId": "2026-11-29-library",
+      "atlasFeatureIds": [
+        "2026-11-29-library-china-china",
+        "2026-11-29-library-united-states-of-america-united-states-of-america",
+        "2026-11-29-library-pakistan-pakistan",
+        "2026-11-29-library-india-amravati"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-28",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "28 Nov 2026",
+      "date": "2026-11-28",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-28.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-28",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_28"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "polity",
+        "environment",
+        "internal-security",
+        "science-technology"
+      ],
+      "topicIds": [
+        "international-relations/iora-council-of-ministers-mahasagar",
+        "polity/validating-acts-pension-and-regularised-service",
+        "environment/access-and-benefit-sharing-nba",
+        "internal-security/project-17a-naval-shipbuilding",
+        "science-technology/itu-plenipotentiary-conference",
+        "environment/cbd-nagoya-protocol",
+        "polity/validation-of-laws-judicial-review"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-india-new-delhi",
+        "2026-11-22-library-mauritius-mauritius"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-27",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "27 Nov 2026",
+      "date": "2026-11-27",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-27.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-27",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_27"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "economy",
+        "internal-security",
+        "agriculture",
+        "culture",
+        "polity"
+      ],
+      "topicIds": [
+        "international-relations/us-section-301-excess-capacity-tariffs",
+        "economy/ibc-committee-of-creditors",
+        "internal-security/lwe-trends-and-government-claims",
+        "agriculture/white-revolution-2-0-milk-production",
+        "culture/kashi-tamil-sangamam-thirukkural",
+        "polity/97th-amendment-art-43b",
+        "internal-security/salwa-judum-judgment"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-united-states-of-america-united-states-of-america"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-26",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "26 Nov 2026",
+      "date": "2026-11-26",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-26",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_26"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "economy",
+        "polity",
+        "science-technology"
+      ],
+      "topicIds": [
+        "international-relations/india-japan-2-2-dialogue",
+        "economy/forex-reserve-management-report",
+        "polity/gram-sabha-consent-in-scheduled-areas",
+        "science-technology/antivenom-and-the-big-four-snakes",
+        "polity/fifth-and-sixth-schedules",
+        "international-relations/1950-treaty-and-defence-cooperation"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-united-states-of-america-united-states-of-america",
+        "2026-11-22-library-russia-russia",
+        "2026-11-22-library-australia-australia",
+        "2026-11-22-library-japan-japan"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-25",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "25 Nov 2026",
+      "date": "2026-11-25",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-25",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_25"
+      ],
+      "subjectIds": [
+        "economy",
+        "geography",
+        "international-relations",
+        "environment",
+        "science-technology"
+      ],
+      "topicIds": [
+        "economy/cie-manufacturing-incentive-scheme",
+        "geography/kamarajar-port-container-terminal",
+        "international-relations/ganga-water-treaty-1996-expiry",
+        "environment/world-landslide-forum-2026",
+        "science-technology/cemp-no-stars",
+        "geography/farakka-barrage",
+        "environment/landslide-institutions"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-bangladesh-bangladesh",
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-india-western-ghats-kerala",
+        "2026-11-22-library-india-western-ghats-esa-",
+        "2026-11-22-library-india-faridabad"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-24",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "24 Nov 2026",
+      "date": "2026-11-24",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-24.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-24",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_24"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "environment",
+        "polity",
+        "economy"
+      ],
+      "topicIds": [
+        "international-relations/new-start-lapse",
+        "environment/small-hydro-power-scheme",
+        "polity/renaming-of-states-article-3",
+        "economy/crude-oil-import-dependence",
+        "polity/articles-1-4",
+        "economy/help-and-oalp"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-united-states-of-america-united-states-of-america",
+        "2026-11-22-library-china-china",
+        "2026-11-22-library-russia-russia"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-23",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "23 Nov 2026",
+      "date": "2026-11-23",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-23",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_23"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "economy",
+        "society"
+      ],
+      "topicIds": [
+        "international-relations/icj-gambia-v-myanmar-genocide-judgment",
+        "economy/index-of-core-industries-oct-2026",
+        "society/hpv-vaccination-campaign",
+        "international-relations/india-nepal-2026-visit-outcomes",
+        "international-relations/icj-composition-and-jurisdiction",
+        "economy/base-effect"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-republic-of-serbia-republic-of-serbia",
+        "2026-11-22-library-croatia-croatia",
+        "2026-11-22-library-myanmar-myanmar",
+        "2026-11-22-library-bangladesh-bangladesh",
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-united-states-of-america-united-states-of-america",
+        "2026-11-22-library-canada-canada",
+        "2026-11-22-library-gambia-gambia",
+        "2026-11-22-library-india-new-delhi"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-22",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "22 Nov 2026",
+      "date": "2026-11-22",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-22",
+      "relatedNoteIds": [
+        "anki-prelims-flashcards-2026-11-22"
+      ],
+      "relatedSetIds": [
+        "daily_questions_2026_11_22"
+      ],
+      "subjectIds": [
+        "reports-and-indices",
+        "internal-security",
+        "international-relations",
+        "polity",
+        "economy",
+        "science-technology"
+      ],
+      "topicIds": [
+        "reports-and-indices/ccpi-india-rank-and-category-weights",
+        "internal-security/pralay-quasi-ballistic-missile",
+        "international-relations/india-somalia-foreign-office-consultations",
+        "polity/constitutional-amendment-procedure-summoning-and-prorogation",
+        "economy/urban-metro-projects",
+        "polity/delimitation-and-article-82",
+        "science-technology/igmdp"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-india-hyderabad",
+        "2026-11-22-library-yemen-djibouti-gulf-of-aden-bab-el-mandeb",
+        "2026-11-22-library-somalia-somalia",
+        "2026-11-22-library-denmark-denmark"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-21",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "21 Nov 2026",
+      "date": "2026-11-21",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-21.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-21",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_21"
+      ],
+      "subjectIds": [
+        "environment",
+        "economy",
+        "polity",
+        "society",
+        "international-relations",
+        "geography"
+      ],
+      "topicIds": [
+        "environment/vgf-scheme-for-grid-scale-energy-storage",
+        "economy/capex-support-for-lithium-and-nickel-processing",
+        "polity/fast-track-special-courts-scheme",
+        "society/labour-codes-layoff-threshold",
+        "international-relations/maritime-chokepoints-and-trade",
+        "geography/strait-of-hormuz",
+        "polity/seventh-schedule-labour-subjects"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-iran-oman-uae-strait-of-hormuz",
+        "2026-11-15-library-iran-oman-strait-of-hormuz"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-20",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "20 Nov 2026",
+      "date": "2026-11-20",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-20",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_20"
+      ],
+      "subjectIds": [
+        "polity",
+        "science-technology",
+        "geography",
+        "agriculture",
+        "society"
+      ],
+      "topicIds": [
+        "polity/bhakra-beas-power-settlement",
+        "science-technology/gslv-cryogenic-stage-nvs-04",
+        "geography/cyclone-classification-and-naming",
+        "agriculture/international-coconut-community",
+        "society/bonded-labour-release-sop",
+        "science-technology/navic-irnss",
+        "polity/right-against-exploitation-art-23"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-india-kochi",
+        "2026-11-15-library-kiribati-kiribati",
+        "2026-11-15-library-marshall-islands-marshall-islands",
+        "2026-11-15-library-samoa-samoa"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-19",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "19 Nov 2026",
+      "date": "2026-11-19",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-19",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_19"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "agriculture",
+        "polity"
+      ],
+      "topicIds": [
+        "international-relations/sco-civilisational-dialogue-forum-2026",
+        "agriculture/third-advance-estimates-2025-26",
+        "polity/form-7-and-sir",
+        "international-relations/jcec-and-trade-targets",
+        "international-relations/sco-institutions",
+        "polity/article-324-election-commission"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-uzbekistan-tashkent",
+        "2026-11-15-library-kyrgyzstan-bishkek",
+        "2026-11-15-library-italy-italy",
+        "2026-11-15-library-india-new-delhi"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-18",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "18 Nov 2026",
+      "date": "2026-11-18",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-18.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-18",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_18"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "environment",
+        "economy",
+        "polity",
+        "geography"
+      ],
+      "topicIds": [
+        "international-relations/quad-leaders-meeting-manila-nov-2026",
+        "environment/solar-capacity-and-manufacturing-gap",
+        "economy/rbi-domestic-money-transfer-directions-2026",
+        "polity/dpdp-act-s-44-3-vs-rti-s-8-1-j",
+        "geography/kutch-earthquake-2001-reconstruction-model",
+        "polity/dm-act-2005-authorities",
+        "polity/right-to-information-and-art-19-1-a"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-united-states-of-america-united-states-of-america"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-17",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "17 Nov 2026",
+      "date": "2026-11-17",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-17.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-17",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_17"
+      ],
+      "subjectIds": [
+        "economy",
+        "international-relations",
+        "science-technology",
+        "polity",
+        "environment"
+      ],
+      "topicIds": [
+        "economy/wpi-new-series-base-2022-23-october-2026",
+        "international-relations/23rd-asean-india-summit-eas-manila",
+        "science-technology/gaganyaan-g1-uncrewed-flight",
+        "polity/article-21-compensation-for-wrongful-incarceration",
+        "environment/international-big-cat-alliance-project-tiger-ntca",
+        "polity/public-law-compensation-rudul-sah",
+        "economy/wpi-vs-cpi-coverage"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-india-sriharikota",
+        "2026-11-15-library-philippines-philippines"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-current-affairs-upsc-ca-2026-11-16",
+      "cadence": "daily",
+      "title": "UPSC Daily CA Briefing",
+      "shortTitle": "16 Nov 2026",
+      "date": "2026-11-16",
+      "path": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+      "bundleId": "daily-daily-current-affairs-upsc-ca-2026-11-16",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "daily_questions_2026_11_16"
+      ],
+      "subjectIds": [
+        "economy",
+        "science-technology",
+        "culture",
+        "environment",
+        "international-relations",
+        "polity",
+        "geography"
+      ],
+      "topicIds": [
+        "economy/national-health-accounts-2023-24",
+        "science-technology/in-space-space-economy-fdi-limits",
+        "culture/piprahwa-relics-kapilavastu",
+        "environment/cbdr-rc-cop31-india-statement",
+        "international-relations/india-egypt-economic-ties",
+        "polity/seventh-schedule-health",
+        "geography/suez-canal"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-india-sarnath",
+        "2026-11-15-library-united-states-of-america-united-states-of-america",
+        "2026-11-15-library-egypt-egypt",
+        "2026-11-15-library-india-namsai"
+      ],
+      "mapStatus": "ready"
     },
     {
       "id": "daily-daily-current-affairs-upsc-ca-2026-11-15",
@@ -27184,6 +29224,32 @@
       ]
     },
     {
+      "id": "weekly-editorials-editorials-mains-2026-11-26",
+      "cadence": "editorials",
+      "title": "Editorials to Mains",
+      "shortTitle": "Mains - 26 Nov",
+      "date": "2026-11-26",
+      "path": "weekly/Editorials/Editorials_Mains_2026-11-26.md",
+      "bundleId": "weekly-editorials-editorials-mains-2026-11-26",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "weekly-editorials-editorials-mains-2026-11-19",
+      "cadence": "editorials",
+      "title": "Editorials to Mains",
+      "shortTitle": "Mains - 19 Nov",
+      "date": "2026-11-19",
+      "path": "weekly/Editorials/Editorials_Mains_2026-11-19.md",
+      "bundleId": "weekly-editorials-editorials-mains-2026-11-19",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
       "id": "weekly-editorials-editorials-mains-2026-11-12",
       "cadence": "editorials",
       "title": "Editorials to Mains",
@@ -27451,6 +29517,32 @@
       "date": "2026-06-11",
       "path": "weekly/Editorials/Editorials_Mains_2026-06-11.md",
       "bundleId": "weekly-editorials-editorials-mains-2026-06-11",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "weekly-essays-essay-2026-11-28",
+      "cadence": "essay",
+      "title": "Model Essay",
+      "shortTitle": "Essay - 28 Nov",
+      "date": "2026-11-28",
+      "path": "weekly/Essays/Essay_2026-11-28.md",
+      "bundleId": "weekly-essays-essay-2026-11-28",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "weekly-essays-essay-2026-11-21",
+      "cadence": "essay",
+      "title": "Model Essay",
+      "shortTitle": "Essay - 21 Nov",
+      "date": "2026-11-21",
+      "path": "weekly/Essays/Essay_2026-11-21.md",
+      "bundleId": "weekly-essays-essay-2026-11-21",
       "relatedNoteIds": [],
       "relatedSetIds": [],
       "subjectIds": [],
@@ -27854,6 +29946,175 @@
       "date": "",
       "path": "reference/Fodder_Bank.md",
       "bundleId": "reference-fodder-bank",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-29",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 29 Nov",
+      "date": "2026-11-29",
+      "path": "daily/daily_mains/GS_Mains_2026-11-29.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-29",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-28",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 28 Nov",
+      "date": "2026-11-28",
+      "path": "daily/daily_mains/GS_Mains_2026-11-28.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-28",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-27",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 27 Nov",
+      "date": "2026-11-27",
+      "path": "daily/daily_mains/GS_Mains_2026-11-27.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-27",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-26",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 26 Nov",
+      "date": "2026-11-26",
+      "path": "daily/daily_mains/GS_Mains_2026-11-26.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-26",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-25",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 25 Nov",
+      "date": "2026-11-25",
+      "path": "daily/daily_mains/GS_Mains_2026-11-25.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-25",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-24",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 24 Nov",
+      "date": "2026-11-24",
+      "path": "daily/daily_mains/GS_Mains_2026-11-24.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-24",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-23",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 23 Nov",
+      "date": "2026-11-23",
+      "path": "daily/daily_mains/GS_Mains_2026-11-23.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-23",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-22",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 22 Nov",
+      "date": "2026-11-22",
+      "path": "daily/daily_mains/GS_Mains_2026-11-22.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-22",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-21",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 21 Nov",
+      "date": "2026-11-21",
+      "path": "daily/daily_mains/GS_Mains_2026-11-21.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-21",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-19",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 19 Nov",
+      "date": "2026-11-19",
+      "path": "daily/daily_mains/GS_Mains_2026-11-19.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-19",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-18",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 18 Nov",
+      "date": "2026-11-18",
+      "path": "daily/daily_mains/GS_Mains_2026-11-18.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-18",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-17",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 17 Nov",
+      "date": "2026-11-17",
+      "path": "daily/daily_mains/GS_Mains_2026-11-17.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-17",
+      "relatedNoteIds": [],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "daily-daily-mains-gs-mains-2026-11-16",
+      "cadence": "mains",
+      "title": "GS Mains Answer Practice",
+      "shortTitle": "Mains - 16 Nov",
+      "date": "2026-11-16",
+      "path": "daily/daily_mains/GS_Mains_2026-11-16.md",
+      "bundleId": "daily-daily-mains-gs-mains-2026-11-16",
       "relatedNoteIds": [],
       "relatedSetIds": [],
       "subjectIds": [],
@@ -29145,6 +31406,426 @@
       "relatedSetIds": [],
       "subjectIds": [],
       "topicIds": []
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-29",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 29 Nov",
+      "date": "2026-11-29",
+      "path": "daily/daily_pib/PIB_2026-11-29.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-29",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_29"
+      ],
+      "subjectIds": [
+        "society",
+        "culture",
+        "economy"
+      ],
+      "topicIds": [
+        "society/national-overseas-scholarship-st",
+        "culture/kashi-tamil-sangamam-5-0",
+        "economy/nh-projects-for-west-bengal-morth"
+      ],
+      "atlasWeekId": "2026-11-29-library",
+      "atlasFeatureIds": [
+        "2026-11-29-library-united-states-of-america-united-states-of-america",
+        "2026-11-29-library-india-prayagraj-sangam",
+        "2026-11-29-library-united-arab-emirates-united-arab-emirates",
+        "2026-11-29-library-united-kingdom-united-kingdom",
+        "2026-11-29-library-bangladesh-bangladesh",
+        "2026-11-29-library-india-varanasi"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-28",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 28 Nov",
+      "date": "2026-11-28",
+      "path": "daily/daily_pib/PIB_2026-11-28.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-28",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_28"
+      ],
+      "subjectIds": [
+        "society",
+        "polity",
+        "economy"
+      ],
+      "topicIds": [
+        "society/navya-2-0-mwcd-msde",
+        "polity/delimitation-and-constitutional-freeze-on-seats",
+        "economy/psb-asset-quality-slippage-ratio"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-india-new-delhi",
+        "2026-11-22-library-united-arab-emirates-united-arab-emirates"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-27",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 27 Nov",
+      "date": "2026-11-27",
+      "path": "daily/daily_pib/PIB_2026-11-27.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-27",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_27"
+      ],
+      "subjectIds": [
+        "environment",
+        "society",
+        "agriculture"
+      ],
+      "topicIds": [
+        "environment/nba-and-abs-benefit-sharing",
+        "society/prohibition-of-child-marriage-act-2006",
+        "agriculture/advance-estimates-and-msp"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-india-lucknow"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-26",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 26 Nov",
+      "date": "2026-11-26",
+      "path": "daily/daily_pib/PIB_2026-11-26.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-26",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_26"
+      ],
+      "subjectIds": [
+        "polity",
+        "agriculture",
+        "environment"
+      ],
+      "topicIds": [
+        "polity/constitution-day-and-eighth-schedule",
+        "agriculture/national-milk-day",
+        "environment/ivory-trafficking-legal-status-of-elephants"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-india-patna"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-25",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 25 Nov",
+      "date": "2026-11-25",
+      "path": "daily/daily_pib/PIB_2026-11-25.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-25",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_25"
+      ],
+      "subjectIds": [
+        "economy",
+        "polity",
+        "international-relations"
+      ],
+      "topicIds": [
+        "economy/kamarajar-port-second-container-terminal-dbfot",
+        "polity/samavesh-and-e-anudaan-portals",
+        "international-relations/india-nepal-state-visit-november-2026"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-india-new-delhi",
+        "2026-11-22-library-singapore-singapore",
+        "2026-11-22-library-india-puducherry"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-24",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 24 Nov",
+      "date": "2026-11-24",
+      "path": "daily/daily_pib/PIB_2026-11-24.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-24",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_24"
+      ],
+      "subjectIds": [
+        "economy",
+        "polity"
+      ],
+      "topicIds": [
+        "economy/ncs-one-portal-and-occupational-shortage-index",
+        "economy/small-hydro-power",
+        "polity/waqf-management-and-umeed-portal"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-india-hyderabad",
+        "2026-11-22-library-nepal-nepal",
+        "2026-11-22-library-united-states-of-america-united-states-of-america",
+        "2026-11-22-library-canada-canada",
+        "2026-11-22-library-india-gandhinagar",
+        "2026-11-22-library-india-srinagar"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-23",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 23 Nov",
+      "date": "2026-11-23",
+      "path": "daily/daily_pib/PIB_2026-11-23.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-23",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_23"
+      ],
+      "subjectIds": [
+        "society",
+        "internal-security",
+        "science-technology"
+      ],
+      "topicIds": [
+        "society/hpv-vaccination-campaign",
+        "internal-security/ndrf",
+        "science-technology/bric-and-bioeconomy"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-united-states-of-america-united-states-of-america",
+        "2026-11-22-library-canada-canada",
+        "2026-11-22-library-india-new-delhi",
+        "2026-11-22-library-china-china"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-22",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 22 Nov",
+      "date": "2026-11-22",
+      "path": "daily/daily_pib/PIB_2026-11-22.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-22",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_22"
+      ],
+      "subjectIds": [
+        "international-relations",
+        "science-technology",
+        "economy"
+      ],
+      "topicIds": [
+        "international-relations/sco",
+        "science-technology/avian-influenza-vaccine",
+        "economy/base-year-revision-gdp-cpi"
+      ],
+      "atlasWeekId": "2026-11-22-library",
+      "atlasFeatureIds": [
+        "2026-11-22-library-india-new-delhi",
+        "2026-11-22-library-italy-italy",
+        "2026-11-22-library-botswana-botswana",
+        "2026-11-22-library-ghana-ghana",
+        "2026-11-22-library-pakistan-pakistan",
+        "2026-11-22-library-india-bhopal",
+        "2026-11-22-library-india-mumbai"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-21",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 21 Nov",
+      "date": "2026-11-21",
+      "path": "daily/daily_pib/PIB_2026-11-21.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-21",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_21"
+      ],
+      "subjectIds": [
+        "economy",
+        "polity"
+      ],
+      "topicIds": [
+        "economy/pm-svanidhi",
+        "polity/svamitva-scheme",
+        "economy/epfo-cbt-and-labour-codes"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-india-bharat-mandapam-delhi"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-20",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 20 Nov",
+      "date": "2026-11-20",
+      "path": "daily/daily_pib/PIB_2026-11-20.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-20",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_20"
+      ],
+      "subjectIds": [
+        "internal-security",
+        "culture"
+      ],
+      "topicIds": [
+        "internal-security/barak-point-defence-missile-system-upgrade",
+        "culture/culture-ministry-ai-search-platform",
+        "internal-security/nia-anti-terror-conference"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-india-new-delhi",
+        "2026-11-15-library-israel-israel",
+        "2026-11-15-library-japan-japan"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-19",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 19 Nov",
+      "date": "2026-11-19",
+      "path": "daily/daily_pib/PIB_2026-11-19.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-19",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_19"
+      ],
+      "subjectIds": [
+        "economy",
+        "environment",
+        "society"
+      ],
+      "topicIds": [
+        "economy/solar-energy-schemes-pm-kusum-solar-parks",
+        "environment/paris-agreement-climate-finance-cop31",
+        "society/naturopathy-day-ayush"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-united-arab-emirates-united-arab-emirates"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-18",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 18 Nov",
+      "date": "2026-11-18",
+      "path": "daily/daily_pib/PIB_2026-11-18.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-18",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_18"
+      ],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "society"
+      ],
+      "topicIds": [
+        "polity/dpdp-act-consent-managers",
+        "economy/cgfmu-pm-mudra-yojana",
+        "society/forest-rights-act-2006"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-united-states-of-america-united-states-of-america",
+        "2026-11-15-library-myanmar-myanmar",
+        "2026-11-15-library-india-visakhapatnam"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-17",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 17 Nov",
+      "date": "2026-11-17",
+      "path": "daily/daily_pib/PIB_2026-11-17.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-17",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_17"
+      ],
+      "subjectIds": [
+        "economy",
+        "science-technology",
+        "polity"
+      ],
+      "topicIds": [
+        "economy/india-mining-week-2026",
+        "science-technology/genome-editing-coe-icar-iihr",
+        "polity/national-sports-board"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-india-new-delhi",
+        "2026-11-15-library-oman-oman",
+        "2026-11-15-library-united-arab-emirates-united-arab-emirates",
+        "2026-11-15-library-india-visakhapatnam"
+      ],
+      "mapStatus": "ready"
+    },
+    {
+      "id": "daily-daily-pib-pib-2026-11-16",
+      "cadence": "pib",
+      "title": "Daily PIB Briefing",
+      "shortTitle": "PIB - 16 Nov",
+      "date": "2026-11-16",
+      "path": "daily/daily_pib/PIB_2026-11-16.md",
+      "bundleId": "daily-daily-pib-pib-2026-11-16",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "pib_questions_2026_11_16"
+      ],
+      "subjectIds": [
+        "society",
+        "science-technology"
+      ],
+      "topicIds": [
+        "society/national-health-accounts-2023-24",
+        "science-technology/in-space-and-the-space-economy",
+        "society/pmjvm-and-van-dhan-vikas-kendras"
+      ],
+      "atlasWeekId": "2026-11-15-library",
+      "atlasFeatureIds": [
+        "2026-11-15-library-united-states-of-america-united-states-of-america",
+        "2026-11-15-library-india-bharat-mandapam-delhi"
+      ],
+      "mapStatus": "ready"
     },
     {
       "id": "daily-daily-pib-pib-2026-11-15",
@@ -33883,6 +36564,162 @@
       "topicIds": []
     },
     {
+      "id": "weekly-sectional-sectional-book-topics-2026-11-29-chatgpt",
+      "cadence": "sectional",
+      "title": "Weekly Book Topics 50Q Companion",
+      "shortTitle": "Book Topics - 29 Nov",
+      "date": "2026-11-29",
+      "path": "weekly/Sectional/Sectional_book-topics_2026-11-29_chatgpt.md",
+      "variant": "supplementary",
+      "variantLabel": "Companion",
+      "isSupplementary": true,
+      "bundleId": "weekly-sectional-sectional-book-topics-2026-11-29-chatgpt",
+      "relatedNoteIds": [
+        "weekly-sunday-sunday-sweep-2026-11-29"
+      ],
+      "relatedSetIds": [
+        "sectional_book-topics_2026_11_29_extra"
+      ],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "history",
+        "environment",
+        "international-relations",
+        "culture"
+      ],
+      "topicIds": [
+        "polity/governor-article-159-oath-of-office",
+        "polity/advocate-general-articles-165-and-177",
+        "polity/governor-and-the-state-legislature-arts-168-171-5-104th-amendment-pyq-pattern-2019-stem-type",
+        "polity/state-money-bill-articles-198-199-207",
+        "polity/disqualification-of-mlas-article-192-vs-tenth-schedule",
+        "polity/states-with-legislative-councils",
+        "polity/state-executive-article-map",
+        "polity/high-court-articles-223-and-224",
+        "polity/governor-article-200-provisos-pyq-theme-2025",
+        "polity/legislative-council-article-171-3-electorates",
+        "economy/pm-jan-dhan-yojana-features",
+        "economy/stand-up-india",
+        "economy/shg-bank-linkage-day-nrlm-day-nulm",
+        "economy/inclusive-growth-as-a-plan-objective",
+        "economy/targeting-errors-in-welfare-delivery",
+        "economy/wto-peace-clause-public-stockholding",
+        "economy/neem-coated-urea",
+        "economy/rbi-financial-inclusion-index",
+        "history/karachi-session-1931",
+        "history/regional-spread-of-the-civil-disobedience-movement",
+        "history/swarajists-in-the-legislatures",
+        "history/simon-commission",
+        "history/gandhi-s-eleven-points-1930",
+        "history/chronology-1922-1928",
+        "history/labour-and-the-left-in-the-1920s",
+        "history/debates-after-the-cdm-socialists-inside-the-congress",
+        "history/lahore-session-1929",
+        "environment/biochemical-oxygen-demand",
+        "environment/commission-for-air-quality-management-caqm",
+        "environment/classical-vs-photochemical-smog",
+        "environment/kigali-amendment-to-the-montreal-protocol",
+        "environment/ipcc",
+        "environment/fund-for-responding-to-loss-and-damage",
+        "environment/climate-and-environment-institutions-headquarters",
+        "environment/napcc-missions",
+        "international-relations/channels-of-the-indian-ocean",
+        "international-relations/chinese-built-or-chinese-operated-facilities-in-the-ior",
+        "international-relations/india-s-access-points-in-the-ior",
+        "international-relations/ions-and-ifc-ior",
+        "international-relations/india-china-boundary-western-and-eastern-sectors",
+        "international-relations/kailash-mansarovar-yatra-routes",
+        "international-relations/bilateral-naval-exercises",
+        "culture/modern-architecture-chandigarh",
+        "culture/colonial-buildings-and-architects",
+        "culture/indo-saracenic-style",
+        "culture/hindustani-vocal-forms-and-patrons",
+        "culture/father-of-carnatic-music",
+        "culture/dance-theory-natyashastra-and-abhinaya-darpana",
+        "culture/classical-dance-signature-features",
+        "culture/deccan-indo-islamic-monuments"
+      ]
+    },
+    {
+      "id": "weekly-sectional-sectional-book-topics-2026-11-22-chatgpt",
+      "cadence": "sectional",
+      "title": "Weekly Book Topics 50Q Companion",
+      "shortTitle": "Book Topics - 22 Nov",
+      "date": "2026-11-22",
+      "path": "weekly/Sectional/Sectional_book-topics_2026-11-22_chatgpt.md",
+      "variant": "supplementary",
+      "variantLabel": "Companion",
+      "isSupplementary": true,
+      "bundleId": "weekly-sectional-sectional-book-topics-2026-11-22-chatgpt",
+      "relatedNoteIds": [
+        "weekly-sunday-sunday-sweep-2026-11-22"
+      ],
+      "relatedSetIds": [
+        "sectional_book-topics_2026_11_22_extra"
+      ],
+      "subjectIds": [
+        "polity",
+        "economy",
+        "history",
+        "science-and-tech",
+        "international-relations",
+        "geography"
+      ],
+      "topicIds": [
+        "polity/committee-on-government-assurances",
+        "polity/committees-chaired-by-the-speaker",
+        "polity/curative-petition-rupa-ashok-hurra-2002",
+        "polity/articles-127-and-128-ad-hoc-and-retired-judges-pyq-pattern-2021",
+        "polity/contempt-of-court-arts-129-215-and-the-1971-act-pyq-pattern-2022",
+        "polity/continuing-mandamus-vineet-narain",
+        "polity/supreme-court-articles-matching",
+        "polity/doctrines-of-judicial-review-matching",
+        "polity/ninth-schedule-after-i-r-coelho-2007",
+        "polity/removal-of-a-supreme-court-judge-judges-inquiry-act-1968-pyq-pattern-2019",
+        "economy/hdi-components",
+        "economy/gdi-gii-ihdi-and-mpi",
+        "economy/physical-quality-of-life-index-pqli",
+        "economy/kuznets-curve-and-the-environmental-kuznets-curve",
+        "economy/economic-and-industrial-legislation-chronology",
+        "economy/harrod-domar-model-and-icor",
+        "economy/msme-classification-revised-from-1-april-2025-pyq-pattern-2023",
+        "economy/national-manufacturing-policy-2011-and-the-sez-act-2005",
+        "history/indian-association-1876",
+        "history/moderates-and-the-indian-councils-act-1892",
+        "history/swadeshi-national-education-and-samitis-pyq-pattern-2019",
+        "history/swadeshi-outside-bengal-leaders-and-regions",
+        "history/all-india-muslim-league-1906",
+        "history/ghadar-party-associated-revolutionaries-pyq-pattern-2022",
+        "history/revolutionaries-abroad-stuttgart-berlin-kabul",
+        "history/gandhi-in-south-africa-matching",
+        "history/gandhi-s-return-1915",
+        "science-and-tech/escape-velocity",
+        "science-and-tech/pslv-variants-and-poem",
+        "science-and-tech/rocket-propellants-hypergolic-semi-cryogenic",
+        "science-and-tech/synthetic-aperture-radar-sar",
+        "science-and-tech/induced-pluripotent-stem-cells",
+        "science-and-tech/dna-fingerprinting",
+        "science-and-tech/monoclonal-antibodies-hybridoma-technology",
+        "science-and-tech/gm-crops-golden-rice-dmh-11-bt-brinjal",
+        "international-relations/india-nepal-boundary-rivers",
+        "international-relations/kosi-river-and-the-1954-agreement",
+        "international-relations/treaty-of-sugauli-and-the-kali-boundary",
+        "international-relations/gorkha-recruitment-1947-tripartite-agreement",
+        "international-relations/india-russia-far-east-and-the-eastern-maritime-corridor",
+        "international-relations/sco-origins-and-charter",
+        "international-relations/sco-full-members",
+        "geography/karst-depositional-forms",
+        "geography/coastal-depositional-landforms",
+        "geography/estuaries-of-the-narmada-and-tapi",
+        "geography/aeolian-dunes-barchan-seif-longitudinal",
+        "geography/carbonation-and-karst-assertion-reason-pyq-pattern-2024",
+        "geography/endogenic-processes-diastrophism",
+        "geography/fluvial-landforms-incised-meanders-levees-alluvial-fans",
+        "geography/soil-forming-factors-active-vs-passive"
+      ]
+    },
+    {
       "id": "weekly-sectional-sectional-book-topics-2026-11-15-chatgpt",
       "cadence": "sectional",
       "title": "Weekly Book Topics 50Q Companion",
@@ -35688,6 +38525,36 @@
       "topicIds": []
     },
     {
+      "id": "weekly-sunday-sunday-sweep-2026-11-29",
+      "cadence": "sunday",
+      "title": "Sunday Sweep",
+      "shortTitle": "Week of 29 Nov",
+      "date": "2026-11-29",
+      "path": "weekly/Sunday/Sunday_Sweep_2026-11-29.md",
+      "bundleId": "weekly-sunday-sunday-sweep-2026-11-29",
+      "relatedNoteIds": [
+        "weekly-sectional-sectional-book-topics-2026-11-29-chatgpt"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
+      "id": "weekly-sunday-sunday-sweep-2026-11-22",
+      "cadence": "sunday",
+      "title": "Sunday Sweep",
+      "shortTitle": "Week of 22 Nov",
+      "date": "2026-11-22",
+      "path": "weekly/Sunday/Sunday_Sweep_2026-11-22.md",
+      "bundleId": "weekly-sunday-sunday-sweep-2026-11-22",
+      "relatedNoteIds": [
+        "weekly-sectional-sectional-book-topics-2026-11-22-chatgpt"
+      ],
+      "relatedSetIds": [],
+      "subjectIds": [],
+      "topicIds": []
+    },
+    {
       "id": "weekly-sunday-sunday-sweep-2026-11-15",
       "cadence": "sunday",
       "title": "Sunday Sweep",
@@ -36034,6 +38901,86 @@
       "relatedSetIds": [],
       "subjectIds": [],
       "topicIds": []
+    },
+    {
+      "id": "weekly-csat-csat-practice-2026-11-29",
+      "cadence": "weekly-csat",
+      "title": "CSAT Practice",
+      "shortTitle": "Practice - 29 Nov",
+      "date": "2026-11-29",
+      "path": "weekly/CSAT/CSAT_Practice_2026-11-29.md",
+      "bundleId": "weekly-csat-csat-practice-2026-11-29",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "csat_practice_2026_11_29"
+      ],
+      "subjectIds": [
+        "csat"
+      ],
+      "topicIds": [
+        "csat/main-idea-antibiotics-market-failure-and-incentive-design",
+        "csat/inference-design-of-a-subscription-payment",
+        "csat/assumption-proves-too-much-objection",
+        "csat/central-idea-authenticity-as-purpose-relative",
+        "csat/tone-balanced-analytical-critique",
+        "csat/inference-purposes-can-conflict",
+        "csat/floor-based-arrangement-puzzle",
+        "csat/blood-relations-pointing-statement",
+        "csat/truth-teller-liar-logic",
+        "csat/coding-decoding-progressive-letter-shift",
+        "csat/syllogism-chained-statements",
+        "csat/critical-reasoning-identifying-the-necessary-assumption",
+        "csat/overlapping-sets-exactly-one-mode-trap-union",
+        "csat/overlapping-sets-conditional-percentage-trap-wrong-base",
+        "csat/table-highest-percentage-rise-trap-absolute-rise",
+        "csat/table-pooled-proportion-trap-average-of-percentages",
+        "csat/compassion-within-rules-subordinate-in-personal-crisis",
+        "csat/law-and-order-with-dialogue-protest-over-compensation",
+        "csat/integrity-under-pressure-from-a-superior-backdating",
+        "csat/boats-and-streams-simultaneous-equations-in-reciprocals",
+        "csat/number-theory-remainders-and-cyclicity",
+        "csat/partnership-changing-capital-over-time"
+      ]
+    },
+    {
+      "id": "weekly-csat-csat-practice-2026-11-22",
+      "cadence": "weekly-csat",
+      "title": "CSAT Practice",
+      "shortTitle": "Practice - 22 Nov",
+      "date": "2026-11-22",
+      "path": "weekly/CSAT/CSAT_Practice_2026-11-22.md",
+      "bundleId": "weekly-csat-csat-practice-2026-11-22",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "csat_practice_2026_11_22"
+      ],
+      "subjectIds": [
+        "csat"
+      ],
+      "topicIds": [
+        "csat/main-idea-screening-base-rates-and-overdiagnosis",
+        "csat/inference-effect-of-higher-prevalence",
+        "csat/assumption-lead-time-reasoning",
+        "csat/central-idea-moral-luck",
+        "csat/tone-qualified-criticism",
+        "csat/inference-application-to-the-driver-case",
+        "csat/ordering-partial-ranking",
+        "csat/direction-sense-net-displacement",
+        "csat/syllogism-possibility-vs-certainty",
+        "csat/coding-decoding-reverse-then-shift",
+        "csat/conditional-logic-contrapositive-chain",
+        "csat/circular-seating-eight-persons",
+        "csat/pie-share-table-absolute-growth-trap",
+        "csat/pie-share-table-share-fall-vs-absolute-change-trap",
+        "csat/table-nested-percentage-with-average-trap",
+        "csat/table-percentage-greater-than-trap",
+        "csat/whistleblowing-misuse-of-official-vehicle",
+        "csat/rumour-management-communal-tension",
+        "csat/equity-vs-political-pressure-health-camp",
+        "csat/relative-speed-two-trains",
+        "csat/number-theory-inclusion-exclusion",
+        "csat/mensuration-circumscribed-circle"
+      ]
     },
     {
       "id": "weekly-csat-csat-practice-2026-11-15",
@@ -37445,6 +40392,48 @@
         "0613-kanlaon"
       ],
       "mapStatus": "ready"
+    },
+    {
+      "id": "weekly-weekly-quiz-recall-quiz-2026-11-27",
+      "cadence": "weekly-quiz",
+      "title": "Weekly Recall Quiz",
+      "shortTitle": "27 Nov 2026",
+      "date": "2026-11-27",
+      "path": "weekly/weekly_quiz/Recall_Quiz_2026-11-27.md",
+      "bundleId": "weekly-weekly-quiz-recall-quiz-2026-11-27",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "weekly_quiz_2026_11_27"
+      ],
+      "subjectIds": [
+        "current-affairs",
+        "static"
+      ],
+      "topicIds": [
+        "current-affairs/weekly-recall-quiz",
+        "static/weekly-recall-quiz"
+      ]
+    },
+    {
+      "id": "weekly-weekly-quiz-recall-quiz-2026-11-20",
+      "cadence": "weekly-quiz",
+      "title": "Weekly Recall Quiz",
+      "shortTitle": "20 Nov 2026",
+      "date": "2026-11-20",
+      "path": "weekly/weekly_quiz/Recall_Quiz_2026-11-20.md",
+      "bundleId": "weekly-weekly-quiz-recall-quiz-2026-11-20",
+      "relatedNoteIds": [],
+      "relatedSetIds": [
+        "weekly_quiz_2026_11_20"
+      ],
+      "subjectIds": [
+        "current-affairs",
+        "environment"
+      ],
+      "topicIds": [
+        "current-affairs/weekly-recall-quiz",
+        "environment/weekly-recall-quiz"
+      ]
     },
     {
       "id": "weekly-weekly-quiz-recall-quiz-2026-11-13",

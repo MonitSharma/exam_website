@@ -1,0 +1,14 @@
+[
+ {"question":"Consider the following about PM SVANidhi: 1. It is administered by the Ministry of Housing and Urban Affairs. 2. It provides collateral-free working-capital loans to street vendors. 3. It was launched in 2020. Which of the above is/are correct?",
+  "options":["(a) 1 only","(b) 1 and 2 only","(c) 2 and 3 only","(d) 1, 2 and 3"],
+  "answer":"(d)","explanation":"PM SVANidhi is a MoHUA scheme launched 1 June 2020 offering collateral-free working-capital loans to street vendors; it has been extended to March 2030 (as reported).",
+  "subject":"Economy","theme":"Financial Inclusion","micro_topic":"PM SVANidhi","nature":"Current Affairs","difficulty":"Easy"},
+ {"question":"The SVAMITVA Scheme, reviewed nationally on 20 November 2026, primarily involves:",
+  "options":["(a) Satellite-based crop insurance for farmers","(b) Drone mapping of inhabited rural land and issue of Property Cards","(c) Tribal housing under PM-JANMAN","(d) Digitisation of urban land records under NAKSHA"],
+  "answer":"(b)","explanation":"SVAMITVA (launched 24 April 2020, Ministry of Panchayati Raj) uses drone surveys to map abadi land and issue Property Cards to rural households.",
+  "subject":"Polity & Governance","theme":"Panchayati Raj","micro_topic":"SVAMITVA Scheme","nature":"Current Affairs","difficulty":"Easy"},
+ {"question":"With reference to the Employees' Provident Fund Organisation (EPFO), consider: 1. The Central Board of Trustees is chaired by the Union Minister of Labour & Employment. 2. EPFO functions under the Ministry of Finance. 3. The Labour Codes came into force on 21 November 2025. Which of the above is/are correct?",
+  "options":["(a) 1 only","(b) 1 and 3 only","(c) 2 and 3 only","(d) 1, 2 and 3"],
+  "answer":"(b)","explanation":"EPFO is under the Ministry of Labour & Employment, whose Minister chairs the CBT; the four Labour Codes took effect on 21 Nov 2025. Statement 2 is wrong.",
+  "subject":"Economy","theme":"Social Security","micro_topic":"EPFO CBT and Labour Codes","nature":"Current Affairs","difficulty":"Moderate"}
+]

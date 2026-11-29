@@ -1,0 +1,98 @@
+[
+  {
+    "question": "With reference to the International Court of Justice's judgment of 19 November 2026 in The Gambia v. Myanmar, consider the following statements: 1. The Court held, by a 9–6 vote, that Myanmar committed genocide against the Rohingya. 2. It is the first time the ICJ has found a State itself to have committed genocide. 3. The judgment can be appealed before the UN Security Council. 4. The Court fixed the exact compensation amount payable and ordered immediate payment. Which of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1, 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "1 and 2 are correct (9–6 vote; first State found to have committed genocide, unlike Bosnia v. Serbia 2007 which found only failure to prevent/punish). 3 is wrong: ICJ judgments are final and binding with no appeal. 4 is wrong: the compensation amount and modalities were deferred; Myanmar must report within two years.",
+    "subject": "International Relations",
+    "theme": "International Law & Courts",
+    "micro_topic": "ICJ – Gambia v. Myanmar genocide judgment",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to India's Index of Core Industries for October 2026, consider the following statements: 1. Output grew 10.9% year-on-year, the highest under the new series with base year 2022-23. 2. Coal, iron ore and electricity were among the strongest-growing components. 3. The cumulative growth for April–October 2026 was also 10.9%. Which of the statements given above is/are correct?",
+    "options": [
+      "(a) 2 and 3 only",
+      "(b) 1 and 3 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "1 and 2 are correct. The April–October cumulative growth was about 6.0%, not 10.9%. ICRA also flagged a favourable base effect behind the surge.",
+    "subject": "Economy",
+    "theme": "Industry & Economic Indicators",
+    "micro_topic": "Index of Core Industries Oct 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to India's national HPV vaccination campaign launched in 2026, consider the following statements: 1. It targets 14-year-old girls. 2. The annual target cohort is about 1.15 crore girls. 3. HPV vaccines are live attenuated vaccines. Which of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 3 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "The campaign (launched Feb 2026) covers 14-year-old girls with an annual target of about 1.15 crore. HPV vaccines are non-live recombinant (virus-like particle) vaccines, so statement 3 is wrong.",
+    "subject": "Society",
+    "theme": "Health Schemes",
+    "micro_topic": "HPV vaccination campaign",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "With reference to Nepal Prime Minister Balendra Shah's visit to India (22–23 November 2026), consider the following statements: 1. An MoU between ISRO and Nepal's communications ministry for a satellite-communication network using the South Asia Satellite was among the eight MoUs signed. 2. The foundation stone of the 669 MW Lower Arun hydroelectric project was laid. 3. The two countries signed a new treaty replacing the 1950 Treaty of Peace and Friendship. Which of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "The visit produced eight MoUs (including the ISRO satellite-communication MoU) and project launches such as the Lower Arun foundation stone. No new treaty replacing the 1950 Treaty was signed.",
+    "subject": "International Relations",
+    "theme": "India & Neighbours",
+    "micro_topic": "India–Nepal 2026 visit outcomes",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the International Court of Justice (ICJ), which one of the following statements is correct?",
+    "options": [
+      "(a) Its seat is at Geneva.",
+      "(b) Its judgments in contentious cases can be appealed before the UN Security Council.",
+      "(c) Individuals and NGOs can bring contentious cases before it.",
+      "(d) It has 15 judges elected for nine-year terms by the UN General Assembly and the Security Council voting independently."
+    ],
+    "answer": "(d)",
+    "explanation": "ICJ has 15 judges with nine-year terms, elected by UNGA and UNSC independently (absolute majority in both). Judgments are final and binding with no appeal; only States may be parties in contentious cases; the seat is The Hague.",
+    "subject": "International Relations",
+    "theme": "International Organisations",
+    "micro_topic": "ICJ composition and jurisdiction",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In the context of economic growth data, the 'base effect' refers to:",
+    "options": [
+      "(a) the effect of a change in the base year of an index on the weights of the sectors",
+      "(b) the distortion in year-on-year growth caused by an unusually low or high level in the comparison period",
+      "(c) the impact of the Reserve Bank's base rate on lending",
+      "(d) the extra growth from low-income households' spending"
+    ],
+    "answer": "(b)",
+    "explanation": "Base effect: YoY growth looks inflated if the comparison period was unusually weak (or depressed if it was unusually strong). It is why the 10.9% core-sector print was flagged with caution.",
+    "subject": "Economy",
+    "theme": "Economic Indicators",
+    "micro_topic": "Base effect",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "question": "With reference to the Wholesale Price Index (WPI) in India, consider the following statements:\n1. The new WPI series uses 2022-23 as its base year.\n2. WPI is compiled by the Office of the Economic Adviser, DPIIT, Ministry of Commerce and Industry.\n3. WPI covers goods as well as services.\n4. The RBI's statutory inflation target is defined in terms of WPI.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1, 2 and 4 only",
+      "(d) 1, 3 and 4 only"
+    ],
+    "answer": "(a)",
+    "explanation": "The re-based WPI series (launched 2026) uses base 2022-23; WPI is compiled by the Office of the Economic Adviser, DPIIT. WPI covers goods only (no services). The RBI's target (4% ± 2%) is defined on CPI (Combined), not WPI. Oct 2026 WPI = 12.29%.",
+    "subject": "Economy",
+    "theme": "Inflation",
+    "micro_topic": "WPI new series base 2022-23, OEA-DPIIT, goods only; RBI target on CPI",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to compensation for wrongful detention in India, consider the following statements:\n1. In *Rudul Sah v. State of Bihar* (1983), the Supreme Court awarded monetary compensation in a writ petition for illegal detention.\n2. India has a general statute that provides compensation to every person wrongfully prosecuted and later acquitted.\n3. India entered a reservation stating there is no enforceable right to compensation under Article 9 of the ICCPR in its legal system.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "*Rudul Sah* (1983) began public-law compensation under Art 32 (followed by *Bhim Singh* 1985, *Nilabati Behera* 1993). India has no general statute on compensation for wrongful prosecution; the Law Commission's 277th Report (2018) recommended one. India's ICCPR reservation says there is no enforceable right to compensation for unlawful arrest or detention. In *Devilal Gond* (Nov 2026) the SC awarded ₹30 lakh.",
+    "subject": "Polity & Governance",
+    "theme": "Fundamental Rights",
+    "micro_topic": "Compensation for wrongful detention: Rudul Sah, no statute, ICCPR Art 9 reservation (Devilal Gond 2026)",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "With reference to the Digital Personal Data Protection (DPDP) Act, 2023, consider the following statements:\n1. Section 44(3) of the Act amends the personal-information exemption in Section 8(1)(j) of the RTI Act, 2005.\n2. Consent Managers must be registered with the Data Protection Board of India.\n3. A Consent Manager must be a company incorporated in India.\n4. The Data Protection Board of India is a constitutional body.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 1, 2 and 3 only",
+      "(c) 2, 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(b)",
+    "explanation": "s.44(3) amended RTI s.8(1)(j) (petitioners say it removes the public-interest balancing; challenge pending). Consent Managers register with the Data Protection Board; eligibility includes being an Indian company with ₹2 crore net worth. The Board is a statutory body under the DPDP Act, not constitutional.",
+    "subject": "Polity & Governance",
+    "theme": "Rights & Governance",
+    "micro_topic": "DPDP Act: s.44(3) amends RTI 8(1)(j); Consent Managers registered with DPB; Board statutory",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about the financial committees of Parliament:\n1. The Public Accounts Committee consists of 22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha.\n2. The Estimates Committee has members from both Houses.\n3. A minister cannot be elected a member of the Public Accounts Committee.\n4. The Committee on Public Undertakings examines the reports of the CAG on public undertakings.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 2, 3 and 4 only",
+      "(d) 1, 3 and 4 only"
+    ],
+    "answer": "(d)",
+    "explanation": "PAC: 22 (15 LS + 7 RS); ministers cannot be members. The Estimates Committee's 30 members are all from the Lok Sabha. COPU examines CAG reports on PSUs.",
+    "subject": "Polity & Governance",
+    "theme": "Parliament",
+    "micro_topic": "PAC 15+7, Estimates Committee all Lok Sabha, ministers barred, COPU and CAG",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the jurisdiction of the Supreme Court of India, consider the following statements:\n1. Its original jurisdiction under Article 131 covers disputes between the Government of India and one or more States.\n2. Article 131 does not extend to disputes arising out of certain pre-Constitution treaties or agreements that exclude such jurisdiction.\n3. Parliament may by law exclude the jurisdiction of the Supreme Court over inter-State river water disputes.\n4. The advisory opinion given by the Supreme Court under Article 143 is binding on the President.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 3 and 4 only",
+      "(c) 2 and 4 only",
+      "(d) 1, 2 and 3 only"
+    ],
+    "answer": "(d)",
+    "explanation": "Art 131 covers Centre–State and inter-State disputes; its proviso excludes disputes arising from pre-Constitution treaties and similar instruments. Art 262(2) lets Parliament exclude courts' jurisdiction over inter-State water disputes. Art 143 opinions are advisory, not binding. Hook: the Bhakra-Beas power-share suit (filed 1996) settled on 6 Nov 2026.",
+    "subject": "Polity & Governance",
+    "theme": "Judiciary",
+    "micro_topic": "SC jurisdiction: Art 131 and proviso, Art 262(2), Art 143 advisory not binding (Bhakra-Beas suit)",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the classification of Micro, Small and Medium Enterprises (MSMEs) in India, consider the following statements:\n1. Classification uses a composite criterion of investment in plant and machinery or equipment and annual turnover.\n2. Manufacturing and services enterprises have different investment thresholds.\n3. Turnover from exports is excluded when computing turnover for classification.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 3 only",
+      "(b) 2 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "Since 2020 a composite criterion applies, with the same thresholds for manufacturing and services (limits revised upward from 1 Apr 2025: micro ₹2.5 cr / ₹10 cr). Export turnover is excluded.",
+    "subject": "Economy",
+    "theme": "Industry",
+    "micro_topic": "MSME composite criterion, same thresholds for manufacturing and services, exports excluded",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about recent Cabinet decisions (November 2026):\n1. In the Viability Gap Funding scheme for 92 GWh of grid-scale energy storage, pumped hydro storage forms the largest component.\n2. The storage scheme carries a 40% domestic content requirement for battery energy storage systems.\n3. The capex scheme for domestic lithium and nickel processing is administered by the Ministry of Mines and offers a 30% capital subsidy.\n\nHow many of the statements given above are correct?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) All three",
+      "(d) None"
+    ],
+    "answer": "(c)",
+    "explanation": "All three are correct: 92 GWh = 60 GWh pumped hydro + 30 GWh BESS + 2 GWh emerging tech; 40% DCR for BESS; Ministry of Mines' lithium/nickel scheme gives a 30% capex subsidy (₹2,814 cr).",
+    "subject": "Economy",
+    "theme": "Energy & Critical Minerals",
+    "micro_topic": "Storage VGF 92 GWh (60 pumped hydro, 40% DCR BESS); lithium/nickel 30% capex subsidy, Ministry of Mines",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Arrange the following associations in chronological order of their founding:\n1. Indian Association\n2. East India Association\n3. Poona Sarvajanik Sabha\n4. Madras Mahajan Sabha\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "(a) 3-2-1-4",
+      "(b) 2-3-1-4",
+      "(c) 2-1-3-4",
+      "(d) 1-2-4-3"
+    ],
+    "answer": "(b)",
+    "explanation": "East India Association (1866, London) → Poona Sarvajanik Sabha (1870) → Indian Association (1876) → Madras Mahajan Sabha (1884).",
+    "subject": "Modern History",
+    "theme": "Early Nationalism",
+    "micro_topic": "Pre-Congress associations: East India Assoc 1866, Poona Sarvajanik Sabha 1870, Indian Association 1876, Madras Mahajan Sabha 1884",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Indian National Congress between 1905 and 1911, consider the following statements:\n1. The Surat session of 1907, where the Congress split, was presided over by Rash Behari Ghosh.\n2. The Swadeshi movement was formally proclaimed at a meeting in the Calcutta Town Hall on 7 August 1905.\n3. At the Calcutta session of 1906, Dadabhai Naoroji declared \"Swaraj\" as the goal of the Congress.\n4. The partition of Bengal was annulled in 1911 during the viceroyalty of Lord Minto.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 2 and 3 only",
+      "(b) 2 and 4 only",
+      "(c) 1 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "1–3 are correct. The partition was annulled in 1911 under Lord Hardinge (announced at the Delhi Durbar); Minto was Viceroy 1905–10.",
+    "subject": "Modern History",
+    "theme": "Militant Nationalism",
+    "micro_topic": "Surat 1907 (Rash Behari Ghosh), Swadeshi 7 Aug 1905, Calcutta 1906 Swaraj, annulment 1911 under Hardinge",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements regarding Indian launch vehicles and human spaceflight:\n1. The cryogenic upper stage of the GSLV uses liquid oxygen and liquid hydrogen.\n2. HLVM3 is the human-rated version of LVM3.\n3. The first uncrewed Gaganyaan mission (G1) is to carry the half-humanoid robot Vyommitra.\n4. The PSLV uses a cryogenic fourth stage.\n\nHow many of the statements given above are correct?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) Only three",
+      "(d) All four"
+    ],
+    "answer": "(c)",
+    "explanation": "1, 2 and 3 are correct. The PSLV has no cryogenic stage (alternating solid and liquid stages; the fourth stage is liquid, earth-storable propellants).",
+    "subject": "Science & Technology",
+    "theme": "Space",
+    "micro_topic": "GSLV cryogenic LOX+LH2, HLVM3, Gaganyaan G1 with Vyommitra, PSLV has no cryogenic stage",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "With reference to genetically engineered and genome-edited crops in India, consider the following statements:\n1. SDN-1 and SDN-2 genome-edited plants free of exogenous DNA have been exempted from the biosafety provisions of the Rules, 1989.\n2. India released genome-edited rice varieties in 2025.\n3. The Genetic Engineering Appraisal Committee (GEAC) functions under the Ministry of Agriculture and Farmers Welfare.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "MoEFCC's March 2022 order exempted SDN-1/SDN-2 genome-edited plants from Rules 26–28 of the 1989 Rules; two genome-edited rice varieties were released in May 2025. GEAC functions under MoEFCC (EPA 1986), not the Agriculture Ministry.",
+    "subject": "Science & Technology",
+    "theme": "Biotechnology",
+    "micro_topic": "SDN-1/SDN-2 exemption 2022, genome-edited rice 2025, GEAC under MoEFCC",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to India–Nepal relations, consider the following statements:\n1. The Treaty of Peace and Friendship between India and Nepal was signed in 1950.\n2. The Mahakali Treaty of 1996 covers the Pancheshwar Multipurpose Project.\n3. Five Indian States share a border with Nepal.\n4. The Motihari–Amlekhganj pipeline was the first cross-border petroleum products pipeline in South Asia.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2, 3 and 4 only",
+      "(c) 1, 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(d)",
+    "explanation": "All four are correct: 1950 Treaty; Mahakali Treaty 1996 (Sarada, Tanakpur, Pancheshwar); Uttarakhand, UP, Bihar, West Bengal, Sikkim; Motihari–Amlekhganj (2019).",
+    "subject": "International Relations",
+    "theme": "Neighbourhood",
+    "micro_topic": "India-Nepal: 1950 Treaty, Mahakali 1996/Pancheshwar, five border States, Motihari-Amlekhganj pipeline",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Consider the following statements about the Shanghai Cooperation Organisation (SCO):\n1. Belarus is the most recent State to become a full member.\n2. The Regional Anti-Terrorist Structure (RATS) is headquartered in Tashkent.\n3. India and Pakistan became observers of the SCO in 2017.\n4. The first SCO Civilisational Dialogue Forum was hosted by India in New Delhi in November 2026.\n\nHow many of the statements given above are correct?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) Only three",
+      "(d) All four"
+    ],
+    "answer": "(c)",
+    "explanation": "1, 2 and 4 are correct. India and Pakistan were observers from 2005 and became full members in 2017 (Astana). Belarus joined in 2024 as the 10th member.",
+    "subject": "International Relations",
+    "theme": "Groupings",
+    "micro_topic": "SCO: Belarus latest member, RATS Tashkent, India full member 2017, Civilisational Dialogue Forum Delhi 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following pairs:\n\n1. Esker — Wave deposition\n2. Yardang — Wind erosion\n3. Hanging valley — River erosion\n4. Cirque — Glacial erosion\n\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) Only three",
+      "(d) All four"
+    ],
+    "answer": "(b)",
+    "explanation": "Yardang (wind erosion) and cirque (glacial erosion) are correct. An esker is a glacio-fluvial (meltwater) deposit; a hanging valley is glacial, formed where a tributary glacier meets a deeper main valley.",
+    "subject": "Geography",
+    "theme": "Geomorphology",
+    "micro_topic": "Landforms by agent: esker glacio-fluvial, yardang wind, hanging valley glacial, cirque glacial",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the National Health Accounts (NHA) estimates for 2023-24, consider the following statements:\n1. NHA estimates are prepared by the National Health Systems Resource Centre (NHSRC).\n2. Out-of-pocket expenditure fell below half of total health expenditure.\n3. Government health expenditure reached the National Health Policy 2017 target of 2.5% of GDP.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "NHA is prepared by NHSRC; OOPE fell to 42.7% of THE in 2023-24 (64.2% in 2013-14). Government health expenditure is ~1.43% of GDP, short of the NHP 2017 target of 2.5%.",
+    "subject": "Reports & Indices",
+    "theme": "Health",
+    "micro_topic": "National Health Accounts 2023-24: NHSRC, OOPE 42.7%, GHE 1.43% of GDP vs 2.5% target",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  }
+]

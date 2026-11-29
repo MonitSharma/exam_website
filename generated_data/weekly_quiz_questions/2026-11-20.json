@@ -1,0 +1,730 @@
+[
+  {
+    "id": "weekly_quiz_2026_11_20_1",
+    "question_number": 1,
+    "question": "Retail inflation (new CPI series, base 2024=100) rose to 6.09% in October 2026, breaching the upper end of the RBI's tolerance band. Consider the following statements:",
+    "statements": [
+      "The inflation target of 4% (+/- 2%) has been retained for 1 April 2026 – 31 March 2031.",
+      "Food inflation (CFPI) in October 2026 was higher than the headline CPI inflation.",
+      "A single month's reading above 6% by itself constitutes a \"failure\" under the flexible inflation-targeting framework and obliges the RBI to report to the Government."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "2 and 3 only"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The 4% (+/- 2%) target is retained for 1 Apr 2026–31 Mar 2031, and CFPI (8.94%) was above headline CPI (6.09%). Statement 3 is wrong: a breach alone is not \"failure\"; failure needs three consecutive quarters outside the band, after which the RBI reports to the Government.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_2",
+    "question_number": 2,
+    "question": "In *A. John Kennedy v. State of Tamil Nadu* (6 Nov 2026), the Supreme Court dealt with claims under the Forest Rights Act, 2006. Consider the following statements:",
+    "statements": [
+      "The Court held that cultivation of forest land alone, without residence in the forest, does not make a person a \"forest dweller\" under the Act.",
+      "The Court set up a Special Committee headed by former CJI B.R. Gavai to scrutinise FRA claim orders.",
+      "Under the Act, the Gram Sabha is the authority that initiates the process of determining individual and community forest rights."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "d",
+    "explanation": "All three are correct: cultivation alone does not qualify (ss.2(c), 2(o)), the Special Committee is headed by ex-CJI B.R. Gavai, and the Gram Sabha initiates the process of determining rights (s.6 of the FRA).",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_3",
+    "question_number": 3,
+    "question": "The Global Carbon Budget 2026 was released this week. Consider the following statements:",
+    "statements": [
+      "It is published annually by the Global Carbon Project.",
+      "It projects global fossil CO2 emissions to dip slightly in 2026, while India's are projected to rise by about 4.4%.",
+      "It is an annual report of the Intergovernmental Panel on Climate Change (IPCC)."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "3 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The Global Carbon Budget is by the Global Carbon Project (not the IPCC); fossil CO2 is projected at -0.4% globally, with India at +4.4%.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_4",
+    "question_number": 4,
+    "question": "The first BIMSTEC Health Ministers' Meeting was held in Colombo on 11 November 2026. Consider the following statements:",
+    "statements": [
+      "A BIMSTEC Centre of Excellence in Traditional Medicine is to be hosted at ITRA, Jamnagar (Gujarat).",
+      "The BIMSTEC Secretariat is located in Dhaka.",
+      "Pakistan is among the seven members of BIMSTEC."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "3 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The Centre of Excellence in Traditional Medicine is to be at ITRA, Jamnagar, and the Secretariat is in Dhaka; Pakistan is not a BIMSTEC member (the seven are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand).",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_5",
+    "question_number": 5,
+    "question": "India's merchandise exports touched a record US$ 49.47 billion in October 2026, but a 12-month-high merchandise deficit followed on record imports. In the context of India's Balance of Payments, which one of the following is NOT recorded under the Current Account?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "Exports and imports of services"
+      },
+      {
+        "key": "b",
+        "text": "Workers' remittances from abroad"
+      },
+      {
+        "key": "c",
+        "text": "Foreign direct investment inflows"
+      },
+      {
+        "key": "d",
+        "text": "Interest and dividend (primary income) payments"
+      }
+    ],
+    "answer": "c",
+    "explanation": "FDI inflows are a capital/financial account item. Services trade, remittances (secondary income) and interest/dividends (primary income) are Current Account items.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_6",
+    "question_number": 6,
+    "question": "The Consent Manager framework under the Digital Personal Data Protection (DPDP) Act, 2023 came into effect on 13 November 2026. Consider the following statements:",
+    "statements": [
+      "Consent Managers are registered with the Data Protection Board, and an applicant must be an Indian company with a prescribed minimum net worth (Rs 2 crore).",
+      "A Consent Manager is accountable to the Data Principal, not to the Data Fiduciary.",
+      "Use of a Consent Manager is mandatory for every Data Fiduciary."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "2 and 3 only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Consent Managers register with the Data Protection Board (Indian company, min. net worth Rs 2 crore) and are accountable to the Data Principal; their use is optional for Data Fiduciaries.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_7",
+    "question_number": 7,
+    "question": "Matsya-6000, India's crewed deep-ocean submersible, is in the news. Consider the following statements:",
+    "statements": [
+      "It is being developed by the National Institute of Ocean Technology (NIOT) under the Ministry of Earth Sciences.",
+      "It is designed for a crew of three in a titanium-alloy personnel sphere rated for a depth of 6,000 m.",
+      "It is a component of the Gaganyaan programme."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "3 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Matsya-6000 is NIOT's (MoES) crewed submersible under Samudrayaan/Deep Ocean Mission, with a crew of 3 and a titanium sphere rated for 6,000 m; it is not part of Gaganyaan.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_8",
+    "question_number": 8,
+    "question": "Janjatiya Gaurav Diwas was observed on 15 November 2026 on the 151st birth anniversary of Birsa Munda. Consider the following statements:",
+    "statements": [
+      "Birsa Munda led the Ulgulan (the Munda rebellion) of 1899–1900.",
+      "The Government of India designated 15 November as Janjatiya Gaurav Diwas in 2021.",
+      "Birsa Munda led the Santhal Hul of 1855–56."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "3 only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Birsa Munda led the Ulgulan (1899–1900) and 15 Nov has been Janjatiya Gaurav Diwas since 2021; the Santhal Hul (1855–56) was led by Sidhu and Kanhu.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_9",
+    "question_number": 9,
+    "question": "WPI inflation rose to 12.29% in October 2026, the highest under the new series (base year 2022-23). Which one of the following major groups recorded the highest inflation in the month?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "Primary articles"
+      },
+      {
+        "key": "b",
+        "text": "Fuel and power"
+      },
+      {
+        "key": "c",
+        "text": "Manufactured products"
+      },
+      {
+        "key": "d",
+        "text": "Food index"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Fuel and power led at 32.84% (crude petroleum & natural gas 70.80%); primary articles 9.24%, manufactured products 9.54%, food index 8.58%.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_10",
+    "question_number": 10,
+    "question": "The Quad leaders met in Manila on 17 November 2026 on the sidelines of the ASEAN-related summits. As reported from the joint statement, consider the following:",
+    "statements": [
+      "A Quad AI Accelerator was announced.",
+      "A first-of-its-kind joint P-8/P-3C maritime exercise among the four countries is planned for 2027.",
+      "The Quad is a treaty-based military alliance with a mutual-defence commitment."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "3 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "As reported from the joint statement, the Quad AI Accelerator and a 2027 four-nation P-8/P-3C exercise were announced; the Quad is a minilateral grouping, not a treaty alliance. (Confirm details against the MEA text.)",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_11",
+    "question_number": 11,
+    "question": "In *Devilal Gond v. State of Chhattisgarh* (16 Nov 2026), the Supreme Court awarded Rs 30 lakh to a man who spent over seven years in jail after acquittal. Consider the following statements:",
+    "statements": [
+      "The compensation was granted as a public-law remedy for violation of Article 21.",
+      "*Rudul Sah v. State of Bihar* (1983) is the foundational case in the line of compensation for illegal detention.",
+      "Parliament has enacted a general statute providing compensation to persons wrongfully prosecuted or detained."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "2 only"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Rs 30 lakh was awarded as public-law compensation under Art. 21 in the line begun by *Rudul Sah* (1983); there is no general statute on compensation for wrongful prosecution (the Law Commission's 277th Report recommended one).",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_12",
+    "question_number": 12,
+    "question": "India is hosting the first SCO Civilisational Dialogue Forum at Purana Qila (20–22 Nov 2026). Consider the following statements:",
+    "statements": [
+      "The forum is the first of its kind within the SCO and is hosted in New Delhi.",
+      "The platform traces to a proposal by the Indian Prime Minister at the 2025 Tianjin SCO Summit.",
+      "The SCO Secretariat is located in Tashkent."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "It is the first SCO Civilisational Dialogue Forum (Purana Qila, 20–22 Nov) and traces to the PM's 2025 Tianjin proposal; the SCO Secretariat is in Beijing (RATS is in Tashkent). Part B — Environment",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_13",
+    "question_number": 13,
+    "question": "With reference to international conventions on hazardous substances, consider the following pairs:",
+    "statements": [
+      "Basel Convention — Control of transboundary movements of hazardous wastes",
+      "Rotterdam Convention — Prior Informed Consent procedure for certain hazardous chemicals and pesticides in trade",
+      "Stockholm Convention — Elimination or restriction of persistent organic pollutants (POPs)"
+    ],
+    "tail": "Which of the pairs given above is/are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "d",
+    "explanation": "All three are correct: Basel (hazardous wastes), Rotterdam (PIC procedure), Stockholm (POPs).",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_14",
+    "question_number": 14,
+    "question": "With reference to the Environmental Impact Assessment (EIA) Notification, 2006, consider the following statements:",
+    "statements": [
+      "It was issued under the Environment (Protection) Act, 1986.",
+      "Category A projects require prior environmental clearance from the Union Ministry of Environment, Forest and Climate Change on the recommendation of an Expert Appraisal Committee.",
+      "Public consultation is mandatory for all Category B2 projects."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The 2006 notification is under the EP Act, 1986, and Category A projects go to the MoEFCC via the EAC; Category B2 projects need neither a full EIA report nor public consultation.",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_15",
+    "question_number": 15,
+    "question": "With reference to the Biological Diversity Act, 2002, consider the following statements:",
+    "statements": [
+      "The National Biodiversity Authority is headquartered at Chennai.",
+      "It provides a three-tier structure of the National Biodiversity Authority, State Biodiversity Boards and Biodiversity Management Committees.",
+      "It was enacted to give effect to the Nagoya Protocol on Access and Benefit Sharing."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "2 and 3 only"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The NBA is at Chennai and the Act sets up NBA, SBBs and BMCs; the Act (2002) implements the CBD, while the Nagoya Protocol was adopted only in 2010.",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_16",
+    "question_number": 16,
+    "question": "With reference to the National Green Tribunal (NGT), consider the following statements:",
+    "statements": [
+      "It was established in 2010 under the National Green Tribunal Act.",
+      "It is not bound by the procedure laid down in the Code of Civil Procedure, 1908, and is guided by the principles of natural justice.",
+      "It has jurisdiction over civil cases arising under the Wildlife (Protection) Act, 1972."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "NGT was set up in 2010 and follows natural justice rather than the CPC; its jurisdiction covers seven environmental laws (Water, Air, EP, Forest Conservation, Biological Diversity, etc.) but not the Wildlife (Protection) Act, 1972.",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_17",
+    "question_number": 17,
+    "question": "The Gadgil Committee (Western Ghats Ecology Expert Panel, 2011) and the Kasturirangan Committee (High Level Working Group, 2013) differed in their approach to the Western Ghats. Which one of the following is correct?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "The Gadgil panel recommended that only about 37% of the Western Ghats be declared ecologically sensitive."
+      },
+      {
+        "key": "b",
+        "text": "The Kasturirangan panel recommended that the entire Western Ghats be declared an Ecologically Sensitive Area."
+      },
+      {
+        "key": "c",
+        "text": "The Gadgil panel proposed the whole Western Ghats as an ecologically sensitive area with graded zones, while the Kasturirangan panel limited the ESA to about 37% of the region."
+      },
+      {
+        "key": "d",
+        "text": "Both panels recommended identical areas, differing only in the regulatory agency."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Gadgil (2011) proposed the whole Western Ghats as ESA with three graded zones; Kasturirangan (2013) limited ESA to about 37% (about 59,940 sq km).",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_18",
+    "question_number": 18,
+    "question": "With reference to the IUCN Red List of Threatened Species, consider the following statements:",
+    "statements": [
+      "Critically Endangered, Endangered and Vulnerable are the three \"threatened\" categories.",
+      "\"Data Deficient\" means there is inadequate information to assess the taxon's extinction risk.",
+      "\"Least Concern\" is one of the threatened categories."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "CR, EN and VU are the threatened categories and Data Deficient means insufficient information; Least Concern is not a threatened category.",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_19",
+    "question_number": 19,
+    "question": "With reference to pollution and its measures, consider the following statements:",
+    "statements": [
+      "Acid rain is caused chiefly by the atmospheric conversion of sulphur dioxide and oxides of nitrogen.",
+      "Eutrophication of a water body is typically followed by a fall in dissolved oxygen as algal blooms die and decompose.",
+      "A higher Biochemical Oxygen Demand (BOD) indicates cleaner water with less organic pollution."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 3 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Acid rain arises from SO2 and NOx, and eutrophication lowers dissolved oxygen; a higher BOD means more organic pollution, i.e. poorer water quality.",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_20_20",
+    "question_number": 20,
+    "question": "With reference to the Convention on the Conservation of Migratory Species of Wild Animals (CMS, the Bonn Convention), consider the following statements:",
+    "statements": [
+      "India hosted the 13th Conference of the Parties (COP13) of the CMS at Gandhinagar in February 2020.",
+      "Appendix I of the Convention lists migratory species that are threatened with extinction.",
+      "The Convention is a non-binding declaration with no legal obligations on Parties."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "CMS COP13 was held at Gandhinagar in Feb 2020 and Appendix I lists migratory species threatened with extinction; CMS is a legally binding treaty (1979, in force 1983).",
+    "subject": "Environment",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  }
+]

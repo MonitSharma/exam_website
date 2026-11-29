@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem approved by the Union Cabinet on 25 November 2026, consider the following statements:\n1. It has an outlay of Rs 11,000 crore spread over eight years from FY 2026-27.\n2. It offers sales-linked incentives on incremental sales, with graded rates falling from 13% to 8% over five years.\n3. It provides a one-time upfront capital subsidy and no sales-linked incentive.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Statements 1 and 2 are correct (Rs 11,000 crore, FY2026-27 to FY2033-34; incentive 13% tapering to 8%). Statement 3 is wrong: the core design is sales-linked incentive, plus a VGF grant of up to Rs 375 crore for a testing facility.",
+    "subject": "Economy",
+    "theme": "Manufacturing policy",
+    "micro_topic": "CIE manufacturing incentive scheme",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the second container terminal approved by the Cabinet Committee on Economic Affairs at Kamarajar Port, consider the following statements:\n1. Kamarajar Port is located on the Malabar coast of Kerala.\n2. The terminal is to be developed on a Design, Build, Finance, Operate and Transfer (DBFOT) basis.\n3. Kamarajar Port (formerly Ennore Port) is the only major port in India constituted as a company under the Companies Act.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "Kamarajar Port is on the Coromandel coast near Chennai, Tamil Nadu, so 1 is wrong. The Rs 4,288 crore terminal (about 2 million TEU a year) is DBFOT, and Kamarajar Port Ltd is the lone major port run as a company.",
+    "subject": "Geography",
+    "theme": "Ports and maritime infrastructure",
+    "micro_topic": "Kamarajar Port container terminal",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about the Ganga Water Treaty between India and Bangladesh:\n1. It was signed in 1996 for a period of 30 years and can be renewed by mutual consent.\n2. It governs the sharing of Ganga waters at Farakka during the dry season.\n3. It prescribes a fixed 50:50 sharing of the flow in all seasons.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "The treaty (signed 12 Dec 1996, expiring 12 Dec 2026) covers dry-season (Jan-May) sharing at Farakka by a formula tied to flow. It is not a fixed 50:50 split in every season, so 3 is wrong.",
+    "subject": "International Relations",
+    "theme": "India-Bangladesh relations",
+    "micro_topic": "Ganga Water Treaty 1996 expiry",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The 7th World Landslide Forum, in the news in November 2026, is notable because:",
+    "options": [
+      "(a) it is organised by the IPCC",
+      "(b) it is held annually in Geneva",
+      "(c) the 2026 edition is the first to be held at Shimla",
+      "(d) it is being hosted in India for the first time, at Faridabad, Haryana"
+    ],
+    "answer": "(d)",
+    "explanation": "WLF-7 runs 23-27 Nov 2026 at Amrita Vishwa Vidyapeetham, Faridabad, the first time the Forum is held in India. The series is associated with the International Consortium on Landslides, not the IPCC.",
+    "subject": "Environment",
+    "theme": "Disaster management",
+    "micro_topic": "World Landslide Forum 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Indian astronomers recently reported the star HE 1153-0518 as a 'CEMP-no' star. Which one of the following best describes such stars?",
+    "options": [
+      "(a) Young, iron-rich stars with enhanced s-process elements",
+      "(b) Massive blue supergiants nearing core collapse",
+      "(c) Very iron-poor, carbon-enhanced stars without enhanced neutron-capture elements, possibly preserving signatures of first-generation supernovae",
+      "(d) Neutron stars with very strong magnetic fields"
+    ],
+    "answer": "(c)",
+    "explanation": "CEMP-no = carbon-enhanced metal-poor with no neutron-capture enhancement; they are very old and are thought to carry chemical imprints of the first stars. (Report is from an arXiv paper and aggregator summaries; verify the discovery details.)",
+    "subject": "Science & Technology",
+    "theme": "Astronomy",
+    "micro_topic": "CEMP-no stars",
+    "nature": "Conceptual",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "The Farakka Barrage, central to India-Bangladesh Ganga water sharing, is located in which State?",
+    "options": [
+      "(a) Bihar",
+      "(b) West Bengal",
+      "(c) Jharkhand",
+      "(d) Uttar Pradesh"
+    ],
+    "answer": "(b)",
+    "explanation": "Farakka Barrage is on the Ganga in Murshidabad district, West Bengal; it diverts water into the Bhagirathi-Hooghly to flush silt at Kolkata port.",
+    "subject": "Geography",
+    "theme": "Rivers and water disputes",
+    "micro_topic": "Farakka Barrage",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In India, which one of the following is the nodal agency for landslide susceptibility mapping and studies?",
+    "options": [
+      "(a) National Disaster Management Authority",
+      "(b) India Meteorological Department",
+      "(c) Geological Survey of India",
+      "(d) Survey of India"
+    ],
+    "answer": "(c)",
+    "explanation": "The Geological Survey of India is the nodal agency for landslide studies and the National Landslide Susceptibility Mapping. NDMA frames policy and guidelines; IMD issues weather warnings.",
+    "subject": "Environment",
+    "theme": "Disaster management",
+    "micro_topic": "Landslide institutions",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  }
+]

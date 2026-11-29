@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the National HPV Vaccination Campaign, consider the following statements:\n1. It provides a free single dose to 14-year-old girls.\n2. The vaccine is mandatory irrespective of parental consent.\n3. It aims at preventing cervical cancer.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Single free dose for 14-year-old girls with parental consent (not mandatory); purpose is cervical-cancer prevention.",
+    "subject": "Society",
+    "theme": "Health",
+    "micro_topic": "HPV vaccination campaign",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "The National Disaster Response Force (NDRF) is constituted under which of the following?",
+    "options": [
+      "(a) Ministry of Defence, under the Armed Forces Act",
+      "(b) Disaster Management Act, 2005, functioning under the Ministry of Home Affairs",
+      "(c) NITI Aayog",
+      "(d) State Governments' Home Departments"
+    ],
+    "answer": "(b)",
+    "explanation": "NDRF is a specialist response force constituted under the Disaster Management Act, 2005 and functions under the MHA.",
+    "subject": "Internal Security",
+    "theme": "Disaster Management",
+    "micro_topic": "NDRF",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "The Biotechnology Research and Innovation Council (BRIC) functions under which of the following?",
+    "options": [
+      "(a) Department of Science and Technology",
+      "(b) Department of Biotechnology",
+      "(c) Ministry of Health and Family Welfare",
+      "(d) Indian Council of Agricultural Research"
+    ],
+    "answer": "(b)",
+    "explanation": "BRIC is the umbrella body for the autonomous institutes of the Department of Biotechnology, Ministry of Science & Technology.",
+    "subject": "Science & Technology",
+    "theme": "Biotechnology",
+    "micro_topic": "BRIC and bioeconomy",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  }
+]

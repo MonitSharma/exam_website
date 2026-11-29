@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the National Health Accounts (NHA) 2023-24, consider the following statements:\n1. Government Health Expenditure rose to about ₹4.14 lakh crore, roughly three times its 2013-14 level.\n2. Households' out-of-pocket expenditure fell to about 42.7% of Total Health Expenditure.\n3. The share of social security expenditure on health in Total Health Expenditure declined over the decade.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "GHE rose from ₹1,29,778 cr to ₹4,14,196 cr and OOPE share is 42.7%; statement 3 is wrong as social security expenditure on health rose from 6% to 11% of THE.",
+    "subject": "Society",
+    "theme": "Health Financing",
+    "micro_topic": "National Health Accounts 2023-24",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about India's space sector:\n1. IN-SPACe functions as a single-window agency to promote and authorise private space activities.\n2. IN-SPACe has so far granted authorisations to over 100 activities by non-government entities.\n3. The Indian space economy is currently estimated at more than US$40 billion.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "IN-SPACe is the single-window promoter/regulator and has granted 113 authorisations to 52 NGEs; the space economy is about US$9 bn, with US$40-45 bn only projected for the next decade.",
+    "subject": "Science & Technology",
+    "theme": "Space Sector Reforms",
+    "micro_topic": "IN-SPACe and the space economy",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Pradhan Mantri Janjatiya Vikas Mission (PMJVM) and Van Dhan Vikas Kendras (VDVKs), which one of the following is correct?",
+    "options": [
+      "(a) A VDVK is a cluster of 15 Self-Help Groups with at least 60% members from Scheduled Tribes.",
+      "(b) VDVKs are set up under the Ministry of Rural Development.",
+      "(c) The Van Dhan Yojana was launched in 2021-22 along with PMJVM.",
+      "(d) VDVKs procure only agricultural crops, not Minor Forest Produce."
+    ],
+    "answer": "(a)",
+    "explanation": "A VDVK is a cluster of 15 SHGs (~300 members) with at least 60% STs; the scheme is under the Ministry of Tribal Affairs; Van Dhan Yojana began on 14 April 2018 and PMJVM in 2021-22; VDVKs work on Minor Forest Produce.",
+    "subject": "Society",
+    "theme": "Tribal Welfare",
+    "micro_topic": "PMJVM and Van Dhan Vikas Kendras",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]

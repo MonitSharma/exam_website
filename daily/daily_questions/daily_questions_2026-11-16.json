@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the National Health Accounts (NHA) estimates for 2023-24, as reported, consider the following statements:\n1. Out-of-pocket expenditure (OOPE) fell to about 42.7% of total health expenditure, from 64.2% in 2013-14.\n2. Government health expenditure was about 1.43% of GDP, which is above the 2.5%-of-GDP target set in the National Health Policy, 2017.\n3. Total health expenditure was about 3.29% of GDP.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "1 and 3 are correct (OOPE 42.66% vs 64.2% in 2013-14; THE Rs 9.52 lakh crore = 3.29% of GDP). 2 is wrong: GHE at ~1.43% of GDP is BELOW NHP 2017's target of raising public health spending to 2.5% of GDP by 2025.",
+    "subject": "Economy",
+    "theme": "Health financing",
+    "micro_topic": "National Health Accounts 2023-24",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to India's space sector, consider the following statements:\n1. Under the February 2024 FDI liberalisation, up to 74% FDI is allowed under the automatic route in satellite manufacturing and operations.\n2. NewSpace India Limited (NSIL) is the commercial arm of the Department of Space/ISRO.\n3. IN-SPACe is a statutory body established under a dedicated Space Activities Act.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "1 and 2 are correct. 3 is wrong: IN-SPACe was set up in 2020 as an autonomous nodal agency under the Department of Space by a Union Cabinet decision; India has no dedicated Space Activities Act yet (the Indian Space Policy 2023 and NGP 2024 guide it). PIB (Aug 2026): space economy ~US$9 bn; ~440 start-ups; 113 authorisations to 52 non-government entities.",
+    "subject": "Science & Technology",
+    "theme": "Space sector reforms",
+    "micro_topic": "IN-SPACe / space economy / FDI limits",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "With reference to the Piprahwa relics of the Buddha, recently on exposition in Arunachal Pradesh, consider the following statements:\n1. The Piprahwa stupa was excavated in 1898 by William Claxton Peppe.\n2. Piprahwa lies near the Nepal border in Uttar Pradesh and is considered one of two leading candidates for ancient Kapilavastu, the other being Tilaurakot.\n3. Tawang Monastery, the first venue of the exposition, belongs to the Nyingma school of Tibetan Buddhism.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "1 and 2 are correct. 3 is wrong: Tawang Monastery (founded 1680-81 by Merak Lama Lodre Gyatso) belongs to the Gelug school. The exposition ran 31 Oct-20/21 Nov 2026 (Tawang, Bomdila, Namsai's Golden Pagoda), organised with the International Buddhist Confederation and the National Museum.",
+    "subject": "Art & Culture",
+    "theme": "Buddhism and heritage",
+    "micro_topic": "Piprahwa relics / Kapilavastu",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "At COP31 (Antalya), India urged developed countries to meet their climate-finance obligations and stressed equity and CBDR-RC. With reference to the principle of Common But Differentiated Responsibilities and Respective Capabilities (CBDR-RC), consider the following statements:\n1. It is enshrined in the UNFCCC, 1992.\n2. It finds expression in Principle 7 of the Rio Declaration, 1992.\n3. Under the Kyoto Protocol, India as a developing country was bound by quantified emission-reduction targets.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1 and 2 only"
+    ],
+    "answer": "(d)",
+    "explanation": "1 and 2 are correct (UNFCCC Art. 3(1); Rio Principle 7). 3 is wrong: Kyoto's binding targets applied only to Annex I (developed) parties. New at COP31: India's opening statement (reported 10 Nov) invoked Article 9.1 of the Paris Agreement, called for adaptation finance and just transition, and flagged concern about exceeding 1.5 C.",
+    "subject": "Environment",
+    "theme": "Climate negotiations",
+    "micro_topic": "CBDR-RC / COP31 India statement",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to India-Egypt relations in the context of Commerce Minister Piyush Goyal's visit to Cairo (14-15 November 2026), consider the following statements:\n1. Egypt became a full member of BRICS in 2024.\n2. The African Export-Import Bank (Afreximbank) is headquartered in Cairo.\n3. Egypt is a member of the G20.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 3 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "1 and 2 are correct (Egypt joined BRICS in January 2024; Afreximbank is headquartered in Cairo). 3 is wrong: Egypt is not a G20 member (the African Union is, and South Africa is the only African country member). Reported: bilateral trade ~US$6.5 bn; ~70 Indian companies with >US$5 bn invested; 7th Joint Trade Committee on 15 Nov.",
+    "subject": "International Relations",
+    "theme": "India-West Asia/Africa",
+    "micro_topic": "India-Egypt economic ties",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Under the Seventh Schedule of the Constitution of India, 'Public health and sanitation; hospitals and dispensaries' is an entry in the:",
+    "options": [
+      "(a) Union List",
+      "(b) State List",
+      "(c) Concurrent List",
+      "(d) Residuary list, with Parliament alone competent to legislate"
+    ],
+    "answer": "(b)",
+    "explanation": "It is Entry 6 of the State List (List II), so states primarily own health delivery and spending; the Centre acts through Concurrent-List entries (e.g. population control and family planning, medical education/profession) and Centrally Sponsored Schemes. Article 47 (DPSP) casts a duty on the State to raise nutrition and improve public health.",
+    "subject": "Polity & Governance",
+    "theme": "Federalism",
+    "micro_topic": "Seventh Schedule - health",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "The Suez Canal, in the news in the context of India-Egypt trade and Red Sea shipping, directly connects which of the following?",
+    "options": [
+      "(a) Mediterranean Sea and Red Sea",
+      "(b) Red Sea and Arabian Sea",
+      "(c) Persian Gulf and Mediterranean Sea",
+      "(d) Black Sea and Mediterranean Sea"
+    ],
+    "answer": "(a)",
+    "explanation": "The Suez Canal links the Mediterranean Sea (Port Said) with the Red Sea (via the Gulf of Suez), shortening the Asia-Europe route by avoiding the Cape of Good Hope. The Bab-el-Mandeb joins the Red Sea to the Gulf of Aden/Arabian Sea; the Bosphorus links the Black Sea to the Sea of Marmara.",
+    "subject": "Geography",
+    "theme": "Straits and canals",
+    "micro_topic": "Suez Canal",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  }
+]

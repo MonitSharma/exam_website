@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "book_topics_2026_11_22_01",
+    "question_number": 1,
+    "question": "Which parliamentary committee examines the assurances, promises and undertakings given by ministers on the floor of the House and reports how far they have been carried out?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Committee on Subordinate Legislation"
+      },
+      {
+        "key": "b",
+        "text": "Committee on Petitions"
+      },
+      {
+        "key": "c",
+        "text": "Committee on Government Assurances"
+      },
+      {
+        "key": "d",
+        "text": "Estimates Committee"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The Committee on Government Assurances (15 members in the Lok Sabha, 10 in the Rajya Sabha) tracks ministers' floor commitments. Subordinate Legislation checks delegated rules; Petitions handles petitions on Bills and public matters; Estimates suggests economies in expenditure.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Committee on Government Assurances",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_02",
+    "question_number": 2,
+    "question": "Consider the following committees of the Lok Sabha:\n1. Business Advisory Committee\n2. Rules Committee\n3. General Purposes Committee\n4. Committee of Privileges\nOf which of the above is the Speaker the ex officio chairman?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The Speaker chairs the Business Advisory, Rules and General Purposes Committees. The Committee of Privileges (15 members) is headed by a member the Speaker nominates, not by the Speaker.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Committees chaired by the Speaker",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_03",
+    "question_number": 3,
+    "question": "With reference to the curative petition in the Supreme Court of India, consider the following statements:\n1. The remedy was evolved in Rupa Ashok Hurra v. Ashok Hurra (2002).\n2. It can ordinarily be filed only after a review petition against the judgment has been dismissed.\n3. It must be certified by a Senior Advocate.\n4. It is expressly provided for in Article 137 of the Constitution.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 4 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2, 3 and 4"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The curative petition is judge-made, built on the Court's inherent powers to prevent abuse of process and gross miscarriage of justice. Article 137 provides only for review. The petition goes first to the three senior-most judges and, if available, the judges who gave the judgment.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Curative petition - Rupa Ashok Hurra (2002)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_04",
+    "question_number": 4,
+    "question": "Consider the following statements about the Supreme Court of India:\n1. The Chief Justice of India, with the previous consent of the President, may request a retired judge of the Supreme Court to sit and act as a judge of the Supreme Court.\n2. Under the same provision, a retired High Court judge who is duly qualified for appointment to the Supreme Court may also be so requested.\n3. Ad hoc judges under Article 127 are appointed by the President when there is a lack of quorum.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Article 128 covers retired Supreme Court judges and duly qualified retired High Court judges. Under Article 127 the Chief Justice of India (not the President) appoints a High Court judge as ad hoc judge, with the President's previous consent and after consulting the Chief Justice of that High Court.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Articles 127 and 128 - ad hoc and retired judges (PYQ-pattern 2021)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_05",
+    "question_number": 5,
+    "question": "Consider the following statements:\n1. The Contempt of Courts Act, 1971 was enacted following the report of the H.N. Sanyal Committee.\n2. The Constitution empowers the Supreme Court and the High Courts to punish for contempt of themselves.\n3. The Constitution defines civil contempt and criminal contempt.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Articles 129 and 215 make the Supreme Court and High Courts courts of record with power to punish for contempt. The definitions of civil and criminal contempt are in Section 2 of the 1971 Act, not in the Constitution.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Contempt of court - Arts 129/215 and the 1971 Act (PYQ-pattern 2022)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_06",
+    "question_number": 6,
+    "question": "In the context of judicial activism in India, the term ‘continuing mandamus’ refers to:",
+    "options": [
+      {
+        "key": "a",
+        "text": "A writ that lapses automatically when the government changes"
+      },
+      {
+        "key": "b",
+        "text": "A writ directing Parliament to enact a law on a given subject"
+      },
+      {
+        "key": "c",
+        "text": "A writ of mandamus issued against private individuals"
+      },
+      {
+        "key": "d",
+        "text": "The court keeping a case pending and issuing periodic directions to monitor executive compliance, as in the Vineet Narain (CBI independence) case"
+      }
+    ],
+    "answer": "d",
+    "explanation": "In Vineet Narain v. Union of India (1997), the hawala/CBI case, the Court kept the matter open and supervised the investigating agencies through repeated orders. Mandamus does not ordinarily lie against a private person, and courts cannot direct a legislature to legislate.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Continuing mandamus - Vineet Narain",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_07",
+    "question_number": 7,
+    "question": "Consider the following pairs:\nArticle : Provision\n1. Article 137 : Review of judgments or orders by the Supreme Court\n2. Article 139A : Transfer of certain cases\n3. Article 141 : Law declared by the Supreme Court binding on all courts\n4. Article 145 : Power of the Supreme Court to punish for contempt\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "Only three"
+      },
+      {
+        "key": "d",
+        "text": "All four"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Article 145 deals with rules of court. The contempt power flows from Article 129 (court of record). Pairs 1-3 are correct.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Supreme Court - Articles (matching)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_08",
+    "question_number": 8,
+    "question": "Consider the following pairs:\nDoctrine : Core idea\n1. Eclipse : A pre-Constitution law inconsistent with a Fundamental Right becomes dormant, not dead, and revives if the inconsistency is removed\n2. Severability : Only the offending part of a statute is struck down if it can be separated from the rest\n3. Pith and substance : A legislature cannot do indirectly what it cannot do directly\n4. Colourable legislation : Where a law incidentally trenches on another List, its true nature and character decide its validity\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "Only three"
+      },
+      {
+        "key": "d",
+        "text": "All four"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Pairs 3 and 4 are swapped. ‘What cannot be done directly cannot be done indirectly’ is colourable legislation (K.C. Gajapati Narayan Deo, 1953). The ‘true nature and character’ test is pith and substance (Prafulla Kumar Mukherjee, 1947). Eclipse: Bhikaji Narain Dhakras (1955). Severability rests on Article 13.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Doctrines of judicial review (matching)",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_09",
+    "question_number": 9,
+    "question": "Consider the following statements:\n1. The Ninth Schedule was added by the Constitution (First Amendment) Act, 1951.\n2. In I.R. Coelho (2007), the Supreme Court held that laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure.\n3. In the same case, the Supreme Court declared the Ninth Schedule itself unconstitutional.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "24 April 1973 is the date of Kesavananda Bharati. The nine-judge bench in Coelho did not strike down the Ninth Schedule. It held that inclusion there gives no blanket immunity for laws added after that date if they damage the basic structure, including the rights in Articles 14, 19 and 21.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Ninth Schedule after I.R. Coelho (2007)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_10",
+    "question_number": 10,
+    "question": "With reference to the removal of a judge of the Supreme Court of India, consider the following statements:\n1. A removal motion must be signed by at least 100 members of the Lok Sabha or 50 members of the Rajya Sabha.\n2. The Speaker or the Chairman may admit the motion or refuse to admit it.\n3. The inquiry committee consists of the Chief Justice of India or a Supreme Court judge, a Chief Justice of a High Court and a distinguished jurist.\n4. The Constitution defines ‘proved misbehaviour’ and ‘incapacity’.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The procedure is in the Judges (Inquiry) Act, 1968; the grounds come from Article 124(4), which does not define them. The motion then needs a special majority in each House in the same session. No Supreme Court judge has been removed so far (the 1993 motion against Justice V. Ramaswami failed in the Lok Sabha).",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Parliamentary Committees, Supreme Court, Judicial Review, Judicial Activism (Pass-2 revision round)",
+    "micro_topic": "Removal of a Supreme Court judge - Judges (Inquiry) Act 1968 (PYQ-pattern 2019)",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_11",
+    "question_number": 11,
+    "question": "Which one of the following is NOT an indicator used in UNDP's Human Development Index (HDI)?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Life expectancy at birth"
+      },
+      {
+        "key": "b",
+        "text": "Expected years of schooling"
+      },
+      {
+        "key": "c",
+        "text": "Gross National Income per capita in PPP terms"
+      },
+      {
+        "key": "d",
+        "text": "Infant mortality rate"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The HDI (UNDP, first published 1990, conceived by Mahbub ul Haq with Amartya Sen) has three dimensions: health (life expectancy at birth), education (expected and mean years of schooling) and standard of living (GNI per capita, PPP). Infant mortality is used in the PQLI, not the HDI.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "HDI - components",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_12",
+    "question_number": 12,
+    "question": "Consider the following statements:\n1. The Gender Development Index (GDI) is the ratio of the female HDI to the male HDI.\n2. The Gender Inequality Index (GII) covers reproductive health, empowerment and the labour market.\n3. The Inequality-adjusted HDI (IHDI) is higher than the HDI for countries with high inequality.\n4. The global Multidimensional Poverty Index is published by UNDP with the Oxford Poverty and Human Development Initiative (OPHI).\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1, 2 and 4 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The IHDI discounts the HDI for inequality, so it equals the HDI only under perfect equality and falls further below it as inequality rises. GII indicators: maternal mortality, adolescent births, parliamentary seats, secondary education and labour-force participation.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "GDI, GII, IHDI and MPI",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_13",
+    "question_number": 13,
+    "question": "The Physical Quality of Life Index (PQLI), developed by Morris David Morris in the 1970s, combines which of the following?\n1. Basic literacy rate\n2. Infant mortality rate\n3. Life expectancy at age one\n4. Per capita income\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "key": "a",
+        "text": "1, 3 and 4 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "PQLI deliberately leaves out income and measures outcomes only. This is the trap against the HDI, which includes GNI per capita.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "Physical Quality of Life Index (PQLI)",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_14",
+    "question_number": 14,
+    "question": "Consider the following statements:\n1. The Kuznets curve hypothesises that income inequality first rises and then falls as per capita income increases.\n2. The Environmental Kuznets Curve applies a similar inverted-U relationship to environmental degradation and per capita income.\n3. The Kuznets curve predicts that inequality falls continuously from the start of industrialisation.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Kuznets' curve is an inverted U: inequality rises in early industrialisation and declines later. Statement 3 contradicts the hypothesis. Both curves are empirical hypotheses and are contested, not laws.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "Kuznets curve and the Environmental Kuznets Curve",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_15",
+    "question_number": 15,
+    "question": "Arrange the following in chronological order of enactment:\n1. Monopolies and Restrictive Trade Practices (MRTP) Act\n2. Industries (Development and Regulation) Act\n3. Foreign Exchange Regulation Act (FERA)\n4. Competition Act\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "key": "a",
+        "text": "2-1-3-4"
+      },
+      {
+        "key": "b",
+        "text": "1-2-3-4"
+      },
+      {
+        "key": "c",
+        "text": "2-3-1-4"
+      },
+      {
+        "key": "d",
+        "text": "3-2-1-4"
+      }
+    ],
+    "answer": "a",
+    "explanation": "IDRA 1951 → MRTP 1969 → FERA 1973 → Competition Act 2002, which replaced the MRTP Act. FERA itself gave way to FEMA in 1999.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "Economic and industrial legislation - chronology",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_16",
+    "question_number": 16,
+    "question": "An economy saves and invests 30% of its GDP, and its incremental capital-output ratio (ICOR) is 5. According to the Harrod-Domar model, its approximate growth rate is:",
+    "options": [
+      {
+        "key": "a",
+        "text": "1.5%"
+      },
+      {
+        "key": "b",
+        "text": "15%"
+      },
+      {
+        "key": "c",
+        "text": "6%"
+      },
+      {
+        "key": "d",
+        "text": "25%"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Growth = savings rate ÷ ICOR = 30 ÷ 5 = 6%. A lower ICOR means capital is used more efficiently: the same savings then give faster growth.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "Harrod-Domar model and ICOR",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_17",
+    "question_number": 17,
+    "question": "Under the revised MSME classification in force from 1 April 2025, a ‘small’ enterprise is one with:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Investment up to ₹10 crore and turnover up to ₹50 crore"
+      },
+      {
+        "key": "b",
+        "text": "Investment up to ₹125 crore and turnover up to ₹500 crore"
+      },
+      {
+        "key": "c",
+        "text": "Investment up to ₹50 crore and turnover up to ₹250 crore"
+      },
+      {
+        "key": "d",
+        "text": "Investment up to ₹25 crore and turnover up to ₹100 crore"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The 2025 limits are micro ₹2.5 cr / ₹10 cr, small ₹25 cr / ₹100 cr and medium ₹125 cr / ₹500 cr, the same for manufacturing and services. The first and third options are the old 2020 limits for small and medium; the fourth is the new medium limit.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "MSME classification revised from 1 April 2025 (PYQ-pattern 2023)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_18",
+    "question_number": 18,
+    "question": "Consider the following statements:\n1. The National Manufacturing Policy, 2011 aimed to raise manufacturing's share of GDP to 25% by 2022.\n2. The National Manufacturing Policy, 2011 provided for National Investment and Manufacturing Zones (NIMZs).\n3. Under the SEZ Act, 2005, a Special Economic Zone is deemed to be a territory outside the customs territory of India for authorised operations.\n4. The National Manufacturing Policy, 2011 aimed to create 100 million jobs within a decade.\nHow many of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "Only three"
+      },
+      {
+        "key": "d",
+        "text": "All four"
+      }
+    ],
+    "answer": "d",
+    "explanation": "All four are correct. NIMZs were planned as large integrated industrial townships, distinct from export-oriented SEZs. Manufacturing has stayed far short of the 25% goal, which is useful for the Mains question on stagnation.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 6-7: Growth & Development; Industry (Pass-2 revision round)",
+    "micro_topic": "National Manufacturing Policy 2011 and the SEZ Act 2005",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_19",
+    "question_number": 19,
+    "question": "The Indian Association, founded at Calcutta in 1876, was established by:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Surendranath Banerjea and Ananda Mohan Bose"
+      },
+      {
+        "key": "b",
+        "text": "Dadabhai Naoroji and Pherozeshah Mehta"
+      },
+      {
+        "key": "c",
+        "text": "M.G. Ranade and G.V. Joshi"
+      },
+      {
+        "key": "d",
+        "text": "A.O. Hume and W.C. Bonnerjee"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It grew out of younger nationalists' dissatisfaction with the British Indian Association. Its campaigns included the ICS age-limit agitation. Ranade was linked to the Poona Sarvajanik Sabha (1870); Hume and Bonnerjee to the INC (1885).",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Indian Association, 1876",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_20",
+    "question_number": 20,
+    "question": "Consider the following statements:\n1. The Indian Councils Act, 1892 allowed members to discuss the budget but not to vote on it.\n2. It brought in an indirect element of election through recommendations by bodies such as universities and municipalities.\n3. The Moderates demanded that the ICS examination be held simultaneously in India and England.\n4. The Moderates demanded complete independence from British rule.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 4 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The Moderates used constitutional methods (petitions, resolutions, meetings) and sought reforms within British rule: expanded councils, Indianisation of services, lower land revenue and less military spending. Purna Swaraj came only at Lahore in 1929.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Moderates and the Indian Councils Act, 1892",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_21",
+    "question_number": 21,
+    "question": "With reference to the Swadeshi Movement, consider the following statements:\n1. The National Council of Education was set up in 1906.\n2. Aurobindo Ghosh was the principal of the Bengal National College.\n3. The Swadesh Bandhab Samiti was founded by Bal Gangadhar Tilak in Poona.\n4. Rabindranath Tagore composed ‘Amar Sonar Bangla’ in the context of the partition of Bengal.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 4 only"
+      },
+      {
+        "key": "c",
+        "text": "3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The Swadesh Bandhab Samiti was founded by Ashwini Kumar Dutta at Barisal. It was one of the volunteer samitis that mobilised the masses. ‘Amar Sonar Bangla’ (1905) is now Bangladesh's national anthem.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Swadeshi - national education and samitis (PYQ-pattern 2019)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_22",
+    "question_number": 22,
+    "question": "Consider the following pairs (leader : region where he led the Swadeshi movement):\n1. Lala Lajpat Rai and Ajit Singh : Punjab\n2. Syed Haider Raza : Delhi\n3. V.O. Chidambaram Pillai : Madras Presidency\n4. Bal Gangadhar Tilak : Bengal\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "Only three"
+      },
+      {
+        "key": "d",
+        "text": "All four"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Tilak led the movement in Poona and Bombay. Chidambaram Pillai also launched the Swadeshi Steam Navigation Company at Tuticorin.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Swadeshi outside Bengal - leaders and regions",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_23",
+    "question_number": 23,
+    "question": "The All India Muslim League was founded in:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Aligarh, October 1906"
+      },
+      {
+        "key": "b",
+        "text": "Lucknow, December 1916"
+      },
+      {
+        "key": "c",
+        "text": "Dacca, December 1906"
+      },
+      {
+        "key": "d",
+        "text": "Lahore, March 1940"
+      }
+    ],
+    "answer": "c",
+    "explanation": "It was founded at Dacca on 30 December 1906, with the Aga Khan, Nawab Salimullah of Dacca and Nawab Mohsin-ul-Mulk prominent. It followed the Simla Deputation to Lord Minto (1 October 1906) led by the Aga Khan. Lucknow 1916 is the Pact; Lahore 1940 is the Pakistan Resolution.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "All India Muslim League, 1906",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_24",
+    "question_number": 24,
+    "question": "Consider the following revolutionaries:\n1. Sohan Singh Bhakna\n2. Kartar Singh Sarabha\n3. Barindra Kumar Ghosh\n4. Pulin Behari Das\nWho among the above was/were associated with the Ghadar Party?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "2 and 4 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Sohan Singh Bhakna was the Ghadar Party's first president, and Kartar Singh Sarabha was hanged after the failed 1915 rising. Barindra Ghosh led the Jugantar group (Alipore case, 1908). Pulin Behari Das organised the Dacca Anushilan Samiti.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Ghadar Party - associated revolutionaries (PYQ-pattern 2022)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_25",
+    "question_number": 25,
+    "question": "Consider the following statements:\n1. Madame Bhikaji Cama unfurled a flag of Indian independence at the International Socialist Congress at Stuttgart in 1907.\n2. Virendranath Chattopadhyaya and Bhupendranath Dutta were associated with the Berlin Committee for Indian Independence during the First World War.\n3. The Provisional Government of India set up at Kabul in 1915 had Raja Mahendra Pratap as President and Barkatullah as Prime Minister.\nHow many of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "All three"
+      },
+      {
+        "key": "d",
+        "text": "None"
+      }
+    ],
+    "answer": "c",
+    "explanation": "All three are correct. A common trap names Paris for Cama's flag: she worked from Paris, but unfurled the flag at Stuttgart in Germany. The Berlin Committee (1915) worked with the German Foreign Office.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Revolutionaries abroad - Stuttgart, Berlin, Kabul",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_26",
+    "question_number": 26,
+    "question": "Consider the following pairs:\n1. Natal Indian Congress : 1894\n2. Indian Opinion : 1903\n3. Phoenix Settlement : near Johannesburg, set up with Hermann Kallenbach\n4. Tolstoy Farm : 1910\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 4 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Phoenix Settlement (1904) was near Durban. Tolstoy Farm (1910) was the one near Johannesburg, set up with Kallenbach's help. This swap is a common trap.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Gandhi in South Africa (matching)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_27",
+    "question_number": 27,
+    "question": "Gandhi, who returned to India on 9 January 1915, regarded which leader as his political guru?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bal Gangadhar Tilak"
+      },
+      {
+        "key": "b",
+        "text": "Pherozeshah Mehta"
+      },
+      {
+        "key": "c",
+        "text": "Dadabhai Naoroji"
+      },
+      {
+        "key": "d",
+        "text": "Gopal Krishna Gokhale"
+      }
+    ],
+    "answer": "d",
+    "explanation": "On Gokhale's advice Gandhi spent his first year travelling across India before taking up political work. 9 January is now marked as Pravasi Bharatiya Divas.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 10-15: Beginning of Modern Nationalism to the Emergence of Gandhi (Pass-2 revision round)",
+    "micro_topic": "Gandhi's return, 1915",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_28",
+    "question_number": 28,
+    "question": "The escape velocity from the Earth's surface is approximately:",
+    "options": [
+      {
+        "key": "a",
+        "text": "11.2 km/s"
+      },
+      {
+        "key": "b",
+        "text": "7.9 km/s"
+      },
+      {
+        "key": "c",
+        "text": "16.7 km/s"
+      },
+      {
+        "key": "d",
+        "text": "3.1 km/s"
+      }
+    ],
+    "answer": "a",
+    "explanation": "About 7.9 km/s is the speed needed for a circular orbit near the surface. About 3.1 km/s is the orbital speed at geostationary altitude. Escape velocity, √(2GM/R), is √2 times the near-surface orbital speed.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "Escape velocity",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_29",
+    "question_number": 29,
+    "question": "With reference to ISRO's PSLV, consider the following statements:\n1. PSLV-CA (Core Alone) flies without strap-on motors.\n2. PSLV-XL uses six extended strap-on motors.\n3. PSLV-DL and PSLV-QL use two and four strap-on motors respectively.\n4. The PSLV Orbital Experimental Module (POEM) uses the spent fourth stage as an orbital platform for experiments.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "d",
+    "explanation": "All four are correct. The strap-on count sets the payload class. POEM reuses the PS4 stage, which would otherwise become debris, for in-orbit experiments.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "PSLV variants and POEM",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_30",
+    "question_number": 30,
+    "question": "Consider the following statements:\n1. ISRO's Vikas engine uses earth-storable hypergolic propellants based on UDMH and nitrogen tetroxide.\n2. A semi-cryogenic engine uses liquid oxygen with refined kerosene.\n3. Hypergolic propellants need an external igniter to start combustion.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Hypergolic propellants ignite on contact with each other, so no igniter is needed. That makes them useful for restartable stages. Semi-cryogenic (LOX + kerosene) is denser and cheaper to handle than a full cryogenic (LOX + LH2) system.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "Rocket propellants - hypergolic, semi-cryogenic",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_31",
+    "question_number": 31,
+    "question": "Why are Synthetic Aperture Radar (SAR) satellites such as RISAT especially useful for disaster monitoring?",
+    "options": [
+      {
+        "key": "a",
+        "text": "They use passive sensors that record reflected sunlight"
+      },
+      {
+        "key": "b",
+        "text": "They can operate only from geostationary orbit"
+      },
+      {
+        "key": "c",
+        "text": "They record only thermal infrared emission"
+      },
+      {
+        "key": "d",
+        "text": "They are active microwave sensors that can image through cloud cover and at night"
+      }
+    ],
+    "answer": "d",
+    "explanation": "SAR sends out its own microwave pulses and records the echoes, so it does not depend on sunlight and can see through cloud. That is vital during cyclones and floods. Optical sensors are passive.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "Synthetic Aperture Radar (SAR)",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_32",
+    "question_number": 32,
+    "question": "Induced pluripotent stem cells (iPSCs) are:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Cells taken from the inner cell mass of a blastocyst"
+      },
+      {
+        "key": "b",
+        "text": "The totipotent cells of a zygote"
+      },
+      {
+        "key": "c",
+        "text": "Adult somatic cells reprogrammed to a pluripotent state by introducing specific genes"
+      },
+      {
+        "key": "d",
+        "text": "Cancer cells fused with B lymphocytes"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Shinya Yamanaka produced iPSCs in 2006 and shared the 2012 Nobel Prize with John Gurdon. Inner-cell-mass cells are embryonic stem cells. A zygote is totipotent. Fused myeloma-B cells are hybridomas.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "Induced pluripotent stem cells",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_33",
+    "question_number": 33,
+    "question": "Consider the following statements about DNA fingerprinting:\n1. The technique was developed by Alec Jeffreys.\n2. It relies on variable number tandem repeats (VNTRs).\n3. India's Centre for DNA Fingerprinting and Diagnostics (CDFD) is located in Hyderabad.\n4. It mainly uses protein-coding sequences, because these vary most between individuals.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 4 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Fingerprinting uses repetitive non-coding DNA. Coding regions are highly conserved. CDFD is a DBT institution; Lalji Singh is called the father of DNA fingerprinting in India.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "DNA fingerprinting",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_34",
+    "question_number": 34,
+    "question": "Hybridoma technology for producing monoclonal antibodies involves fusing:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Antibody-producing B lymphocytes with myeloma cells"
+      },
+      {
+        "key": "b",
+        "text": "T lymphocytes with fibroblasts"
+      },
+      {
+        "key": "c",
+        "text": "Stem cells with red blood cells"
+      },
+      {
+        "key": "d",
+        "text": "Plasma cells with bacteria"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Köhler and Milstein developed it in 1975 (Nobel 1984). The B cell supplies antibody specificity; the myeloma cell makes the hybrid immortal in culture.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "Monoclonal antibodies - hybridoma technology",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_35",
+    "question_number": 35,
+    "question": "Consider the following statements:\n1. Golden Rice was genetically engineered to produce beta-carotene in the grain.\n2. GM mustard DMH-11 uses the barnase-barstar system for hybrid seed production.\n3. Bt brinjal has been approved for commercial cultivation in India.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "India put a moratorium on Bt brinjal in February 2010. Neighbouring Bangladesh grows it commercially, which is the trap. Barnase makes the plant male-sterile and barstar restores fertility, which allows controlled hybrids.",
+    "subject": "Science & Tech",
+    "theme": "Science & Tech - Space technology + Biotechnology (Pass-2 revision round)",
+    "micro_topic": "GM crops - Golden Rice, DMH-11, Bt brinjal",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_36",
+    "question_number": 36,
+    "question": "Which river forms much of the western boundary between India (Uttarakhand) and Nepal?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Gandak"
+      },
+      {
+        "key": "b",
+        "text": "Kosi"
+      },
+      {
+        "key": "c",
+        "text": "Mahakali (Sharda)"
+      },
+      {
+        "key": "d",
+        "text": "Bagmati"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The Mahakali (Kali/Sharda) marks the Uttarakhand-Nepal border. The 1996 Mahakali Treaty covers the Sarada and Tanakpur barrages and the Pancheshwar project. Gandak and Kosi enter Bihar.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "India-Nepal boundary rivers",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_37",
+    "question_number": 37,
+    "question": "Consider the following statements:\n1. The Kosi is often called the ‘Sorrow of Bihar’.\n2. The Sun Kosi, Arun and Tamur unite in Nepal to form the Sapta Kosi.\n3. India and Nepal signed the Kosi Agreement in 1954.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "d",
+    "explanation": "All three are correct. The Kosi carries heavy silt and shifts course, hence the floods. The Gandak Agreement followed in 1959.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "Kosi river and the 1954 agreement",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_38",
+    "question_number": 38,
+    "question": "With reference to the Treaty of Sugauli, consider the following statements:\n1. It ended the Anglo-Nepalese War of 1814-16.\n2. It recognised the Kali river as Nepal's western boundary.\n3. Differing readings of where the Kali rises lie behind the Kalapani dispute.\n4. It was concluded during the governor-generalship of Lord Dalhousie.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The treaty was signed in 1815 and ratified in 1816, under Governor-General Lord Hastings (Moira). Dalhousie governed in 1848-56. Nepal places the Kali's source at Limpiyadhura; India places it further east, near Kalapani.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "Treaty of Sugauli and the Kali boundary",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_39",
+    "question_number": 39,
+    "question": "Consider the following statements:\n1. Recruitment of Nepali Gorkhas into the Indian and British armies is governed by the 1947 Tripartite Agreement between the UK, India and Nepal.\n2. Under the 1947 arrangement, six Gorkha regiments went to India and four to Britain.\n3. The agreement bars India from recruiting Nepali citizens after 1950.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Recruitment continued after 1950. Nepal's pause after the 2022 Agnipath scheme was a policy dispute, not a treaty bar. The arrangement is a pillar of the people-to-people ties under the open-border regime.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "Gorkha recruitment - 1947 Tripartite Agreement",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_40",
+    "question_number": 40,
+    "question": "Consider the following statements:\n1. At the Eastern Economic Forum in Vladivostok in 2019, India announced a US$1 billion line of credit for the development of Russia's Far East.\n2. The Chennai-Vladivostok (Eastern Maritime) Corridor runs through the Strait of Malacca, the South China Sea and the Sea of Japan.\n3. The Chennai-Vladivostok route passes through the Strait of Hormuz.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Hormuz is on the INSTC side (Mumbai-Bandar Abbas), not on the eastern route. Prime Minister Modi was chief guest at the 2019 EEF, where the ‘Act Far East’ approach was set out.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "India-Russia - Far East and the Eastern Maritime Corridor",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_41",
+    "question_number": 41,
+    "question": "Consider the following statements about the Shanghai Cooperation Organisation (SCO):\n1. The Shanghai Five (1996) comprised China, Russia, Kazakhstan, Kyrgyzstan and Tajikistan.\n2. Uzbekistan joined when the SCO was founded in 2001.\n3. The SCO Charter was signed at St Petersburg in 2002.\n4. English is one of the SCO's official languages.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 4 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The official languages are Russian and Chinese. The Charter entered into force in 2003.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "SCO - origins and charter",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_42",
+    "question_number": 42,
+    "question": "Which of the following are full members of the Shanghai Cooperation Organisation?\n1. Mongolia\n2. Belarus\n3. Iran\n4. Turkmenistan\n5. Afghanistan\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 5 only"
+      },
+      {
+        "key": "d",
+        "text": "3, 4 and 5 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Iran joined in 2023 and Belarus in 2024, making ten members. Mongolia and Afghanistan are observers (Afghanistan's status has been dormant since 2021). Turkmenistan stays outside because of its permanent neutrality.",
+    "subject": "International Relations",
+    "theme": "IR - India-Nepal + India-Russia / SCO (Pass-2 revision round)",
+    "micro_topic": "SCO - full members",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_43",
+    "question_number": 43,
+    "question": "In a limestone cave, calcium carbonate deposits that hang down from the ceiling are called:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Stalagmites"
+      },
+      {
+        "key": "b",
+        "text": "Lapies"
+      },
+      {
+        "key": "c",
+        "text": "Stalactites"
+      },
+      {
+        "key": "d",
+        "text": "Uvalas"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Stalactites hang from the ceiling (mnemonic: ‘c’ for ceiling); stalagmites rise from the floor; pillars form when the two meet. Lapies are grooved limestone surfaces and uvalas are merged sinkholes. Example: the Mawsmai caves in Meghalaya.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Karst depositional forms",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_44",
+    "question_number": 44,
+    "question": "Consider the following statements:\n1. A spit is a ridge of sand or shingle attached to the land at one end.\n2. A tombolo connects an island to the mainland.\n3. Lagoons can form behind offshore bars or barriers.\n4. Chilika Lake is a freshwater tectonic lake.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 4 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Chilika is a brackish-water lagoon on the Odisha coast, cut off from the sea by a sand barrier. It is India's largest coastal lagoon.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Coastal depositional landforms",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_45",
+    "question_number": 45,
+    "question": "The Narmada and the Tapi form estuaries rather than deltas mainly because they:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Drain into the Bay of Bengal"
+      },
+      {
+        "key": "b",
+        "text": "Are perennial Himalayan rivers"
+      },
+      {
+        "key": "c",
+        "text": "Carry very large sediment loads"
+      },
+      {
+        "key": "d",
+        "text": "Flow through rift valleys over hard rock, carry little sediment and meet strong tidal action at the mouth"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Hard-rock beds and rift-valley courses give little silt, and tides on the Gujarat coast scour the mouths. The east-flowing Peninsular rivers build large deltas.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Estuaries of the Narmada and Tapi",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_46",
+    "question_number": 46,
+    "question": "Consider the following statements:\n1. Barchans are crescent-shaped dunes whose horns point downwind.\n2. A seif is like a barchan but has only one wing or point; it develops when wind conditions shift.\n3. Longitudinal dunes form when sand supply is abundant and wind direction keeps changing.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "In NCERT's description, longitudinal dunes form when sand supply is poor and wind direction is constant. Barchans form where wind is constant and moderate over a uniform surface. Example: the Thar has barchans.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Aeolian dunes - barchan, seif, longitudinal",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_47",
+    "question_number": 47,
+    "question": "Consider the following statements:\nStatement-I: Caves, sinkholes and lapies develop extensively in limestone and dolomite regions.\nStatement-II: Rainwater with dissolved carbon dioxide forms a weak carbonic acid that dissolves calcium carbonate.\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I"
+      },
+      {
+        "key": "b",
+        "text": "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I"
+      },
+      {
+        "key": "c",
+        "text": "Statement-I is correct but Statement-II is incorrect"
+      },
+      {
+        "key": "d",
+        "text": "Statement-I is incorrect but Statement-II is correct"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Carbonation, a form of chemical weathering, is the process behind karst landforms. Groundwater solution then widens joints into caves.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Carbonation and karst (assertion-reason, PYQ-pattern 2024)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_48",
+    "question_number": 48,
+    "question": "Consider the following statements:\n1. Diastrophism includes orogeny, epeirogeny, earthquakes and plate tectonics.\n2. Epeirogeny involves uplift or warping of large parts of the crust, whereas orogeny is mountain building through severe folding.\n3. Volcanism is an exogenic geomorphic process.\n4. Gradation consists of degradation and aggradation.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Volcanism is endogenic, driven by internal heat. NCERT lists it beside diastrophism as the second endogenic process. Exogenic agents (water, wind, ice, waves) grade the surface by wearing it down (degradation) and building it up (aggradation).",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Endogenic processes - diastrophism",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_49",
+    "question_number": 49,
+    "question": "Consider the following statements:\n1. Incised or entrenched meanders are cut deep into hard rock; they began on gentle surfaces and deepened as the land rose.\n2. Natural levees consist of finer material than the rest of the floodplain.\n3. Alluvial fans appear as high, steep cones in arid and semi-arid climates and as low, gentle cones in humid areas.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 3 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "NCERT describes natural levees as low ridges of coarse deposits along the banks. The coarsest load drops first when floodwater spills over. Example: the Narmada's gorge and the Dhuandhar falls near Jabalpur show downcutting in hard rock.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Fluvial landforms - incised meanders, levees, alluvial fans",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_22_50",
+    "question_number": 50,
+    "question": "With reference to soil formation, consider the following statements:\n1. Parent material and topography are passive control factors.\n2. Climate is an active factor in soil formation.\n3. Time does not matter once climate and parent material are fixed.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "NCERT names five factors: parent material, topography, climate, biological activity and time. Climate and biological activity are active, and time decides soil maturity and profile development. Statement 3 is false.",
+    "subject": "Geography",
+    "theme": "Geography - NCERT-11 Physical: Geomorphic Processes + Landforms and their Evolution; Leong (Pass-2 revision round)",
+    "micro_topic": "Soil-forming factors - active vs passive",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  }
+]

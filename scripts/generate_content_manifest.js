@@ -308,7 +308,7 @@ function parseWeeklyQuizMarkdown(absPath, isoDate) {
   const questionSection = text.split(/^##\s+Part C\b/im)[0] || text;
   const answerSection = splitMarkdownSection(text, "Answers")
     || (text.match(/^##\s+Part\s+[A-Z]\s+[—-]\s+\*{0,2}Answers\b[^\n]*\n([\s\S]*?)(?=^##\s+|(?![\s\S]))/im)?.[1] || "");
-  const answers = parseMdAnswerMap(answerSection.split(/^\s*(?:\*\*)?RP?\d+[. —-]|^\s*\*\*Part\s+[A-Z]\s*[—–-]\s*Recall|^---+|^\*?Scoring guide|^\*?Auto-generated/m)[0]);
+  const answers = parseMdAnswerMap(answerSection.split(/^\s*(?:[-*]\s+)?(?:\*\*)?RP?\d+[. —-]|^\s*(?:#+\s*)?\*\*Recall [Pp]rompts?\b|^\s*\*\*Part\s+[A-Z]\s*[—–-]\s*Recall|^---+|^\*?Scoring guide|^\*?Auto-generated/m)[0]);
   const staticSubject = text.match(/^##\s+Part\s+B\s+[—-]\s+Static Subject:\s*\*{0,2}([^*\n]+?)\*{0,2}\s*(?:·|$)/im)?.[1]?.trim() || "Static";
   return parseMdQuestions(questionSection).map((item) => {
     const answer = answers.get(item.number) || {};

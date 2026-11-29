@@ -1,0 +1,715 @@
+[
+  {
+    "id": "weekly_quiz_2026_11_27_1",
+    "question_number": 1,
+    "question": "In *The Gambia v. Myanmar* (19 Nov 2026), the International Court of Justice ruled on the Rohingya. Consider the following statements:",
+    "statements": [
+      "The Court held, by 9–6, that Myanmar's State organs committed genocidal acts.",
+      "It is the first time the ICJ has found a State itself to have committed genocide.",
+      "Myanmar may appeal the judgment before the UN Security Council.",
+      "The Court fixed the exact compensation payable and ordered immediate payment."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "3 and 4 only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Held 9–6 that Myanmar committed genocidal acts, and it is the first time the ICJ has found a State itself responsible; judgments are final with no appeal, and the compensation amount was deferred (Myanmar to report within two years).",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_2",
+    "question_number": 2,
+    "question": "The Supreme Court (6 Nov 2026) settled the long-running Bhakra–Beas power-share dispute between Himachal Pradesh and Punjab/Haryana. Consider the following statements:",
+    "statements": [
+      "Himachal Pradesh's entitlement is 7.19% of the power from the Bhakra–Nangal and Beas projects.",
+      "The Supreme Court's original jurisdiction under Article 131 covers disputes between the Union and States or between States.",
+      "The Bhakra Dam is built on the river Beas."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "HP's share is 7.19% (settled under s.78, Punjab Reorganisation Act 1966) and Art. 131 gives the Supreme Court original jurisdiction over such disputes; the Bhakra Dam is on the Sutlej, not the Beas.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_3",
+    "question_number": 3,
+    "question": "The Union Cabinet approved a Viability Gap Funding (VGF) scheme for grid-scale energy storage (Rs 14,500 crore, 92 GWh). Which one of the following is correct?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "The largest share of the 92 GWh is for battery energy storage systems."
+      },
+      {
+        "key": "b",
+        "text": "60 GWh is for pumped hydro, and battery projects carry a 40% Domestic Content Requirement."
+      },
+      {
+        "key": "c",
+        "text": "Capacity is allotted to DISCOMs by nomination, without bidding."
+      },
+      {
+        "key": "d",
+        "text": "The scheme is open only to private-sector developers."
+      }
+    ],
+    "answer": "b",
+    "explanation": "60 of 92 GWh is pumped hydro (30 GWh BESS, 2 GWh emerging), with 40% DCR for BESS; capacity goes to DISCOMs through tariff-based competitive bidding, public and private.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_4",
+    "question_number": 4,
+    "question": "Consider the following statements about the Cabinet-approved Capex Support Scheme for critical-mineral processing (Rs 2,814 crore):",
+    "statements": [
+      "It is implemented by the Ministry of Mines and gives a 30% capital subsidy.",
+      "Beneficiaries are selected through bidding on the least subsidy sought.",
+      "It replaces the National Critical Mineral Mission launched in January 2025."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Ministry of Mines, 30% capex subsidy, least-subsidy bidding; it complements, not replaces, the NCMM.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_5",
+    "question_number": 5,
+    "question": "With reference to the Climate Change Performance Index (CCPI) released during COP31 (Nov 2026), which one of the following is correct?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "It is published by UNFCCC and ranks all member countries."
+      },
+      {
+        "key": "b",
+        "text": "India was ranked 28th and the top three places were left vacant because no country scored \"very high\" overall."
+      },
+      {
+        "key": "c",
+        "text": "The four categories carry equal weights of 25% each."
+      },
+      {
+        "key": "d",
+        "text": "It covers only G20 economies."
+      }
+    ],
+    "answer": "b",
+    "explanation": "India ranked 28th (from 23rd) and the top three places are vacant; the CCPI is by Germanwatch, NewClimate Institute and CAN, with GHG emissions weighted 40% and the other three categories 20% each.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_6",
+    "question_number": 6,
+    "question": "DRDO flight-tested the Pralay missile off Odisha on 5 Nov 2026. Which one of the following is NOT correct?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "It is a solid-propellant, surface-to-surface quasi-ballistic missile."
+      },
+      {
+        "key": "b",
+        "text": "It was developed by Research Centre Imarat, Hyderabad, with Bharat Dynamics Limited as partner."
+      },
+      {
+        "key": "c",
+        "text": "Its reported range is about 150–500 km."
+      },
+      {
+        "key": "d",
+        "text": "It is a surface-to-air interceptor for air defence."
+      }
+    ],
+    "answer": "d",
+    "explanation": "Pralay is a surface-to-surface missile, not an air-defence interceptor; the other options match the reported facts.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_7",
+    "question_number": 7,
+    "question": "The four Labour Codes completed one year of operation on 21 Nov 2026. Consider the following statements:",
+    "statements": [
+      "The four codes are on Wages, Industrial Relations, Social Security and Occupational Safety, Health and Working Conditions.",
+      "The Industrial Relations Code raised the threshold for prior government permission for layoff, retrenchment or closure from 100 to 300 workers.",
+      "\"Trade unions; industrial and labour disputes\" is an entry in the State List."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The four codes and the 100→300 threshold are correct; \"Trade unions; industrial and labour disputes\" is Entry 22 of the Concurrent List.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_8",
+    "question_number": 8,
+    "question": "As reported, in *Bibol Toppo v. State of Odisha* (18 Nov 2026) the Supreme Court set aside a land acquisition in a Scheduled Area for want of Gram Sabha consent. Consider the following statements:",
+    "statements": [
+      "Section 41(3) of the RFCTLARR Act, 2013 requires prior consent of the Gram Sabha/Panchayat for acquisition in Scheduled Areas.",
+      "Scheduled Areas under the Fifth Schedule are declared by the Governor of the State.",
+      "The Panchayats (Extension to the Scheduled Areas) Act was enacted in 1996."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Section 41(3) RFCTLARR requires Gram Sabha consent in Scheduled Areas and PESA dates from 1996; Scheduled Areas are declared by the President (Fifth Schedule, Para 6), not the Governor. *(Holding as reported; verify against the judgment.)*",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_9",
+    "question_number": 9,
+    "question": "The New START treaty lapsed in early 2026. Consider the following statements:",
+    "statements": [
+      "It was signed at Prague in 2010 between the United States and Russia.",
+      "Its caps included 1,550 deployed strategic warheads.",
+      "India is a party to the Nuclear Non-Proliferation Treaty (NPT)."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 3"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "New START was signed at Prague in 2010 with the 1,550 deployed-warhead cap; India is outside the NPT.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_10",
+    "question_number": 10,
+    "question": "Nepal's Prime Minister Balendra Shah visited India on 22–23 Nov 2026. Which one of the following is NOT correct?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "Eight MoUs were signed, including one between ISRO and Nepal's communications ministry on satellite communication via the South Asia Satellite."
+      },
+      {
+        "key": "b",
+        "text": "The foundation stone of the 669 MW Lower Arun hydropower project was laid."
+      },
+      {
+        "key": "c",
+        "text": "A new treaty replacing the 1950 India–Nepal Treaty of Peace and Friendship was signed."
+      },
+      {
+        "key": "d",
+        "text": "The Dharchula–Darchula motorable bridge was inaugurated."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Eight MoUs, the Lower Arun 669 MW foundation stone and the Dharchula–Darchula bridge are correct; no new treaty replaced the 1950 Treaty.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_11",
+    "question_number": 11,
+    "question": "India's National HPV Vaccination Campaign crossed 1 crore doses. Which one of the following is correct?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "It targets 14-year-old girls (about 1.15 crore a year), and the vaccines are non-live recombinant vaccines against cervical cancer."
+      },
+      {
+        "key": "b",
+        "text": "It targets boys and girls aged 9–12, using live attenuated vaccines."
+      },
+      {
+        "key": "c",
+        "text": "It was launched in 2019 and targets women above 30."
+      },
+      {
+        "key": "d",
+        "text": "HPV vaccines protect mainly against hepatitis."
+      }
+    ],
+    "answer": "a",
+    "explanation": "The campaign for 14-year-old girls (launched Feb 2026, annual cohort about 1.15 crore) uses non-live recombinant vaccines against cervical cancer.",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_12",
+    "question_number": 12,
+    "question": "The Index of Core Industries for October 2026 (base year 2022-23) was released. Consider the following statements:",
+    "statements": [
+      "Output grew 10.9% year-on-year, the highest under the new series.",
+      "The Index is compiled by the Office of the Economic Adviser, DPIIT.",
+      "The April–October 2026 cumulative growth was also 10.9%."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Growth was 10.9% (highest under the 2022-23 series) and the Index is compiled by the Office of the Economic Adviser, DPIIT; April–October cumulative growth was about 6.0%, not 10.9%. Part B",
+    "subject": "Current Affairs",
+    "theme": "Weekly current affairs recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_13",
+    "question_number": 13,
+    "question": "With reference to vaccines, consider the following statements:",
+    "statements": [
+      "mRNA vaccines deliver genetic instructions that make host cells produce an antigen protein.",
+      "The BCG vaccine contains a live attenuated organism.",
+      "The Salk-type injectable polio vaccine contains live attenuated virus."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "mRNA vaccines and BCG (live attenuated) are correct; the Salk vaccine is inactivated, while the oral Sabin vaccine is live attenuated.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_14",
+    "question_number": 14,
+    "question": "With reference to Indian space missions, consider the following statements:",
+    "statements": [
+      "Chandrayaan-3 was launched on an LVM3 launch vehicle in July 2023.",
+      "The Mars Orbiter Mission was launched on a GSLV vehicle.",
+      "A geostationary orbit lies about 36,000 km above the equator."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Chandrayaan-3 flew on LVM3 (July 2023) and geostationary altitude is about 35,786 km; the Mars Orbiter Mission was launched on PSLV-C25 (Nov 2013), not GSLV.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_15",
+    "question_number": 15,
+    "question": "Which one of the following correctly describes India's three-stage nuclear power programme?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "Stage 1 uses fast breeder reactors fuelled by thorium."
+      },
+      {
+        "key": "b",
+        "text": "Stage 1 uses enriched-uranium light water reactors, and Stage 3 uses plutonium."
+      },
+      {
+        "key": "c",
+        "text": "Stage 2 uses pressurised heavy water reactors with natural uranium."
+      },
+      {
+        "key": "d",
+        "text": "Stage 1 uses pressurised heavy water reactors with natural uranium; Stage 2 uses fast breeder reactors with plutonium; Stage 3 uses thorium–uranium-233 reactors."
+      }
+    ],
+    "answer": "d",
+    "explanation": "Bhabha's plan is PHWRs (natural uranium) → fast breeder reactors (plutonium) → thorium/U-233 reactors.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_16",
+    "question_number": 16,
+    "question": "Consider the following statements:",
+    "statements": [
+      "The CRISPR-Cas9 system uses a guide RNA to direct the Cas9 enzyme to a target DNA sequence.",
+      "The Genetic Engineering Appraisal Committee (GEAC) functions under the Ministry of Environment, Forest and Climate Change.",
+      "Bt brinjal is commercially cultivated in India."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "CRISPR-Cas9 uses guide RNA and GEAC sits under MoEFCC; Bt brinjal is not commercially cultivated (moratorium since 2010), and Bt cotton remains the only GM crop approved for commercial cultivation.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_17",
+    "question_number": 17,
+    "question": "Consider the following statements:",
+    "statements": [
+      "Optical-fibre communication relies on total internal reflection of light.",
+      "Li-Fi transmits data using visible light.",
+      "GPS satellites transmit their signals using ultrasonic waves."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Optical fibres use total internal reflection and Li-Fi uses visible light; GPS signals are microwave radio signals, not ultrasonic.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_18",
+    "question_number": 18,
+    "question": "Which one of the following pairs of disease and causative agent is NOT correctly matched?",
+    "statements": [],
+    "tail": "",
+    "options": [
+      {
+        "key": "a",
+        "text": "Lymphatic filariasis — *Plasmodium vivax*"
+      },
+      {
+        "key": "b",
+        "text": "Kala-azar — *Leishmania donovani*"
+      },
+      {
+        "key": "c",
+        "text": "Cholera — *Vibrio cholerae*"
+      },
+      {
+        "key": "d",
+        "text": "Chikungunya — Chikungunya virus (an alphavirus)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Lymphatic filariasis is caused by filarial worms such as *Wuchereria bancrofti*; *Plasmodium vivax* causes malaria.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_19",
+    "question_number": 19,
+    "question": "Consider the following statements about hydrogen production:",
+    "statements": [
+      "Green hydrogen is produced by electrolysis of water using renewable electricity.",
+      "Grey hydrogen is produced from natural gas by steam methane reforming.",
+      "Blue hydrogen is produced by electrolysis without any carbon capture."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "3 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Green hydrogen (electrolysis with renewables) and grey hydrogen (SMR from natural gas) are correct; blue hydrogen is made from fossil fuels *with* carbon capture, not by electrolysis.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  },
+  {
+    "id": "weekly_quiz_2026_11_27_20",
+    "question_number": 20,
+    "question": "Consider the following statements about semiconductor devices:",
+    "statements": [
+      "An n-type semiconductor is made by doping with a pentavalent impurity such as phosphorus.",
+      "A p-type semiconductor is made by doping with a trivalent impurity such as boron.",
+      "A light-emitting diode works by absorbing light to generate an electric current."
+    ],
+    "tail": "Which of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "n-type (pentavalent dopant) and p-type (trivalent dopant) are correct; an LED converts electrical energy into light, whereas a photodiode or solar cell converts light into current.",
+    "subject": "Static",
+    "theme": "Weekly static recall",
+    "micro_topic": "Weekly recall quiz",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "weekly-quiz"
+  }
+]

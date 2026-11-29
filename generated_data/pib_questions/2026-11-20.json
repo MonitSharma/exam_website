@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the contract signed by the Ministry of Defence on 18 November 2026 for Barak missile systems, consider: 1. It is with Israel Aerospace Industries. 2. It covers upgradation and obsolescence management of Barak Point Defence Missile Systems on Indian Navy ships. 3. It is valued at over ₹1,900 crore. Which of the above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(d)",
+    "explanation": "MoD signed a ₹1,976.40 crore contract with IAI to upgrade and manage obsolescence of Barak PDMS on Navy ships.",
+    "subject": "Internal Security",
+    "theme": "Defence Procurement",
+    "micro_topic": "Barak Point Defence Missile System upgrade",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The AI-powered semantic search platform recently launched by the Ministry of Culture:",
+    "options": [
+      "(a) Works only in English and Hindi",
+      "(b) Covers 65+ websites of the Ministry and its institutions and supports 22 Indian languages with BHASHINI",
+      "(c) Is a blockchain-based heritage ledger",
+      "(d) Replaces the Indian Culture Portal entirely"
+    ],
+    "answer": "(b)",
+    "explanation": "Per the Ministry, it draws on 65+ Ministry/institution websites and supports 22 languages with BHASHINI, with a conversational assistant and voice features.",
+    "subject": "Art & Culture",
+    "theme": "Heritage Digitisation",
+    "micro_topic": "Culture Ministry AI search platform",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "The Anti-Terror Conference 2026 held in New Delhi in November 2026 on 'Cross-Border Terrorism' was organised by:",
+    "options": [
+      "(a) National Security Council Secretariat",
+      "(b) Intelligence Bureau",
+      "(c) National Investigation Agency",
+      "(d) Bureau of Police Research and Development"
+    ],
+    "answer": "(c)",
+    "explanation": "The annual conference is organised by the NIA, a statutory agency under the NIA Act, 2008, functioning under MHA.",
+    "subject": "Internal Security",
+    "theme": "Counter-terrorism",
+    "micro_topic": "NIA Anti-Terror Conference",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]

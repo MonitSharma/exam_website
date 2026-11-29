@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Consider the following about the Cabinet approvals of 25 Nov 2026:\n1. The Second Container Terminal at Kamarajar Port is to be developed on PPP on a DBFOT basis.\n2. DBFOT stands for Design, Build, Finance, Operate and Transfer.\n3. Kamarajar Port is a Minor Port under a State Maritime Board.\nWhich is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Statements 1 and 2 are correct; Kamarajar is a major port (a company under the Companies Act), not a minor port.",
+    "subject": "Economy",
+    "theme": "Infrastructure",
+    "micro_topic": "Kamarajar Port second container terminal (DBFOT)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The SAMAVESH digital gateway of the Ministry of Social Justice and Empowerment uses which language-technology platform for its multilingual AI chatbot?",
+    "options": [
+      "(a) e-Sanjeevani",
+      "(b) BHASHINI",
+      "(c) UMANG",
+      "(d) Aadhaar eKYC"
+    ],
+    "answer": "(b)",
+    "explanation": "BHASHINI, MeitY's national language translation mission, powers the chatbot 'Samajik Sahayak'.",
+    "subject": "Polity & Governance",
+    "theme": "E-governance",
+    "micro_topic": "SAMAVESH and e-Anudaan portals",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Consider the India–Nepal outcomes of November 2026:\n1. India announced a ₹15,000 crore development package comprising grants and a rupee line of credit.\n2. The 669 MW Lower Arun hydro project is in Nepal.\n3. The package consists entirely of grants.\nWhich is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "The package is ₹3,500 crore grants plus ₹11,500 crore rupee credit, so statement 3 is wrong.",
+    "subject": "International Relations",
+    "theme": "India's Neighbourhood",
+    "micro_topic": "India–Nepal state visit November 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  }
+]

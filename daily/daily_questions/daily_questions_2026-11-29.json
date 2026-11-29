@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the reported Cabinet approval of revised constitutional amendment and delimitation bills (28 Nov 2026), consider:\n1. Cabinet approval of a Constitution Amendment Bill by itself amends the Constitution.\n2. Women's reservation under Article 334A takes effect only after a delimitation exercise based on the first Census taken after the 2023 Act came into force.\n3. Such a bill must be passed by a majority of the total membership and two-thirds of members present and voting in each House.\nWhich is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Cabinet approval only clears a bill for Parliament (1 false); Art. 334A operates after post-Census delimitation (2 true); Art. 368 special majority (3 true).",
+    "subject": "Polity & Governance",
+    "theme": "Delimitation and women's reservation",
+    "micro_topic": "Constitution amendment procedure; Art. 334A",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "As reported, the RBI recently (circular of 27 Nov 2026) reduced the minimum daily CRR maintenance from 99% to 90% of the prescribed requirement. Consider:\n1. CRR is a percentage of a bank's NDTL maintained with the RBI.\n2. The change alters the average fortnightly CRR requirement.\n3. Banks earn interest on CRR balances.\nWhich is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "1 is true; the fortnightly average requirement and CRR rate are unchanged (2 false); no interest is paid on CRR (3 false). Figures per a single digest; confirm on rbi.org.in.",
+    "subject": "Economy",
+    "theme": "RBI liquidity management",
+    "micro_topic": "CRR daily maintenance",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In A. John Kennedy v. State of Tamil Nadu (6 Nov 2026), the Supreme Court:\n1. Held that cultivation of forest land with only temporary residence does not by itself confer FDST/OTFD status under the FRA, 2006.\n2. Set up a Special Committee headed by former CJI B.R. Gavai to scrutinise orders on FRA claims.\n3. Finally held that cultivation of silk cotton in forests is a recognised forest right.\nSelect the correct answer:",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "Holding and Gavai Committee are correct; the Court only said, prima facie, that planned commercial-crop cultivation is not a recognised right (3 false).",
+    "subject": "Environment",
+    "theme": "Forest Rights Act",
+    "micro_topic": "Kennedy judgment; FDST/OTFD",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "China's Tiangong space station, in the news for hosting its first foreign astronaut, consists of which core modules, and what is the Pakistani astronaut's role?",
+    "options": [
+      "(a) Tianhe, Wentian, Mengtian; payload specialist on Shenzhou-24",
+      "(b) Zarya, Zvezda, Unity; mission specialist",
+      "(c) Kibo, Columbus, Destiny; flight engineer",
+      "(d) Tianhe, Wentian, Mengtian; mission commander"
+    ],
+    "answer": "(a)",
+    "explanation": "Tiangong = Tianhe core + Wentian + Mengtian; Pakistan's astronaut flies as a payload specialist, alongside two Chinese astronauts. Launch date reported inconsistently.",
+    "subject": "Science & Technology",
+    "theme": "Space diplomacy",
+    "micro_topic": "Tiangong; Shenzhou-24",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "In its 4 November 2026 order in Mangala Bhimrao Ingle v. Addl. Commissioner, Amravati, the Supreme Court:\n1. Referred to a larger bench the precedent that upheld disqualification norms for having more than two children.\n2. Struck down Section 14(1)(j-1) of the Maharashtra Village Panchayats Act, 1959.\n3. Did so in a case where the validity of that Maharashtra provision was not itself challenged.",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "The precedent (Javed v. State of Haryana, 2003) was referred to a larger bench; the Maharashtra provision's validity was not challenged and it was not struck down.",
+    "subject": "Society",
+    "theme": "Two-child norm",
+    "micro_topic": "Population policy and panchayat disqualification",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Regarding readjustment of Lok Sabha seats under Article 82:",
+    "options": [
+      "(a) The 42nd Amendment froze it on the 1971 Census till 2000, and the 84th Amendment (2001) extended the freeze till the first Census after 2026.",
+      "(b) The 84th Amendment froze it permanently on the 2001 Census.",
+      "(c) The 42nd Amendment froze it till 2051.",
+      "(d) Article 82 permits readjustment only on the recommendation of the Finance Commission."
+    ],
+    "answer": "(a)",
+    "explanation": "42nd Amdt (1976) froze seats on the 1971 Census till 2000; 84th Amdt (2001) extended the freeze to the first Census after 2026.",
+    "subject": "Polity & Governance",
+    "theme": "Delimitation",
+    "micro_topic": "Article 82 freeze history",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Under the Forest Rights Act, 2006, an 'Other Traditional Forest Dweller' is one who has primarily resided in and depended on the forest for bona fide livelihood needs for at least:",
+    "options": [
+      "(a) three generations (75 years) prior to 13 December 2005",
+      "(b) two generations (50 years) prior to 31 December 2006",
+      "(c) three generations (75 years) prior to 1 January 2008",
+      "(d) one generation (25 years) prior to 13 December 2005"
+    ],
+    "answer": "(a)",
+    "explanation": "FRA s.2(o): 75 years (three generations of 25 years) before 13 Dec 2005.",
+    "subject": "Environment",
+    "theme": "Forest Rights Act",
+    "micro_topic": "OTFD definition",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  }
+]

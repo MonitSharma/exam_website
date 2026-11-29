@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the Constitution of India, consider the statements:\n1. The Eighth Schedule currently recognises 22 languages.\n2. Constitution Day is observed on 26 November to mark the adoption of the Constitution by the Constituent Assembly.\n3. The Constitution came into force on 26 November 1949.\nWhich of the statements is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Adopted 26 Nov 1949 but in force 26 Jan 1950; Eighth Schedule has 22 languages.",
+    "subject": "Polity & Governance",
+    "theme": "Constitution",
+    "micro_topic": "Constitution Day and Eighth Schedule",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "National Milk Day, observed on 26 November, commemorates the birth anniversary of:",
+    "options": [
+      "(a) Dr M.S. Swaminathan",
+      "(b) Dr Verghese Kurien",
+      "(c) Dr Norman Borlaug",
+      "(d) Dr Harivansh Rai"
+    ],
+    "answer": "(b)",
+    "explanation": "Dr Verghese Kurien, architect of Operation Flood and the White Revolution.",
+    "subject": "Agriculture",
+    "theme": "Dairy",
+    "micro_topic": "National Milk Day",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which of the following is correct regarding the Asian elephant?\n1. It is listed in Schedule I of the Wildlife (Protection) Act, 1972.\n2. It is listed in Appendix I of CITES.",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 only",
+      "(c) Both 1 and 2",
+      "(d) Neither 1 nor 2"
+    ],
+    "answer": "(c)",
+    "explanation": "Asian elephant is in Schedule I of WPA 1972 and CITES Appendix I; ivory trade is banned.",
+    "subject": "Environment",
+    "theme": "Wildlife protection",
+    "micro_topic": "Ivory trafficking, legal status of elephants",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  }
+]

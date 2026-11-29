@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the Quad leaders' meeting held in Manila on 17 November 2026, consider the following statements:\n1. The leaders expressed concern about economic coercion, including arbitrary export restrictions.\n2. A joint maritime exercise involving P-8 and P-3C patrol aircraft of the four countries has been planned for 2027.\n3. The Quad is a treaty-based military alliance with a mutual-defence clause.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "1 and 2 are correct as reported (the meeting also welcomed the Quad AI Accelerator and an inaugural Quad Business Leaders' Forum planned for early 2027). 3 is wrong: the Quad is a minilateral consultative grouping with no treaty or mutual-defence obligation.",
+    "subject": "International Relations",
+    "theme": "Indo-Pacific",
+    "micro_topic": "Quad leaders' meeting, Manila, Nov 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "India's solar capacity, as per the PIB backgrounder of 17 November 2026, consider the following statements:\n1. Installed solar capacity was about 175 GW as of 31 October 2026.\n2. India's solar module manufacturing capacity is far larger than its solar cell manufacturing capacity.\n3. The PM Surya Ghar: Muft Bijli Yojana target of 1 crore rooftop households has already been achieved.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 2 and 3 only",
+      "(b) 1 and 3 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "1 and 2 are correct: ~175 GW solar (31 Oct 2026); module capacity ~192 GW vs cell capacity ~31 GW (hence ALMM List-II for cells from 1 June 2026). 3 is wrong: about 65 lakh households have been solarised against the 1 crore target.",
+    "subject": "Environment",
+    "theme": "Renewable Energy",
+    "micro_topic": "Solar capacity & manufacturing gap",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Which one of the following is correct about the RBI's Domestic Money Transfer Directions, 2026?",
+    "options": [
+      "(a) Cash pay-out to a non-account-holder beneficiary is capped at Rs 50,000 per transaction.",
+      "(b) Cash pay-out to a non-account-holder beneficiary is capped at Rs 10,000 per transaction and Rs 25,000 per month per beneficiary.",
+      "(c) The RBI prescribes a uniform fee schedule for all domestic money transfers.",
+      "(d) The Directions bring card-to-card transfers within their scope."
+    ],
+    "answer": "(b)",
+    "explanation": "Pay-out limits: Rs 10,000 per transaction and Rs 25,000 monthly per beneficiary. The Rs 50,000 figure applies to walk-in cash deposits sent via NEFT. Banks/non-bank entities set their own 'reasonable' charges; card-to-card transfers are excluded.",
+    "subject": "Economy",
+    "theme": "Banking & Payments",
+    "micro_topic": "RBI Domestic Money Transfer Directions 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "With reference to the Supreme Court's pending challenge to the Digital Personal Data Protection (DPDP) Act, 2023, consider the following statements:\n1. Section 44(3) of the DPDP Act replaced the personal-information exemption in Section 8(1)(j) of the RTI Act, 2005.\n2. Petitioners argue that the new wording operates as a blanket exemption, removing public-interest balancing.\n3. The Supreme Court has struck down Section 44(3).\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1 and 2 only"
+    ],
+    "answer": "(d)",
+    "explanation": "1 and 2 are correct (Venkatesh Nayak v. Union of India, W.P.(C) 177/2026 and connected petitions; the Court issued notice and refused an interim stay in Feb 2026). 3 is wrong: no provision has been struck down; hearings continue (17 Nov 2026 per reports).",
+    "subject": "Polity & Governance",
+    "theme": "Transparency & Privacy",
+    "micro_topic": "DPDP Act s.44(3) vs RTI s.8(1)(j)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Which one of the following is correct about the reconstruction after the 2001 Kutch (Bhuj) earthquake in Gujarat?",
+    "options": [
+      "(a) All houses were built directly by government-appointed contractors.",
+      "(b) An owner-driven model with staged cash assistance and technical guidance was used, with houses registered jointly in the names of husband and wife.",
+      "(c) The reconstruction was financed entirely from the Union Budget without multilateral loans.",
+      "(d) The National Disaster Management Authority led the reconstruction."
+    ],
+    "answer": "(b)",
+    "explanation": "Gujarat used an owner-driven reconstruction model (staged cash + technical help; joint registration). The World Bank (US$703 m) and ADB (US$350 m) lent funds. GSDMA was set up on 8 Feb 2001 (statutory in 2003); NDMA came only after the DM Act, 2005.",
+    "subject": "Geography",
+    "theme": "Disaster Management",
+    "micro_topic": "Kutch earthquake 2001 reconstruction model",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Under the Disaster Management Act, 2005, which one of the following is correct?",
+    "options": [
+      "(a) The National Disaster Management Authority is chaired by the Union Home Minister.",
+      "(b) The State Disaster Management Authority is chaired by the Chief Minister.",
+      "(c) The District Disaster Management Authority is chaired by the Superintendent of Police.",
+      "(d) The National Executive Committee is chaired by the Prime Minister."
+    ],
+    "answer": "(b)",
+    "explanation": "NDMA is chaired by the Prime Minister; SDMA by the Chief Minister; DDMA by the District Magistrate/Collector (with an elected representative as co-chair); the NEC is headed by the Union Home Secretary.",
+    "subject": "Polity & Governance",
+    "theme": "Disaster Management Institutions",
+    "micro_topic": "DM Act 2005 authorities",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In which of the following cases did the Supreme Court early on hold that citizens have a right to know about public acts of public functionaries, as part of freedom of speech and expression under Article 19(1)(a)?",
+    "options": [
+      "(a) Kesavananda Bharati v. State of Kerala (1973)",
+      "(b) State of Uttar Pradesh v. Raj Narain (1975)",
+      "(c) Maneka Gandhi v. Union of India (1978)",
+      "(d) K.S. Puttaswamy v. Union of India (2017)"
+    ],
+    "answer": "(b)",
+    "explanation": "In State of UP v. Raj Narain (1975) the Court recognised the people's right to know under Art 19(1)(a); S.P. Gupta (1982) reinforced it. The RTI Act, 2005 gives it statutory shape. Puttaswamy is the privacy case.",
+    "subject": "Polity & Governance",
+    "theme": "Fundamental Rights",
+    "micro_topic": "Right to information & Art 19(1)(a)",
+    "nature": "Conceptual",
+    "difficulty": "Hard"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "With reference to the first SCO Civilisational Dialogue Forum being hosted by India in November 2026, consider the following statements:\n1. It is being held at Purana Qila, New Delhi, from 20 to 22 November 2026.\n2. The idea of a dedicated civilisational dialogue platform under the SCO was floated by the Prime Minister at the 2025 SCO Summit in Tianjin.\n3. Its thematic sessions include language and literary traditions as well as monastic trails and philosophical traditions.\n4. It is being inaugurated by the Secretary-General of the SCO.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 2, 3 and 4",
+      "(b) 1 and 2 only",
+      "(c) 1, 2 and 3 only",
+      "(d) 3 and 4 only"
+    ],
+    "answer": "(c)",
+    "explanation": "Per PIB (19 Nov 2026), the forum is at Purana Qila, 20-22 Nov, builds on the PM's Tianjin 2025 proposal (later welcomed in the Bishkek Declaration), and has four thematic sessions incl. language/literature and monastic trails/philosophy. Statement 4 is wrong: PM Modi inaugurates it on 20 Nov.",
+    "subject": "International Relations",
+    "theme": "SCO",
+    "micro_topic": "SCO Civilisational Dialogue Forum 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Third Advance Estimates of horticultural crops for 2025-26 released in November 2026, consider the following statements:\n1. Total horticulture production is estimated at about 386.9 million tonnes, roughly 4.4% higher than in 2024-25.\n2. The total area under horticultural crops has increased over 2024-25.\n3. Vegetables contribute the largest share of production among the horticulture segments.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Production is 3,869.15 lakh tonnes (+4.36%) with vegetables at ~2,272.68 lakh tonnes (~59%). Area actually fell (about 297.21 vs 301.36 lakh ha), i.e. the rise is driven by productivity, so statement 2 is wrong.",
+    "subject": "Agriculture",
+    "theme": "Horticulture",
+    "micro_topic": "Third Advance Estimates 2025-26",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "In the Delhi 'Special Intensive Revision' (SIR) of electoral rolls, the Supreme Court on 19 November 2026 disposed of a petition on false Form 7 applications, directing the Election Commission and the Chief Electoral Officer, Delhi, to verify the allegations and take remedial steps. Form 7 is used for:",
+    "options": [
+      "(a) applying for inclusion of a new elector's name in the roll",
+      "(b) correction of entries in the existing electoral roll",
+      "(c) shifting of residence within the same constituency",
+      "(d) objecting to the proposed inclusion of a name or seeking deletion of a name from the roll"
+    ],
+    "answer": "(d)",
+    "explanation": "Form 6 = new inclusion; Form 7 = objection to inclusion/deletion; Form 8 = correction/shifting. The petition alleged mass false Form 7 filings to delete voters (Mustafabad). Source: LiveLaw alerts, 19 Nov 2026.",
+    "subject": "Polity & Governance",
+    "theme": "Electoral Roll",
+    "micro_topic": "Form 7 and SIR",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to Union Commerce Minister Piyush Goyal's visit to Italy (17-18 November 2026), consider the following statements:\n1. Both sides aim at annual bilateral trade of 20 billion euros by 2029 under the India-Italy Joint Strategic Action Plan 2025-29.\n2. He co-chaired the 23rd session of the India-Italy Joint Commission for Economic Cooperation in Rome.\n3. India's exports to Italy rose about 29.9% to roughly USD 3.92 billion in April-August 2026.\n4. Italy is the largest trading partner of India within the European Union.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 2 and 3 only",
+      "(b) 2 and 4 only",
+      "(c) 1 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "Statements 1-3 match PTI/PIB reports. Italy is India's fourth-largest trading partner in the EU, not the largest.",
+    "subject": "International Relations",
+    "theme": "India-Italy",
+    "micro_topic": "JCEC and trade targets",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Which one of the following correctly pairs the permanent bodies of the Shanghai Cooperation Organisation with their locations?",
+    "options": [
+      "(a) Secretariat - Moscow; Regional Anti-Terrorist Structure - Bishkek",
+      "(b) Secretariat - Astana; Regional Anti-Terrorist Structure - Beijing",
+      "(c) Secretariat - Beijing; Regional Anti-Terrorist Structure - Tashkent",
+      "(d) Secretariat - Tashkent; Regional Anti-Terrorist Structure - Beijing"
+    ],
+    "answer": "(c)",
+    "explanation": "The SCO has two permanent bodies: the Secretariat in Beijing and the Regional Anti-Terrorist Structure (RATS) executive committee in Tashkent. India became a full member in 2017.",
+    "subject": "International Relations",
+    "theme": "SCO",
+    "micro_topic": "SCO institutions",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Under the Constitution of India, the superintendence, direction and control of the preparation of electoral rolls for elections to Parliament and State Legislatures is vested in the Election Commission by:",
+    "options": [
+      "(a) Article 326",
+      "(b) Article 324",
+      "(c) Article 243K",
+      "(d) Article 327"
+    ],
+    "answer": "(b)",
+    "explanation": "Article 324 vests superintendence, direction and control of electoral rolls and the conduct of elections in the ECI. Art 326 provides adult suffrage; Art 327 empowers Parliament to make election laws; Art 243K concerns State Election Commissions for local bodies.",
+    "subject": "Polity & Governance",
+    "theme": "Constitutional Bodies",
+    "micro_topic": "Article 324 Election Commission",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  }
+]

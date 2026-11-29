@@ -1,11 +1,25 @@
 {
   "weeks": [
     {
+      "id": "2026-11-29-library",
+      "label": "CA & PIB · week of 2026-11-29",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+      "libraryDerived": true,
+      "sourceCount": 2
+    },
+    {
+      "id": "2026-11-22-library",
+      "label": "CA & PIB · week of 2026-11-22",
+      "source": "daily/daily_pib/PIB_2026-11-24.md",
+      "libraryDerived": true,
+      "sourceCount": 14
+    },
+    {
       "id": "2026-11-15-library",
       "label": "CA & PIB · week of 2026-11-15",
       "source": "daily/daily_current_affairs/UPSC_CA_2026-11-15.md",
       "libraryDerived": true,
-      "sourceCount": 2
+      "sourceCount": 14
     },
     {
       "id": "2026-11-08-library",
@@ -17171,6 +17185,132 @@
       "libraryDerived": true
     },
     {
+      "id": "2026-11-15-library-india-sarnath",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Sarnath",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "scope": "india",
+      "lat": 25.38,
+      "lon": 83.02,
+      "topic": "Briefing geography",
+      "hook": "Uttar Pradesh · mentioned 2026-11-16",
+      "fact": "lics, stupas, sites); NCERT Ancient India. Nudge: add a Buddhist-sites table (Lumbini, Kapilavastu/Piprahwa, Bodh Gaya, Sarnath, Kushinagar) with Arunachal's Tawang/Namsai.",
+      "locate": "Approximate study anchor for Sarnath, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+          "date": "2026-11-16",
+          "cadence": "daily",
+          "excerpt": "lics, stupas, sites); NCERT Ancient India. Nudge: add a Buddhist-sites table (Lumbini, Kapilavastu/Piprahwa, Bodh Gaya, Sarnath, Kushinagar) with Arunachal's Tawang/Namsai."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-united-states-of-america-united-states-of-america",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "United States of America",
+      "country": "United States of America",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 39.5385,
+      "lon": -97.4826,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-18",
+      "fact": "221 in Kutch); 7,633 villages in 181 talukas; GSDMA set up 8 Feb 2001, statutory under Gujarat SDM Act 2003; World Bank US$703 m + ADB US$350 m; houses jointly registered in husband-wife names; UN Sasakawa Award 2003; BIS withdrew the proposed Zone VI seismic code on 3 Mar 2026, so Zones II–V still apply. - Notebook: GS1 Geography (Natural Hazards) / GS3 Disaster Management. - Static anchor: Shankar — Disaster Management; NCERT/Spectrum — Earthquakes & Seismic Zones. Nudge: add a \"Kutch 2001 → DM Act 2005 → NDMA\" timeline; mark Bhuj/Kutch on the seismic-zone map.",
+      "locate": "Approximate study anchor for United States of America, United States of America. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-18.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-18.md",
+          "date": "2026-11-18",
+          "cadence": "daily",
+          "excerpt": "221 in Kutch); 7,633 villages in 181 talukas; GSDMA set up 8 Feb 2001, statutory under Gujarat SDM Act 2003; World Bank US$703 m + ADB US$350 m; houses jointly registered in husband-wife names; UN Sasakawa Award 2003; BIS withdrew the proposed Zone VI seismic code on 3 Mar 2026, so Zones II–V still apply. - Notebook: GS1 Geography (Natural Hazards) / GS3 Disaster Management. - Static anchor: Shankar — Disaster Management; NCERT/Spectrum — Earthquakes & Seismic Zones. Nudge: add a \"Kutch 2001 → DM Act 2005 → NDMA\" timeline; mark Bhuj/Kutch on the seismic-zone map."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-18.md",
+          "date": "2026-11-18",
+          "cadence": "pib",
+          "excerpt": "reconstruction model; about 1.87 lakh of ~2.15 lakh targeted houses (87%) rebuilt by Jan 2004. World Bank and ADB lent US$703 million and US$350 million. Magnitude 6.9 (Indian estimate) vs Mw 7.7 (USGS). Notebook: GS3 Disaster Management (institutional lessons; link to DM Act 2005)."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+          "date": "2026-11-16",
+          "cadence": "daily",
+          "excerpt": "2. India's space economy at ~US$9 bn; private-sector reforms in numbers (PIB factsheet, Aug 2026; backgrounder cited 14–15 Nov) — Science & Technology - Exam angle: Post-2020 reforms (IN-SPACe, NSIL, Indian Space Policy 2023, NGP 2024) moved India from state monopoly to a hybrid ecosystem. Mains-ready: ISRO as R&D/strategic lead, private sector in manufacturing/launch/services. - Memorise: Space economy ~US$9 bn → US$40–45 bn in a decade (target); start-ups 1 (2014) → ~440; private investment US$618.5 mn by Mar 2026; 113 authorisations to 52 non-government entities; FDI (Feb 2024): 74% satellites, 49% launch vehicles/spaceports (automatic rou"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-16.md",
+          "date": "2026-11-16",
+          "cadence": "pib",
+          "excerpt": "IN-SPACe: PIB backgrounder — India's space economy (15 Nov 2026) — GS3 Science & Technology / Economy - Space economy ≈ US$9 bn (Aug 2026) vs ~US$8.4 bn (2023); projected US$40–45 bn over the next decade (Union minister's statements, Aug 2026). - ~440 space start-ups; IN-SPACe has granted 113 authorisations to 52 non-government entities (NGEs). - Context: 2020 space-sector reforms opened the sector to private players via IN-SPACe (single-window promoter and regulator); NSIL is the commercial arm. - Link: Space Activities Bill / Indian Space Policy 2023 themes in GS3."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-egypt-egypt",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Egypt",
+      "country": "Egypt",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 26.1862,
+      "lon": 29.4458,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-16",
+      "fact": "5. Commerce Minister Piyush Goyal in Cairo: India–Egypt Joint Trade Committee — International Relations - Exam angle: Egypt = Suez Canal chokepoint, BRICS member (2024), Africa/West Asia gateway. (Reported by the Ministry/news roundups of 14–15 Nov; verify specifics in PIB.) - Memorise: bilateral trade ≈ US$6.5 bn; ~70 Indian firms, >US$5 bn invested; 7th JTC on 15 Nov; Heliopolis War Cemetery honours 3,727 Indian soldiers (of ~4,000 commemorated); meeting with Afreximbank (HQ Cairo); earlier stated target of US$12 bn trade. - Notebook: GS2 IR. - Static anchor: Mrunal — IR (West Asia/Africa). Nudge: add Egypt to the BRICS-members list and the",
+      "locate": "Approximate study anchor for Egypt, Egypt. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+          "date": "2026-11-16",
+          "cadence": "daily",
+          "excerpt": "5. Commerce Minister Piyush Goyal in Cairo: India–Egypt Joint Trade Committee — International Relations - Exam angle: Egypt = Suez Canal chokepoint, BRICS member (2024), Africa/West Asia gateway. (Reported by the Ministry/news roundups of 14–15 Nov; verify specifics in PIB.) - Memorise: bilateral trade ≈ US$6.5 bn; ~70 Indian firms, >US$5 bn invested; 7th JTC on 15 Nov; Heliopolis War Cemetery honours 3,727 Indian soldiers (of ~4,000 commemorated); meeting with Afreximbank (HQ Cairo); earlier stated target of US$12 bn trade. - Notebook: GS2 IR. - Static anchor: Mrunal — IR (West Asia/Africa). Nudge: add Egypt to the BRICS-members list and the"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-india-namsai",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Namsai",
+      "country": "India",
+      "region": "Arunāchal Pradesh",
+      "scope": "india",
+      "lat": 27.7058,
+      "lon": 96.0365,
+      "topic": "Briefing geography",
+      "hook": "Arunāchal Pradesh · mentioned 2026-11-16",
+      "fact": "3. Sacred Piprahwa relics of the Buddha on exposition in Arunachal Pradesh (31 Oct–21 Nov; final leg at Namsai's Golden Pagoda from 14 Nov) — Art & Culture - Exam angle: Buddhist heritage and soft power (\"Himalayan Buddhist diplomacy\"); Piprahwa is a candidate site for ancient Kapilavastu. - Memorise: Stupa excavated 1898 by W.C. Peppé; legs: Tawang (31 Oct–7 Nov) → Bomdila (8–13 Nov) → Namsai (14–20 Nov); organisers include the International Buddhist Confederation and National Museum; Tawang Monastery is Gelug, founded 1680-81. - Notebook: GS1 Art & Culture. - Static anchor: Nitin Singhania — Buddhism (relics, stupas, sites); NCERT Ancient I",
+      "locate": "Approximate study anchor for Namsai, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-16.md",
+          "date": "2026-11-16",
+          "cadence": "daily",
+          "excerpt": "3. Sacred Piprahwa relics of the Buddha on exposition in Arunachal Pradesh (31 Oct–21 Nov; final leg at Namsai's Golden Pagoda from 14 Nov) — Art & Culture - Exam angle: Buddhist heritage and soft power (\"Himalayan Buddhist diplomacy\"); Piprahwa is a candidate site for ancient Kapilavastu. - Memorise: Stupa excavated 1898 by W.C. Peppé; legs: Tawang (31 Oct–7 Nov) → Bomdila (8–13 Nov) → Namsai (14–20 Nov); organisers include the International Buddhist Confederation and National Museum; Tawang Monastery is Gelug, founded 1680-81. - Notebook: GS1 Art & Culture. - Static anchor: Nitin Singhania — Buddhism (relics, stupas, sites); NCERT Ancient I"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
       "id": "2026-11-15-library-india-sriharikota",
       "weekId": "2026-11-15-library",
       "layer": "current",
@@ -17181,18 +17321,333 @@
       "lat": 13.72,
       "lon": 80.23,
       "topic": "Briefing geography",
-      "hook": "Andhra Pradesh · mentioned 2026-11-15",
-      "fact": "not independently verified on PIB) - ISRO ran a ground static test of an upgraded PSLV third-stage solid motor (PS3) at Sriharikota, with a revised nozzle and stronger sealing, after anomalies in recent PSLV missions. - IMNEX-26: 8th India–Myanmar naval exercise at Visakhapatnam, 10–14 Nov. - NPCI's UPI Vyapaar Saksham scheme for small merchants in Tier III–VI cities and special regions, funded by 5% of UPI MDR once MDR is implemented (not yet notified).",
+      "hook": "Andhra Pradesh · mentioned 2026-11-17",
+      "fact": "tiya Antariksh Station. - Memorise: ISRO chief V. Narayanan (reported 12 Nov): G1 in Dec 2026 on human-rated HLVM3 from Sriharikota; ~7,700 of 10,000 planned tests done (~80%); qualification continues to ~Mar 2027; Vyommitra half-humanoid to fly; objectives: LEO performance, re-entry, splashdown recovery. (Single-source report; confirm against ISRO/PIB.) - Notebook: GS3 Sci-Tech. - Static anchor: Ramesh Singh / Shankar — Space Technology (launch vehicles: HLVM3 = LVM3 human-rated). Nudge: add a Gaganyaan milestone timeline; cross-link to the 16 Nov space-economy note.",
       "locate": "Approximate study anchor for Sriharikota, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
       "coordinatePrecision": "regional-study-anchor",
       "coordinateSource": "data/atlas/news.json",
-      "source": "daily/daily_pib/PIB_2026-11-15.md",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-17.md",
       "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-17.md",
+          "date": "2026-11-17",
+          "cadence": "daily",
+          "excerpt": "tiya Antariksh Station. - Memorise: ISRO chief V. Narayanan (reported 12 Nov): G1 in Dec 2026 on human-rated HLVM3 from Sriharikota; ~7,700 of 10,000 planned tests done (~80%); qualification continues to ~Mar 2027; Vyommitra half-humanoid to fly; objectives: LEO performance, re-entry, splashdown recovery. (Single-source report; confirm against ISRO/PIB.) - Notebook: GS3 Sci-Tech. - Static anchor: Ramesh Singh / Shankar — Space Technology (launch vehicles: HLVM3 = LVM3 human-rated). Nudge: add a Gaganyaan milestone timeline; cross-link to the 16 Nov space-economy note."
+        },
         {
           "source": "daily/daily_pib/PIB_2026-11-15.md",
           "date": "2026-11-15",
           "cadence": "pib",
           "excerpt": "not independently verified on PIB) - ISRO ran a ground static test of an upgraded PSLV third-stage solid motor (PS3) at Sriharikota, with a revised nozzle and stronger sealing, after anomalies in recent PSLV missions. - IMNEX-26: 8th India–Myanmar naval exercise at Visakhapatnam, 10–14 Nov. - NPCI's UPI Vyapaar Saksham scheme for small merchants in Tier III–VI cities and special regions, funded by 5% of UPI MDR once MDR is implemented (not yet notified)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-philippines-philippines",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Philippines",
+      "country": "Philippines",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 11.198,
+      "lon": 122.465,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-17",
+      "fact": "format; Act East = 12 years; 10,000+ scholarships; 250+ quick-impact projects; direct flights to nine ASEAN countries; Philippines = ASEAN chair 2026 (theme \"Navigating Our Future Together\"); EAS = 18 members. - Notebook: GS2 IR. - Static anchor: Mrunal IR pillar (Act East/ASEAN); Shankar IAS — Indo-Pacific. Nudge: update the EAS/ASEAN-India summit numbering; add Quad's 2024 Delaware meeting and the maritime-year timeline.",
+      "locate": "Approximate study anchor for Philippines, Philippines. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-17.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-17.md",
+          "date": "2026-11-17",
+          "cadence": "daily",
+          "excerpt": "format; Act East = 12 years; 10,000+ scholarships; 250+ quick-impact projects; direct flights to nine ASEAN countries; Philippines = ASEAN chair 2026 (theme \"Navigating Our Future Together\"); EAS = 18 members. - Notebook: GS2 IR. - Static anchor: Mrunal IR pillar (Act East/ASEAN); Shankar IAS — Indo-Pacific. Nudge: update the EAS/ASEAN-India summit numbering; add Quad's 2024 Delaware meeting and the maritime-year timeline."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-uzbekistan-tashkent",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "region": "Chirchik valley",
+      "scope": "world",
+      "lat": 41.3,
+      "lon": 69.24,
+      "topic": "Briefing geography",
+      "hook": "Chirchik valley · mentioned 2026-11-19",
+      "fact": "ta scroll. - Notebook: GS2 IR (also GS1 Art & Culture). - Static anchor: Mrunal/Shankar IAS \"SCO\" pillar (members, RATS Tashkent, Secretariat Beijing; India full member 2017). Nudge: add a \"cultural diplomacy / soft power\" cross-link to the SCO page.",
+      "locate": "Approximate study anchor for Tashkent, Uzbekistan. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+          "date": "2026-11-19",
+          "cadence": "daily",
+          "excerpt": "ta scroll. - Notebook: GS2 IR (also GS1 Art & Culture). - Static anchor: Mrunal/Shankar IAS \"SCO\" pillar (members, RATS Tashkent, Secretariat Beijing; India full member 2017). Nudge: add a \"cultural diplomacy / soft power\" cross-link to the SCO page."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-kyrgyzstan-bishkek",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Bishkek",
+      "country": "Kyrgyzstan",
+      "region": "Chuy valley",
+      "scope": "world",
+      "lat": 42.87,
+      "lon": 74.6,
+      "topic": "Briefing geography",
+      "hook": "Chuy valley · mentioned 2026-11-19",
+      "fact": "onalised inside the SCO. The platform traces to the PM's proposal at the 2025 Tianjin SCO Summit, later welcomed in the Bishkek Declaration. Culture Minister Shekhawat said 15 countries had confirmed (an aggregator adds \"of 25 invited\"; counts vary by report). - Memorize: Theme \"Vasudhaiva Kutumbakam\"; four thematic strands — cultural expression/performing arts, art & architecture, language & literature, monastic trails & philosophical traditions; exhibitions ASTITVA (Delhi archaeology 1200 BCE–1200 CE) and an 18th-century Mahabharata scroll. - Notebook: GS2 IR (also GS1 Art & Culture). - Static anchor: Mrunal/Shankar IAS \"SCO\" pillar (member",
+      "locate": "Approximate study anchor for Bishkek, Kyrgyzstan. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+          "date": "2026-11-19",
+          "cadence": "daily",
+          "excerpt": "onalised inside the SCO. The platform traces to the PM's proposal at the 2025 Tianjin SCO Summit, later welcomed in the Bishkek Declaration. Culture Minister Shekhawat said 15 countries had confirmed (an aggregator adds \"of 25 invited\"; counts vary by report). - Memorize: Theme \"Vasudhaiva Kutumbakam\"; four thematic strands — cultural expression/performing arts, art & architecture, language & literature, monastic trails & philosophical traditions; exhibitions ASTITVA (Delhi archaeology 1200 BCE–1200 CE) and an 18th-century Mahabharata scroll. - Notebook: GS2 IR (also GS1 Art & Culture). - Static anchor: Mrunal/Shankar IAS \"SCO\" pillar (member"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-italy-italy",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Italy",
+      "country": "Italy",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 44.7325,
+      "lon": 11.0769,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-19",
+      "fact": "4. India–Italy: Goyal in Rome, 23rd Joint Commission for Economic Cooperation (17–19 Nov) — Economy / IR - Exam angle: Bilateral push alongside the India–EU FTA (concluded in January, as reported). Italy is India's 4th-largest EU trading partner. - Memorize: Target €20 bn trade by 2029 (Joint Strategic Action Plan 2025-29); Indian exports Apr–Aug 2026 +29.9% to $3.92 bn; business forum in Rome on 18 Nov (~80 leaders). Outcomes of the JCEC session were not detailed in sources read. - Notebook: GS2 IR / GS3 Economy (external sector). - Static anchor: Mrunal \"India & EU/Europe bilaterals\". Nudge: add Italy to the EU trade-partner ranking table.",
+      "locate": "Approximate study anchor for Italy, Italy. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+          "date": "2026-11-19",
+          "cadence": "daily",
+          "excerpt": "4. India–Italy: Goyal in Rome, 23rd Joint Commission for Economic Cooperation (17–19 Nov) — Economy / IR - Exam angle: Bilateral push alongside the India–EU FTA (concluded in January, as reported). Italy is India's 4th-largest EU trading partner. - Memorize: Target €20 bn trade by 2029 (Joint Strategic Action Plan 2025-29); Indian exports Apr–Aug 2026 +29.9% to $3.92 bn; business forum in Rome on 18 Nov (~80 leaders). Outcomes of the JCEC session were not detailed in sources read. - Notebook: GS2 IR / GS3 Economy (external sector). - Static anchor: Mrunal \"India & EU/Europe bilaterals\". Nudge: add Italy to the EU trade-partner ranking table."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-india-new-delhi",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "New Delhi",
+      "country": "India",
+      "region": "Delhi",
+      "scope": "india",
+      "lat": 28.5647,
+      "lon": 77.151,
+      "topic": "Briefing geography",
+      "hook": "Delhi · mentioned 2026-11-20",
+      "fact": "ael Aerospace Industries (IAI) to upgrade Barak Point Defence Missile Systems on Indian Navy ships (signed 18 Nov 2026, New Delhi) — GS3 Internal Security / Defence",
+      "locate": "Approximate study anchor for New Delhi, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "pib",
+          "excerpt": "ael Aerospace Industries (IAI) to upgrade Barak Point Defence Missile Systems on Indian Navy ships (signed 18 Nov 2026, New Delhi) — GS3 Internal Security / Defence"
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-19.md",
+          "date": "2026-11-19",
+          "cadence": "daily",
+          "excerpt": "rming arts, art & architecture, language & literature, monastic trails & philosophical traditions; exhibitions ASTITVA (Delhi archaeology 1200 BCE–1200 CE) and an 18th-century Mahabharata scroll. - Notebook: GS2 IR (also GS1 Art & Culture). - Static anchor: Mrunal/Shankar IAS \"SCO\" pillar (members, RATS Tashkent, Secretariat Beijing; India full member 2017). Nudge: add a \"cultural diplomacy / soft power\" cross-link to the SCO page."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-17.md",
+          "date": "2026-11-17",
+          "cadence": "pib",
+          "excerpt": "1. Ministry of Coal & Mines: India Mining Week 2026 (15–17 Nov, Yashobhoomi, New Delhi) — GS3 Economy / Minerals What & why it matters: Billed as India's largest conference-cum-exhibition for the mining and minerals sector, announced by Union Minister G. Kishan Reddy. It showcases auction reforms, commercial coal mining and the critical-minerals push, and is a platform for investors, technology firms and startups. Key facts: Theme \"Stronger Resources, Smarter Mining, Sustainable Tomorrow\". Expected 25,000+ professionals, 500+ exhibitors, 200+ speakers. At the curtain-raiser: logo/brochure unveiled, an online portal for registering coal exchan"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-india-kochi",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Kochi",
+      "country": "India",
+      "region": "Kerala",
+      "scope": "india",
+      "lat": 9.93,
+      "lon": 76.27,
+      "topic": "Briefing geography",
+      "hook": "Kerala · mentioned 2026-11-20",
+      "fact": "4. 62nd Session & Ministerial Meeting of the International Coconut Community, Kochi (17–20 Nov) — Agriculture / International Relations Exam angle: India hosts an intergovernmental commodity body; ties to horticulture/value-addition and Coconut Development Board (CDB) mandate. Key facts: ICC HQ Jakarta. Organised with the Coconut Development Board (Agriculture Ministry). Inaugurated by MoS Agriculture Ram Nath Thakur; India's coconut sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrun",
+      "locate": "Approximate study anchor for Kochi, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "daily",
+          "excerpt": "4. 62nd Session & Ministerial Meeting of the International Coconut Community, Kochi (17–20 Nov) — Agriculture / International Relations Exam angle: India hosts an intergovernmental commodity body; ties to horticulture/value-addition and Coconut Development Board (CDB) mandate. Key facts: ICC HQ Jakarta. Organised with the Coconut Development Board (Agriculture Ministry). Inaugurated by MoS Agriculture Ram Nath Thakur; India's coconut sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrun"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-kiribati-kiribati",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Kiribati",
+      "country": "Kiribati",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 1.8204,
+      "lon": -157.3846,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-20",
+      "fact": "'s coconut sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrunal Agriculture pillar — plantation crops & commodity boards. Nudge: add ICC to the \"International organisations (HQ list)\" sheet; CDB (HQ Kochi, est. 1981).",
+      "locate": "Approximate study anchor for Kiribati, Kiribati. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "daily",
+          "excerpt": "'s coconut sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrunal Agriculture pillar — plantation crops & commodity boards. Nudge: add ICC to the \"International organisations (HQ list)\" sheet; CDB (HQ Kochi, est. 1981)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-marshall-islands-marshall-islands",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Marshall Islands",
+      "country": "Marshall Islands",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 7.0826,
+      "lon": 171.1936,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-20",
+      "fact": "Nath Thakur; India's coconut sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrunal Agriculture pillar — plantation crops & commodity boards. Nudge: add ICC to the \"International organisations (HQ list)\" sheet; CDB (HQ Kochi, est. 1981).",
+      "locate": "Approximate study anchor for Marshall Islands, Marshall Islands. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "daily",
+          "excerpt": "Nath Thakur; India's coconut sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrunal Agriculture pillar — plantation crops & commodity boards. Nudge: add ICC to the \"International organisations (HQ list)\" sheet; CDB (HQ Kochi, est. 1981)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-samoa-samoa",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Samoa",
+      "country": "Samoa",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": -13.6391,
+      "lon": -172.4382,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-20",
+      "fact": "sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrunal Agriculture pillar — plantation crops & commodity boards. Nudge: add ICC to the \"International organisations (HQ list)\" sheet; CDB (HQ Kochi, est. 1981).",
+      "locate": "Approximate study anchor for Samoa, Samoa. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "daily",
+          "excerpt": "sector supports ~30 million people incl. ~10 million farmers (as reported). Ministers from Marshall Islands, Kiribati, Samoa spoke. Notebook: GS3 Agriculture; GS2 IR (commodity organisations). Static anchor: Mrunal Agriculture pillar — plantation crops & commodity boards. Nudge: add ICC to the \"International organisations (HQ list)\" sheet; CDB (HQ Kochi, est. 1981)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-iran-oman-uae-strait-of-hormuz",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Strait of Hormuz",
+      "country": "Iran / Oman / UAE",
+      "region": "Persian Gulf",
+      "scope": "world",
+      "lat": 26.57,
+      "lon": 56.25,
+      "topic": "Briefing geography",
+      "hook": "Persian Gulf · mentioned 2026-11-21",
+      "fact": "ne trade passes through 24 key waterways; four have no sea alternative — International Relations - Exam angle: With the Strait of Hormuz disrupted for much of 2026, a McKinsey Global Institute report (as reported 20 Nov) frames trade-route vulnerability — directly relevant to India's energy imports and Indian Ocean strategy. - Key facts: 24 key waterways carry ~80% of seaborne trade; four have no viable sea alternative — Hormuz, Bosporus, Bohai Strait, Danish Straits; Hormuz and Bosporus are energy-heavy, Bohai carries metals/minerals. - Notebook: GS2 — IR (energy security, maritime); GS1 Geography (straits). - Static anchor: Spectrum/Orient",
+      "locate": "Approximate study anchor for Strait of Hormuz, Iran / Oman / UAE. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-21.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-21.md",
+          "date": "2026-11-21",
+          "cadence": "daily",
+          "excerpt": "ne trade passes through 24 key waterways; four have no sea alternative — International Relations - Exam angle: With the Strait of Hormuz disrupted for much of 2026, a McKinsey Global Institute report (as reported 20 Nov) frames trade-route vulnerability — directly relevant to India's energy imports and Indian Ocean strategy. - Key facts: 24 key waterways carry ~80% of seaborne trade; four have no viable sea alternative — Hormuz, Bosporus, Bohai Strait, Danish Straits; Hormuz and Bosporus are energy-heavy, Bohai carries metals/minerals. - Notebook: GS2 — IR (energy security, maritime); GS1 Geography (straits). - Static anchor: Spectrum/Orient"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-iran-oman-strait-of-hormuz",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Strait of Hormuz",
+      "country": "Iran / Oman",
+      "region": "Persian Gulf",
+      "scope": "world",
+      "lat": 26.57,
+      "lon": 56.25,
+      "topic": "Briefing geography",
+      "hook": "Persian Gulf · mentioned 2026-11-21",
+      "fact": "ne trade passes through 24 key waterways; four have no sea alternative — International Relations - Exam angle: With the Strait of Hormuz disrupted for much of 2026, a McKinsey Global Institute report (as reported 20 Nov) frames trade-route vulnerability — directly relevant to India's energy imports and Indian Ocean strategy. - Key facts: 24 key waterways carry ~80% of seaborne trade; four have no viable sea alternative — Hormuz, Bosporus, Bohai Strait, Danish Straits; Hormuz and Bosporus are energy-heavy, Bohai carries metals/minerals. - Notebook: GS2 — IR (energy security, maritime); GS1 Geography (straits). - Static anchor: Spectrum/Orient",
+      "locate": "Approximate study anchor for Strait of Hormuz, Iran / Oman. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-21.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-21.md",
+          "date": "2026-11-21",
+          "cadence": "daily",
+          "excerpt": "ne trade passes through 24 key waterways; four have no sea alternative — International Relations - Exam angle: With the Strait of Hormuz disrupted for much of 2026, a McKinsey Global Institute report (as reported 20 Nov) frames trade-route vulnerability — directly relevant to India's energy imports and Indian Ocean strategy. - Key facts: 24 key waterways carry ~80% of seaborne trade; four have no viable sea alternative — Hormuz, Bosporus, Bohai Strait, Danish Straits; Hormuz and Bosporus are energy-heavy, Bohai carries metals/minerals. - Notebook: GS2 — IR (energy security, maritime); GS1 Geography (straits). - Static anchor: Spectrum/Orient"
         }
       ],
       "libraryDerived": true
@@ -17208,13 +17663,25 @@
       "lat": 28.61,
       "lon": 77.24,
       "topic": "Briefing geography",
-      "hook": "Delhi · mentioned 2026-11-15",
-      "fact": "3. Ministry of Commerce & Industry (ITPO): 45th India International Trade Fair (IITF) 2026, Bharat Mandapam (inaugurated 13 Nov by Piyush Goyal; 14–27 Nov) — GS3 Economy / Trade",
+      "hook": "Delhi · mentioned 2026-11-21",
+      "fact": "2. Ministry of Panchayati Raj: National review of SVAMITVA Scheme (20 Nov 2026, Bharat Mandapam; chaired by Secretary Rajiv Ranjan Singh) — GS2 Governance / GS3 Economy - What: Stocktake of the scheme (launched 24 April 2020) that maps inhabited rural land (abadi) with drones and issues Property Cards. - Key facts (as reported): drone surveys in 3.31 lakh+ villages; ~3.45 crore Property Cards for ~2.13 lakh villages; ~16,614 loans worth ~₹1,769 crore enabled using cards. (Single digest source — verify.) - Why it matters: Clear land title in rural areas supports bank credit, reduces disputes, and improves Gram Panchayat property-tax base. - No",
       "locate": "Approximate study anchor for Bharat Mandapam / Delhi, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
       "coordinatePrecision": "regional-study-anchor",
       "coordinateSource": "data/atlas/news.json",
-      "source": "daily/daily_pib/PIB_2026-11-15.md",
+      "source": "daily/daily_pib/PIB_2026-11-21.md",
       "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-21.md",
+          "date": "2026-11-21",
+          "cadence": "pib",
+          "excerpt": "2. Ministry of Panchayati Raj: National review of SVAMITVA Scheme (20 Nov 2026, Bharat Mandapam; chaired by Secretary Rajiv Ranjan Singh) — GS2 Governance / GS3 Economy - What: Stocktake of the scheme (launched 24 April 2020) that maps inhabited rural land (abadi) with drones and issues Property Cards. - Key facts (as reported): drone surveys in 3.31 lakh+ villages; ~3.45 crore Property Cards for ~2.13 lakh villages; ~16,614 loans worth ~₹1,769 crore enabled using cards. (Single digest source — verify.) - Why it matters: Clear land title in rural areas supports bank credit, reduces disputes, and improves Gram Panchayat property-tax base. - No"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-16.md",
+          "date": "2026-11-16",
+          "cadence": "pib",
+          "excerpt": "4. Ministry of Labour & Employment: EPFO Lounge and ESIC Pavilion inaugurated at IITF 2026 (15 Nov 2026, Bharat Mandapam; by Dr Mansukh Mandaviya) — GS2 Governance / Social Justice - EPFO Lounge: Nidhi Aapke Nikat grievance kiosk, e-services desk (claims, KYC), PM-VBRY and face-authentication kiosk, pension/Digital Life Certificate desk, e-Shram & National Career Services kiosk. - ESIC Pavilion: health check-ups, Aadhaar seeding, grievance redressal, QR-code feedback monitored daily. - Low-figure release; useful mainly for naming the delivery tools (Nidhi Aapke Nikat, DLC, e-Shram, NCS)."
+        },
         {
           "source": "daily/daily_pib/PIB_2026-11-15.md",
           "date": "2026-11-15",
@@ -17235,18 +17702,1470 @@
       "lat": 21.5739,
       "lon": 95.8045,
       "topic": "Briefing geography",
-      "hook": "Country study anchor · mentioned 2026-11-15",
-      "fact": "Sriharikota, with a revised nozzle and stronger sealing, after anomalies in recent PSLV missions. - IMNEX-26: 8th India–Myanmar naval exercise at Visakhapatnam, 10–14 Nov. - NPCI's UPI Vyapaar Saksham scheme for small merchants in Tier III–VI cities and special regions, funded by 5% of UPI MDR once MDR is implemented (not yet notified).",
+      "hook": "Country study anchor · mentioned 2026-11-18",
+      "fact": "5. Ministry of Defence (Indian Navy): 8th India–Myanmar Naval Exercise (IMNEX-26), Visakhapatnam (concluded 14 Nov; PIB release 16 Nov 2026) — GS2 International Relations / GS3 Security Key facts: Harbour phase plus sea phase in the Bay of Bengal. Ships: INS Rana, INS Sumedha (India) and UMS King Sin Phyu Shin (Myanmar). Aligned with MAHASAGAR and Neighbourhood First. IMNEX began in 2018; India–Myanmar land border about 1,643 km. Notebook: GS2 IR (neighbourhood); GS3 Internal Security (maritime).",
       "locate": "Approximate study anchor for Myanmar, Myanmar. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
       "coordinatePrecision": "regional-study-anchor",
       "coordinateSource": "data/maps/world_countries_india_pov.geojson",
-      "source": "daily/daily_pib/PIB_2026-11-15.md",
+      "source": "daily/daily_pib/PIB_2026-11-18.md",
       "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-18.md",
+          "date": "2026-11-18",
+          "cadence": "pib",
+          "excerpt": "5. Ministry of Defence (Indian Navy): 8th India–Myanmar Naval Exercise (IMNEX-26), Visakhapatnam (concluded 14 Nov; PIB release 16 Nov 2026) — GS2 International Relations / GS3 Security Key facts: Harbour phase plus sea phase in the Bay of Bengal. Ships: INS Rana, INS Sumedha (India) and UMS King Sin Phyu Shin (Myanmar). Aligned with MAHASAGAR and Neighbourhood First. IMNEX began in 2018; India–Myanmar land border about 1,643 km. Notebook: GS2 IR (neighbourhood); GS3 Internal Security (maritime)."
+        },
         {
           "source": "daily/daily_pib/PIB_2026-11-15.md",
           "date": "2026-11-15",
           "cadence": "pib",
           "excerpt": "Sriharikota, with a revised nozzle and stronger sealing, after anomalies in recent PSLV missions. - IMNEX-26: 8th India–Myanmar naval exercise at Visakhapatnam, 10–14 Nov. - NPCI's UPI Vyapaar Saksham scheme for small merchants in Tier III–VI cities and special regions, funded by 5% of UPI MDR once MDR is implemented (not yet notified)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-oman-oman",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Oman",
+      "country": "Oman",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 22.1204,
+      "lon": 57.3366,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-17",
+      "fact": "adesh announced 303 MoUs worth ₹9.89 lakh crore (about 3.5 lakh jobs); MNRE reported 17 renewable-energy MoUs; an India–Oman–UAE technical trilateral committee on aviation was agreed. Useful for investment-promotion/federal-industrial-policy context; MoU values are intent, not realised investment.",
+      "locate": "Approximate study anchor for Oman, Oman. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-17.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-17.md",
+          "date": "2026-11-17",
+          "cadence": "pib",
+          "excerpt": "adesh announced 303 MoUs worth ₹9.89 lakh crore (about 3.5 lakh jobs); MNRE reported 17 renewable-energy MoUs; an India–Oman–UAE technical trilateral committee on aviation was agreed. Useful for investment-promotion/federal-industrial-policy context; MoU values are intent, not realised investment."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-united-arab-emirates-united-arab-emirates",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "United Arab Emirates",
+      "country": "United Arab Emirates",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 23.4663,
+      "lon": 54.5473,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-19",
+      "fact": "~16 Nov: Minister Bhupender Yadav, at the Fourth Annual High-Level Ministerial Roundtable on Just Transition under the UAE Just Transition Work Programme (reported by News On AIR 17 Nov), said there is no one-size-fits-all path and that the Work Programme should remain a dialogue/experience-sharing platform while the proposed Just Transition Mechanism provides technical assistance, capacity-building and cooperation. He cited sub-national heat action plans and renewable expansion. - COP31 runs 9–20 Nov 2026 in Antalya, Türkiye. Notebook: GS3 Environment (climate negotiations); GS2 IR (Global South positions).",
+      "locate": "Approximate study anchor for United Arab Emirates, United Arab Emirates. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-19.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-19.md",
+          "date": "2026-11-19",
+          "cadence": "pib",
+          "excerpt": "~16 Nov: Minister Bhupender Yadav, at the Fourth Annual High-Level Ministerial Roundtable on Just Transition under the UAE Just Transition Work Programme (reported by News On AIR 17 Nov), said there is no one-size-fits-all path and that the Work Programme should remain a dialogue/experience-sharing platform while the proposed Just Transition Mechanism provides technical assistance, capacity-building and cooperation. He cited sub-national heat action plans and renewable expansion. - COP31 runs 9–20 Nov 2026 in Antalya, Türkiye. Notebook: GS3 Environment (climate negotiations); GS2 IR (Global South positions)."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-17.md",
+          "date": "2026-11-17",
+          "cadence": "pib",
+          "excerpt": "announced 303 MoUs worth ₹9.89 lakh crore (about 3.5 lakh jobs); MNRE reported 17 renewable-energy MoUs; an India–Oman–UAE technical trilateral committee on aviation was agreed. Useful for investment-promotion/federal-industrial-policy context; MoU values are intent, not realised investment."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-india-visakhapatnam",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Visakhapatnam",
+      "country": "India",
+      "region": "Andhra Pradesh",
+      "scope": "india",
+      "lat": 17.888,
+      "lon": 82.6855,
+      "topic": "Briefing geography",
+      "hook": "Andhra Pradesh · mentioned 2026-11-18",
+      "fact": "5. Ministry of Defence (Indian Navy): 8th India–Myanmar Naval Exercise (IMNEX-26), Visakhapatnam (concluded 14 Nov; PIB release 16 Nov 2026) — GS2 International Relations / GS3 Security Key facts: Harbour phase plus sea phase in the Bay of Bengal. Ships: INS Rana, INS Sumedha (India) and UMS King Sin Phyu Shin (Myanmar). Aligned with MAHASAGAR and Neighbourhood First. IMNEX began in 2018; India–Myanmar land border about 1,643 km. Notebook: GS2 IR (neighbourhood); GS3 Internal Security (maritime).",
+      "locate": "Approximate study anchor for Visakhapatnam, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-18.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-18.md",
+          "date": "2026-11-18",
+          "cadence": "pib",
+          "excerpt": "5. Ministry of Defence (Indian Navy): 8th India–Myanmar Naval Exercise (IMNEX-26), Visakhapatnam (concluded 14 Nov; PIB release 16 Nov 2026) — GS2 International Relations / GS3 Security Key facts: Harbour phase plus sea phase in the Bay of Bengal. Ships: INS Rana, INS Sumedha (India) and UMS King Sin Phyu Shin (Myanmar). Aligned with MAHASAGAR and Neighbourhood First. IMNEX began in 2018; India–Myanmar land border about 1,643 km. Notebook: GS2 IR (neighbourhood); GS3 Internal Security (maritime)."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-17.md",
+          "date": "2026-11-17",
+          "cadence": "pib",
+          "excerpt": "4. Ministry of Commerce & Industry (DPIIT) with CII: 31st CII Partnership Summit, Visakhapatnam (12–13 Nov 2026) — GS3 Economy (Secondary-source report; verify on PIB.) Co-chaired by Piyush Goyal and Andhra Pradesh CM N. Chandrababu Naidu; theme \"Navigating the New World Order\". Andhra Pradesh announced 303 MoUs worth ₹9.89 lakh crore (about 3.5 lakh jobs); MNRE reported 17 renewable-energy MoUs; an India–Oman–UAE technical trilateral committee on aviation was agreed. Useful for investment-promotion/federal-industrial-policy context; MoU values are intent, not realised investment."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-israel-israel",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Israel",
+      "country": "Israel",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 30.9111,
+      "lon": 34.8479,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-20",
+      "fact": "1. Ministry of Defence: ₹1,976.40 crore contract with Israel Aerospace Industries (IAI) to upgrade Barak Point Defence Missile Systems on Indian Navy ships (signed 18 Nov 2026, New Delhi) — GS3 Internal Security / Defence",
+      "locate": "Approximate study anchor for Israel, Israel. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "pib",
+          "excerpt": "1. Ministry of Defence: ₹1,976.40 crore contract with Israel Aerospace Industries (IAI) to upgrade Barak Point Defence Missile Systems on Indian Navy ships (signed 18 Nov 2026, New Delhi) — GS3 Internal Security / Defence"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-15-library-japan-japan",
+      "weekId": "2026-11-15-library",
+      "layer": "current",
+      "name": "Japan",
+      "country": "Japan",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 36.1425,
+      "lon": 138.4422,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-20",
+      "fact": "Also worth a line (reported in digests, not verified on PIB) - India–Japan 4th 2+2 Foreign and Defence Ministers' Dialogue, Tokyo (19 Nov). - Health Ministry draft amendments to Drugs Rules, 1945 (medicinal gases, empty gelatin capsules, disinfectants; Good Storage & Distribution Practices). - ULLAS: 11 States/UTs declared fully literate (figures reported by one digest — verify).",
+      "locate": "Approximate study anchor for Japan, Japan. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-20.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-20.md",
+          "date": "2026-11-20",
+          "cadence": "pib",
+          "excerpt": "Also worth a line (reported in digests, not verified on PIB) - India–Japan 4th 2+2 Foreign and Defence Ministers' Dialogue, Tokyo (19 Nov). - Health Ministry draft amendments to Drugs Rules, 1945 (medicinal gases, empty gelatin capsules, disinfectants; Good Storage & Distribution Practices). - ULLAS: 11 States/UTs declared fully literate (figures reported by one digest — verify)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-hyderabad",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Hyderabad",
+      "country": "India",
+      "region": "Telangana",
+      "scope": "india",
+      "lat": 17.39,
+      "lon": 78.49,
+      "topic": "Briefing geography",
+      "hook": "Telangana · mentioned 2026-11-24",
+      "fact": "ility, pension). - 8 NCS Career Lounges launched virtually (Jaipur, Ludhiana, Bhubaneswar, Kanpur, Bengaluru, Varanasi, Hyderabad, Guwahati); 200 centres planned, focus on Tier-II/III cities. Also released an Addendum to National Classification of Occupations (NCO-2015) and a compilation of Existing & Emerging Green Occupations. - Why it matters: labour-market information systems, Open Network (ONDC-style) approach in public employment services, unorganised-worker social security.",
+      "locate": "Approximate study anchor for Hyderabad, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_pib/PIB_2026-11-24.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "pib",
+          "excerpt": "ility, pension). - 8 NCS Career Lounges launched virtually (Jaipur, Ludhiana, Bhubaneswar, Kanpur, Bengaluru, Varanasi, Hyderabad, Guwahati); 200 centres planned, focus on Tier-II/III cities. Also released an Addendum to National Classification of Occupations (NCO-2015) and a compilation of Existing & Emerging Green Occupations. - Why it matters: labour-market information systems, Open Network (ONDC-style) approach in public employment services, unorganised-worker social security."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "daily",
+          "excerpt": "150-500 km, payload 500-1,000 kg. Inertial Navigation System plus RF seeker. Developed by Research Centre Imarat (RCI), Hyderabad; Bharat Dynamics Limited is development-cum-production partner. Data captured by the Integrated Test Range, Chandipur. Notebook: GS3 Internal Security / Sci-Tech. Static anchor: Spectrum / Mrunal Defence notes – missile table. Add Pralay beside Prithvi and Prahaar, and link to the IGMDP note."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-yemen-djibouti-gulf-of-aden-bab-el-mandeb",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Gulf of Aden & Bab-el-Mandeb",
+      "country": "Yemen / Djibouti",
+      "region": "Red Sea gateway",
+      "scope": "world",
+      "lat": 12.58,
+      "lon": 43.33,
+      "topic": "Briefing geography",
+      "hook": "Red Sea gateway · mentioned 2026-11-22",
+      "fact": "rnational Relations. Static anchor: Mrunal IR pillar – India-Africa. Add a line to the Indian Ocean/Horn of Africa map (Gulf of Aden, anti-piracy) and link to the chokepoints note from 21 Nov.",
+      "locate": "Approximate study anchor for Gulf of Aden & Bab-el-Mandeb, Yemen / Djibouti. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "daily",
+          "excerpt": "rnational Relations. Static anchor: Mrunal IR pillar – India-Africa. Add a line to the Indian Ocean/Horn of Africa map (Gulf of Aden, anti-piracy) and link to the chokepoints note from 21 Nov."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-somalia-somalia",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Somalia",
+      "country": "Somalia",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 3.5689,
+      "lon": 45.1924,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-22",
+      "fact": "3. India-Somalia: first Foreign Office Consultations and MoU, Mogadishu (14-15 Nov) — International Relations Exam angle: Western Indian Ocean and Africa outreach. Piracy and seafarer safety were on the agenda, which ties into India's role as a \"first responder\" in the Indian Ocean. Key facts: MoU on consultations signed 14 Nov. First round held 15 Nov, led on the Indian side by the MEA's Joint Secretary (WANA). Topics: trade, health and pharma, defence, security, consular, culture; both sides condemned terrorism. India is among Somalia's top three trading partners. Next round is to be held in India. Notebook: GS2 International Relations. Sta",
+      "locate": "Approximate study anchor for Somalia, Somalia. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "daily",
+          "excerpt": "3. India-Somalia: first Foreign Office Consultations and MoU, Mogadishu (14-15 Nov) — International Relations Exam angle: Western Indian Ocean and Africa outreach. Piracy and seafarer safety were on the agenda, which ties into India's role as a \"first responder\" in the Indian Ocean. Key facts: MoU on consultations signed 14 Nov. First round held 15 Nov, led on the Indian side by the MEA's Joint Secretary (WANA). Topics: trade, health and pharma, defence, security, consular, culture; both sides condemned terrorism. India is among Somalia's top three trading partners. Next round is to be held in India. Notebook: GS2 International Relations. Sta"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-denmark-denmark",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Denmark",
+      "country": "Denmark",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 55.967,
+      "lon": 9.0182,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-22",
+      "fact": "gy use and climate policy 20% each. The top three places are left vacant because no country scored \"very high\" overall; Denmark is 4th. Flag: sources label this edition \"2026\" or \"2027\". Notebook: GS3 Environment (and Reports & Indices sheet). Static anchor: Shankar IAS – Climate Change chapter / Indices table. Add CCPI (publishers: Germanwatch, NewClimate Institute, Climate Action Network) and cross-link to the Paris Agreement/NDC notes.",
+      "locate": "Approximate study anchor for Denmark, Denmark. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "daily",
+          "excerpt": "gy use and climate policy 20% each. The top three places are left vacant because no country scored \"very high\" overall; Denmark is 4th. Flag: sources label this edition \"2026\" or \"2027\". Notebook: GS3 Environment (and Reports & Indices sheet). Static anchor: Shankar IAS – Climate Change chapter / Indices table. Add CCPI (publishers: Germanwatch, NewClimate Institute, Climate Action Network) and cross-link to the Paris Agreement/NDC notes."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-republic-of-serbia-republic-of-serbia",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Republic of Serbia",
+      "country": "Republic of Serbia",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 44.1899,
+      "lon": 20.788,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-23",
+      "fact": "19 Nov) — International Relations Exam angle: First time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing, serious bodily/mental harm, measures to prevent births). - Standard applied: \"fully conv",
+      "locate": "Approximate study anchor for Republic of Serbia, Republic of Serbia. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "19 Nov) — International Relations Exam angle: First time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing, serious bodily/mental harm, measures to prevent births). - Standard applied: \"fully conv"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-croatia-croatia",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Croatia",
+      "country": "Croatia",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 45.8058,
+      "lon": 16.3724,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-23",
+      "fact": "time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing, serious bodily/mental harm, measures to prevent births). - Standard applied: \"fully convincing evidence\"; intent inferred from circumstanti",
+      "locate": "Approximate study anchor for Croatia, Croatia. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing, serious bodily/mental harm, measures to prevent births). - Standard applied: \"fully convincing evidence\"; intent inferred from circumstanti"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-myanmar-myanmar",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Myanmar",
+      "country": "Myanmar",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 21.5739,
+      "lon": 95.8045,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-23",
+      "fact": "1. ICJ holds Myanmar responsible for genocide against the Rohingya — Gambia v. Myanmar (19 Nov) — International Relations Exam angle: First time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing,",
+      "locate": "Approximate study anchor for Myanmar, Myanmar. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "1. ICJ holds Myanmar responsible for genocide against the Rohingya — Gambia v. Myanmar (19 Nov) — International Relations Exam angle: First time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing,"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-bangladesh-bangladesh",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Bangladesh",
+      "country": "Bangladesh",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 24.215,
+      "lon": 89.685,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-25",
+      "fact": "3. Ganga Water Treaty (1996) nears expiry on 12 Dec 2026; India–Bangladesh Joint Committee meets — International Relations - Exam angle: The 30-year treaty on dry-season sharing at Farakka is renewable by mutual consent. Bangladesh wants a new or renewed deal; India links it to a broader review (lean-season flows, climate, Teesta). A strong Mains hook on hydro-diplomacy and neighbourhood policy. - Facts: Signed 12 Dec 1996 (Deve Gowda–Sheikh Hasina); 30 years; Farakka Barrage, West Bengal; dry season Jan–May shared by a flow-linked formula. Teesta deal still pending. - Notebook: GS2 – IR (India's neighbourhood). - Static anchor: Laxmikanth/Sh",
+      "locate": "Approximate study anchor for Bangladesh, Bangladesh. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "daily",
+          "excerpt": "3. Ganga Water Treaty (1996) nears expiry on 12 Dec 2026; India–Bangladesh Joint Committee meets — International Relations - Exam angle: The 30-year treaty on dry-season sharing at Farakka is renewable by mutual consent. Bangladesh wants a new or renewed deal; India links it to a broader review (lean-season flows, climate, Teesta). A strong Mains hook on hydro-diplomacy and neighbourhood policy. - Facts: Signed 12 Dec 1996 (Deve Gowda–Sheikh Hasina); 30 years; Farakka Barrage, West Bengal; dry season Jan–May shared by a flow-linked formula. Teesta deal still pending. - Notebook: GS2 – IR (India's neighbourhood). - Static anchor: Laxmikanth/Sh"
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "to report within two years. Judgment is final and binding, no appeal. - Court cited ~10,000 killed and ~700,000 fled to Bangladesh in 2017. Notebook: GS2 – International Relations (International Organisations / International Law). Static anchor: Shankar IAS / Mrunal – International Institutions: ICJ (composition, jurisdiction, advisory vs contentious); also Laxmikanth-adjacent Art. 51 (DPSP). Nudge: add a \"genocide case-law timeline\" (Bosnia 2007 → Croatia 2015 → Myanmar 2026) and cross-link to the Rohingya/refugee note (India not party to the 1951 Refugee Convention)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-nepal-nepal",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Nepal",
+      "country": "Nepal",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 28.2979,
+      "lon": 83.6399,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-26",
+      "fact": "5. Exercise Surya Kiran XX, India–Nepal (25 Nov–8 Dec, Saljhandi) — Internal Security / IR - Exam angle: An India–Nepal army exercise for counter-insurgency, counter-terrorism, heliborne operations and disaster response. It adds a defence strand to the Nepal relationship covered on 23 Nov. - Facts to memorise: 20th edition; Nepal Army Battle School, Saljhandi. About 334 personnel from each side: the Indian Army's Kumaon Regiment and the Nepal Army's Shri Jawla Dal Battalion. The exercise is held alternately in India and Nepal. - Notebook: GS2 — IR (neighbourhood); GS3 — Internal Security. - Static anchor: Shankar IAS / Mrunal \"India's neighbo",
+      "locate": "Approximate study anchor for Nepal, Nepal. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "daily",
+          "excerpt": "5. Exercise Surya Kiran XX, India–Nepal (25 Nov–8 Dec, Saljhandi) — Internal Security / IR - Exam angle: An India–Nepal army exercise for counter-insurgency, counter-terrorism, heliborne operations and disaster response. It adds a defence strand to the Nepal relationship covered on 23 Nov. - Facts to memorise: 20th edition; Nepal Army Battle School, Saljhandi. About 334 personnel from each side: the Indian Army's Kumaon Regiment and the Nepal Army's Shri Jawla Dal Battalion. The exercise is held alternately in India and Nepal. - Notebook: GS2 — IR (neighbourhood); GS3 — Internal Security. - Static anchor: Shankar IAS / Mrunal \"India's neighbo"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "pib",
+          "excerpt": "not exist at run time; items avoid the 25 Nov PIB briefing (Cabinet postal/CIE/airport/port approvals, SAMAVESH, India–Nepal)."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "daily",
+          "excerpt": "5 items. Not repeated from 11–24 Nov (Nepal visit, ICJ-Rohingya, New START, core industries, HPV, small hydro, Paschim Banga, crude dependence, Quad, CCPI etc. skipped). Sources are news/aggregator pages; items 1, 2 and 5 rest on secondary sources — check against PIB before pasting into notes."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of External Affairs: India–Nepal — PM Balendra Shah's state visit, 22–23 Nov 2026 (PMO \"List of Outcomes\", 23 Nov) — GS2 International Relations What & why: Eight MoUs: forensic science (NFSU–Nepal Police CID), police training (Rashtriya Raksha University–Nepal Police Academy), civil-service training (NCGG–Nepal Administrative Staff College), Ayurveda, ISRO–Nepal SATCOM network using the South Asia Satellite, sustainable urban development, health (MoHFW), and livestock/fisheries. India announced a ₹15,000 crore (NPR 24,000 crore) development package — ₹3,500 crore grants + ₹11,500 crore rupee credit. Key facts: Foundation stones f"
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "daily",
+          "excerpt": "Quiet, duplicate-heavy day: 4 items (hard cap is 5). Nepal visit, ICJ-Rohingya, core-industries, HPV already covered on 22–23 Nov, so skipped. Items 1–3 rest on aggregator summaries cross-checked with a primary/major source where noted; verify figures against PIB before pasting into notes."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "pib",
+          "excerpt": "ngs (HPV campaign, Arunachal Cooperative Vision 2047/NDRF, India–Canada CEPA, SCO Civilisational Dialogue, India–ASEAN, Nepal visit) are intentionally skipped."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "ady covered: SCO Civilisational Dialogue Forum, H5N1 poultry vaccine, Cyclone Akvan, India–Canada/other recent stories. Nepal appears only for a genuinely new development (see item 4)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-united-states-of-america-united-states-of-america",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "United States of America",
+      "country": "United States of America",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 39.5385,
+      "lon": -97.4826,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-27",
+      "fact": "tion 301 \"excess capacity\" tariffs on 14 economies, up to 25% on India (25 Nov) — International Relations - Exam angle: US trade policy is turning from reciprocal tariffs to Section 301 (Trade Act, 1974) findings against \"structural excess capacity\". For India it affects manufacturing exports and the trade-deal talks. India rejects the characterisation. - Facts: 14 economies; proposed additional tariff on India up to 25%; reportedly capped at 17% if a trade deal is reached. These are proposals, not tariffs in force. - Notebook: GS2 IR (India–US), GS3 Economy (trade). - Static anchor: Mrunal/Shankar IAS \"Trade and WTO\". Add a cross-link betwee",
+      "locate": "Approximate study anchor for United States of America, United States of America. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-27.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-27.md",
+          "date": "2026-11-27",
+          "cadence": "daily",
+          "excerpt": "tion 301 \"excess capacity\" tariffs on 14 economies, up to 25% on India (25 Nov) — International Relations - Exam angle: US trade policy is turning from reciprocal tariffs to Section 301 (Trade Act, 1974) findings against \"structural excess capacity\". For India it affects manufacturing exports and the trade-deal talks. India rejects the characterisation. - Facts: 14 economies; proposed additional tariff on India up to 25%; reportedly capped at 17% if a trade deal is reached. These are proposals, not tariffs in force. - Notebook: GS2 IR (India–US), GS3 Economy (trade). - Static anchor: Mrunal/Shankar IAS \"Trade and WTO\". Add a cross-link betwee"
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "daily",
+          "excerpt": "elations, Quad and Malabar. Add a cross-link to the Indo-Pacific/Act East note: \"2+2 dialogues: India has them with the US, Japan, Australia and Russia.\" - Flag: the date and any signed outcomes are not confirmed. The only source read is a defence-news blog (dated 19 Nov); no joint statement was seen."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "daily",
+          "excerpt": "1. New START has lapsed: first time since 1972 with no US–Russia cap on strategic arsenals — International Relations - Exam angle: The last bilateral treaty limiting US and Russian strategic nuclear forces expired in early Feb 2026 (US has urged a \"modernised\", three-way deal including China; China refuses commitments). Arms control is now un-verified and un-capped, pushing the world toward a multipolar arms race. For India: no treaty obligation either way, but it sharpens debates on NFU, CTBT, NSG and India's credible-minimum-deterrence doctrine. - Facts to memorise: New START signed Prague, 2010 (Obama–Medvedev), in force 2011; caps = 1,550"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "pib",
+          "excerpt": "l (22 Nov 2026; Piyush Goyal) — GS3 Economy / Agriculture - FY 2025-26 tea exports reported at 282.11 million kg, worth US$ 988.13 million; India among the top tea exporters. - A Pradhan Mantri Cha Shramik Protsahan Yojana for tea-garden workers in West Bengal was reported as proposed (details awaited — single-source, verify). - Why it matters: plantation labour welfare, export competitiveness, Plantations Labour Act context."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "e II (dedicated), Jhapa petroleum terminal (foundation; Siliguri–Jhapa pipeline). - Modi announced ~NPR 24,000 crore (≈ US$1.62 bn) economic package linked to Nepal's August floods (single-source figure: Business Standard). Notebook: GS2 – IR (India & Neighbours). Static anchor: Shankar IAS/Mrunal India–Nepal (1950 Treaty, hydropower, border/ICP, petroleum pipelines). Nudge: update the India–Nepal note with the 2026 projects list; cross-link South Asia Satellite (GSAT-9, 2017)."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "pib",
+          "excerpt": "dia's trade-diversification push. Related PIB data (21 Nov): India's merchandise exports Apr–Sep 2026-27 — Africa +44% (US$31.42 bn), Asia +21%, Europe +8%."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-canada-canada",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Canada",
+      "country": "Canada",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 60.3243,
+      "lon": -101.9107,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-24",
+      "fact": "in Mains answers. Items already in the 21–23 Nov briefings (HPV campaign, Arunachal Cooperative Vision 2047/NDRF, India–Canada CEPA, SCO Civilisational Dialogue, India–ASEAN, Nepal visit) are intentionally skipped.",
+      "locate": "Approximate study anchor for Canada, Canada. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-24.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "pib",
+          "excerpt": "in Mains answers. Items already in the 21–23 Nov briefings (HPV campaign, Arunachal Cooperative Vision 2047/NDRF, India–Canada CEPA, SCO Civilisational Dialogue, India–ASEAN, Nepal visit) are intentionally skipped."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "(no filler). Skipped as already covered: SCO Civilisational Dialogue Forum, H5N1 poultry vaccine, Cyclone Akvan, India–Canada/other recent stories. Nepal appears only for a genuinely new development (see item 4)."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of Commerce & Industry: 6th round of India–Canada CEPA negotiations concludes, New Delhi (11–20 Nov 2026) (21 Nov) — GS2 IR / GS3 Economy - Covered goods, services, rules of origin, trade remedies, IP and investment; chief negotiators Dr Brij Mohan Mishra (India) and Mary-Catherine Speirs (Canada). - Revival of talks (paused since 2023) reflects India's trade-diversification push. Related PIB data (21 Nov): India's merchandise exports Apr–Sep 2026-27 — Africa +44% (US$31.42 bn), Asia +21%, Europe +8%."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-gambia-gambia",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Gambia",
+      "country": "Gambia",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 13.6417,
+      "lon": -14.9983,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-23",
+      "fact": "1. ICJ holds Myanmar responsible for genocide against the Rohingya — Gambia v. Myanmar (19 Nov) — International Relations Exam angle: First time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing,",
+      "locate": "Approximate study anchor for Gambia, Gambia. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "1. ICJ holds Myanmar responsible for genocide against the Rohingya — Gambia v. Myanmar (19 Nov) — International Relations Exam angle: First time the ICJ has found a State itself committed genocide (Bosnia v. Serbia, 2007 found only failure to prevent/punish; Croatia v. Serbia, 2015 dismissed both claims for want of proven dolus specialis). Case filed by The Gambia (Nov 2019) under the 1948 Genocide Convention. Relevant for State responsibility, India's Rohingya/neighbourhood policy and Act East. Memorise: - Judgment on 19 Nov 2026; Court held 9–6 that Myanmar's security forces and other State organs committed genocidal acts (Art. II killing,"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-new-delhi",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "New Delhi",
+      "country": "India",
+      "region": "Delhi",
+      "scope": "india",
+      "lat": 28.5647,
+      "lon": 77.151,
+      "topic": "Briefing geography",
+      "hook": "Delhi · mentioned 2026-11-28",
+      "fact": "1. 25th IORA Council of Ministers meets in New Delhi; PM Modi frames MAHASAGAR (27 Nov) — International Relations - Exam angle: India is IORA Chair; Modi met foreign ministers/heads of delegation of all 23 members and pitched peace, security and prosperity in the Indian Ocean Region. MAHASAGAR is presented as the widening of the 2015 SAGAR doctrine. No outcome list was reported, so treat as a \"vision\" item. (The \"25th\" numbering rests on one source.) - Memorise: IORA est. 1997 (as IOR-ARC), 23 members, Secretariat at Ebene, Mauritius. SAGAR (2015) = Security and Growth for All in the Region. MAHASAGAR = Mutual and Holistic Advancement for Sec",
+      "locate": "Approximate study anchor for New Delhi, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-28.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-28.md",
+          "date": "2026-11-28",
+          "cadence": "daily",
+          "excerpt": "1. 25th IORA Council of Ministers meets in New Delhi; PM Modi frames MAHASAGAR (27 Nov) — International Relations - Exam angle: India is IORA Chair; Modi met foreign ministers/heads of delegation of all 23 members and pitched peace, security and prosperity in the Indian Ocean Region. MAHASAGAR is presented as the widening of the 2015 SAGAR doctrine. No outcome list was reported, so treat as a \"vision\" item. (The \"25th\" numbering rests on one source.) - Memorise: IORA est. 1997 (as IOR-ARC), 23 members, Secretariat at Ebene, Mauritius. SAGAR (2015) = Security and Growth for All in the Region. MAHASAGAR = Mutual and Holistic Advancement for Sec"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-28.md",
+          "date": "2026-11-28",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of Power: Power Ministers' Conference, New Delhi (27–28 Nov 2026) — GS3 Economy / Energy, GS2 Cooperative Federalism Reported by ETV Bharat/DD India/KNN; PIB release not retrieved — verify. - Chaired by Union Power Minister Manohar Lal; power ministers/officials/regulators from 28 States and 8 UTs. - Minister: sector offers ~₹200 lakh crore investment opportunity over the next two decades. Power Secretary Pankaj Agarwal: installed capacity ~563 GW, >55% non-fossil; ~60 GW added in the last 12 months, 87% non-fossil; DISCOMs collectively posted positive PAT in FY 2024-25. - Agenda: resource adequacy plans, energy storage, inter-/in"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "pib",
+          "excerpt": "werment: SAMAVESH digital gateway and e-Anudaan portal (launch scheduled 25 Nov 2026, Dr Ambedkar International Centre, New Delhi; Dr Virendra Kumar) — GS2 Governance / Social Justice What & why: SAMAVESH (Single Access Mechanism for All Verticals of Empowerment & Social Harmony) integrates 20+ departmental portals (9 with end-to-end digital workflow) under one login, with DigiLocker/PFMS integration, a beneficiary dashboard and an AI chatbot \"Samajik Sahayak\" in 22+ languages via BHASHINI. e-Anudaan is a revamped grant-in-aid platform for NAPDDR, SMILE, AVYAY and SHRESHTA with automated document verification and geo-tagged video e-inspection"
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "daily",
+          "excerpt": "4. Nepal PM Balendra Shah's Delhi visit (22–23 Nov): 8 MoUs, ISRO satellite link, ₹ package — International Relations What is new (one line): The visit flagged on 11 Nov has now happened — talks with PM Modi on 23 Nov produced 8 MoUs and a package of project launches. Exam angle: Neighbourhood First through connectivity, energy and capacity-building rather than treaty change. Memorise: - First bilateral visit abroad since Shah took office (Mar 2026). - 8 MoUs: forensic sciences (NFSU–Nepal Police), police training (Rashtriya Raksha University–Nepal Police Academy), civil-service training (NCGG–Nepal Administrative Staff College), traditional"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of Commerce & Industry: 6th round of India–Canada CEPA negotiations concludes, New Delhi (11–20 Nov 2026) (21 Nov) — GS2 IR / GS3 Economy - Covered goods, services, rules of origin, trade remedies, IP and investment; chief negotiators Dr Brij Mohan Mishra (India) and Mary-Catherine Speirs (Canada). - Revival of talks (paused since 2023) reflects India's trade-diversification push. Related PIB data (21 Nov): India's merchandise exports Apr–Sep 2026-27 — Africa +44% (US$31.42 bn), Asia +21%, Europe +8%."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "1. PMO / Ministry of External Affairs / Ministry of Culture: First SCO Civilisational Dialogue Forum, Purana Qila, New Delhi (20–22 Nov 2026) — GS2 International Relations / GS1 Art & Culture - What / why it matters: The PM inaugurated the first-ever SCO Civilisational Dialogue Forum in the SCO's 25th anniversary year. It was an Indian proposal made at the 2025 SCO leaders' summit (Tianjin). It positions civilisational/cultural diplomacy as a soft-power pillar within a security- and economy-heavy grouping. - Key facts: All 10 SCO members invited plus observers/dialogue partners (~25 countries); Pakistan represented at ministerial level. India"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-china-china",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "China",
+      "country": "China",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 32.4982,
+      "lon": 106.3373,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-24",
+      "fact": "S and Russian strategic nuclear forces expired in early Feb 2026 (US has urged a \"modernised\", three-way deal including China; China refuses commitments). Arms control is now un-verified and un-capped, pushing the world toward a multipolar arms race. For India: no treaty obligation either way, but it sharpens debates on NFU, CTBT, NSG and India's credible-minimum-deterrence doctrine. - Facts to memorise: New START signed Prague, 2010 (Obama–Medvedev), in force 2011; caps = 1,550 deployed strategic warheads, 700 deployed launchers, 800 total launchers. INF Treaty (1987) ended 2019. India is non-NPT, non-CTBT, has NFU policy. - Notebook: GS2 –",
+      "locate": "Approximate study anchor for China, China. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-24.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "daily",
+          "excerpt": "S and Russian strategic nuclear forces expired in early Feb 2026 (US has urged a \"modernised\", three-way deal including China; China refuses commitments). Arms control is now un-verified and un-capped, pushing the world toward a multipolar arms race. For India: no treaty obligation either way, but it sharpens debates on NFU, CTBT, NSG and India's credible-minimum-deterrence doctrine. - Facts to memorise: New START signed Prague, 2010 (Obama–Medvedev), in force 2011; caps = 1,550 deployed strategic warheads, 700 deployed launchers, 800 total launchers. INF Treaty (1987) ended 2019. India is non-NPT, non-CTBT, has NFU policy. - Notebook: GS2 –"
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-23.md",
+          "date": "2026-11-23",
+          "cadence": "pib",
+          "excerpt": "v he presented the President's Colour to Arunachal Police and reviewed internal security/border management (border with China ~1,126 km; Vibrant Villages Programme). - Significance: preparedness-based (\"zero casualty\") disaster management; cooperative sector push in the Northeast."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-russia-russia",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Russia",
+      "country": "Russia",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 58.2494,
+      "lon": 44.6865,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-26",
+      "fact": "r. Add a cross-link to the Indo-Pacific/Act East note: \"2+2 dialogues: India has them with the US, Japan, Australia and Russia.\" - Flag: the date and any signed outcomes are not confirmed. The only source read is a defence-news blog (dated 19 Nov); no joint statement was seen.",
+      "locate": "Approximate study anchor for Russia, Russia. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "daily",
+          "excerpt": "r. Add a cross-link to the Indo-Pacific/Act East note: \"2+2 dialogues: India has them with the US, Japan, Australia and Russia.\" - Flag: the date and any signed outcomes are not confirmed. The only source read is a defence-news blog (dated 19 Nov); no joint statement was seen."
+        },
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "daily",
+          "excerpt": "1. New START has lapsed: first time since 1972 with no US–Russia cap on strategic arsenals — International Relations - Exam angle: The last bilateral treaty limiting US and Russian strategic nuclear forces expired in early Feb 2026 (US has urged a \"modernised\", three-way deal including China; China refuses commitments). Arms control is now un-verified and un-capped, pushing the world toward a multipolar arms race. For India: no treaty obligation either way, but it sharpens debates on NFU, CTBT, NSG and India's credible-minimum-deterrence doctrine. - Facts to memorise: New START signed Prague, 2010 (Obama–Medvedev), in force 2011; caps = 1,550"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-western-ghats-kerala",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Western Ghats / Kerala",
+      "country": "India",
+      "region": "Kerala",
+      "scope": "india",
+      "lat": 10.4,
+      "lon": 76.85,
+      "topic": "Briefing geography",
+      "hook": "Kerala · mentioned 2026-11-25",
+      "fact": "gle: India hosts the global landslide community; draft \"Faridabad Declaration\" presented. Links to Himalayan fragility, Western Ghats landslides and early-warning systems. - Facts: Host: Amrita Vishwa Vidyapeetham, Faridabad; GSI is the nodal agency for landslide mapping; roughly 12.6% of India's land area is landslide-prone (older GSI figure). - Notebook: GS3 – Disaster Management; GS1 Geography. - Static anchor: NCERT/Spectrum \"Natural hazards\" and ARC/NDMA landslide guidelines; link to Mains 2021 landslide question.",
+      "locate": "Approximate study anchor for Western Ghats / Kerala, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "daily",
+          "excerpt": "gle: India hosts the global landslide community; draft \"Faridabad Declaration\" presented. Links to Himalayan fragility, Western Ghats landslides and early-warning systems. - Facts: Host: Amrita Vishwa Vidyapeetham, Faridabad; GSI is the nodal agency for landslide mapping; roughly 12.6% of India's land area is landslide-prone (older GSI figure). - Notebook: GS3 – Disaster Management; GS1 Geography. - Static anchor: NCERT/Spectrum \"Natural hazards\" and ARC/NDMA landslide guidelines; link to Mains 2021 landslide question."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-western-ghats-esa-",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Western Ghats (ESA)",
+      "country": "India",
+      "region": "Western Ghats",
+      "scope": "india",
+      "lat": 14.16,
+      "lon": 75.04,
+      "topic": "Briefing geography",
+      "hook": "Western Ghats · mentioned 2026-11-25",
+      "fact": "gle: India hosts the global landslide community; draft \"Faridabad Declaration\" presented. Links to Himalayan fragility, Western Ghats landslides and early-warning systems. - Facts: Host: Amrita Vishwa Vidyapeetham, Faridabad; GSI is the nodal agency for landslide mapping; roughly 12.6% of India's land area is landslide-prone (older GSI figure). - Notebook: GS3 – Disaster Management; GS1 Geography. - Static anchor: NCERT/Spectrum \"Natural hazards\" and ARC/NDMA landslide guidelines; link to Mains 2021 landslide question.",
+      "locate": "Approximate study anchor for Western Ghats (ESA), India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "daily",
+          "excerpt": "gle: India hosts the global landslide community; draft \"Faridabad Declaration\" presented. Links to Himalayan fragility, Western Ghats landslides and early-warning systems. - Facts: Host: Amrita Vishwa Vidyapeetham, Faridabad; GSI is the nodal agency for landslide mapping; roughly 12.6% of India's land area is landslide-prone (older GSI figure). - Notebook: GS3 – Disaster Management; GS1 Geography. - Static anchor: NCERT/Spectrum \"Natural hazards\" and ARC/NDMA landslide guidelines; link to Mains 2021 landslide question."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-faridabad",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Faridabad",
+      "country": "India",
+      "region": "Haryāna",
+      "scope": "india",
+      "lat": 28.3586,
+      "lon": 77.3294,
+      "topic": "Briefing geography",
+      "hook": "Haryāna · mentioned 2026-11-25",
+      "fact": "4. 7th World Landslide Forum opens at Faridabad (23–27 Nov) — first time in India — Environment / Disaster Management - Exam angle: India hosts the global landslide community; draft \"Faridabad Declaration\" presented. Links to Himalayan fragility, Western Ghats landslides and early-warning systems. - Facts: Host: Amrita Vishwa Vidyapeetham, Faridabad; GSI is the nodal agency for landslide mapping; roughly 12.6% of India's land area is landslide-prone (older GSI figure). - Notebook: GS3 – Disaster Management; GS1 Geography. - Static anchor: NCERT/Spectrum \"Natural hazards\" and ARC/NDMA landslide guidelines; link to Mains 2021 landslide question",
+      "locate": "Approximate study anchor for Faridabad, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "daily",
+          "excerpt": "4. 7th World Landslide Forum opens at Faridabad (23–27 Nov) — first time in India — Environment / Disaster Management - Exam angle: India hosts the global landslide community; draft \"Faridabad Declaration\" presented. Links to Himalayan fragility, Western Ghats landslides and early-warning systems. - Facts: Host: Amrita Vishwa Vidyapeetham, Faridabad; GSI is the nodal agency for landslide mapping; roughly 12.6% of India's land area is landslide-prone (older GSI figure). - Notebook: GS3 – Disaster Management; GS1 Geography. - Static anchor: NCERT/Spectrum \"Natural hazards\" and ARC/NDMA landslide guidelines; link to Mains 2021 landslide question"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-australia-australia",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Australia",
+      "country": "Australia",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": -24.1295,
+      "lon": 134.0497,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-26",
+      "fact": "uad and Malabar. Add a cross-link to the Indo-Pacific/Act East note: \"2+2 dialogues: India has them with the US, Japan, Australia and Russia.\" - Flag: the date and any signed outcomes are not confirmed. The only source read is a defence-news blog (dated 19 Nov); no joint statement was seen.",
+      "locate": "Approximate study anchor for Australia, Australia. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "daily",
+          "excerpt": "uad and Malabar. Add a cross-link to the Indo-Pacific/Act East note: \"2+2 dialogues: India has them with the US, Japan, Australia and Russia.\" - Flag: the date and any signed outcomes are not confirmed. The only source read is a defence-news blog (dated 19 Nov); no joint statement was seen."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-japan-japan",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Japan",
+      "country": "Japan",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 36.1425,
+      "lon": 138.4422,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-26",
+      "fact": "1. India–Japan 4th 2+2 Foreign & Defence Ministerial Dialogue, Tokyo — International Relations - Exam angle: Japan is India's Special Strategic and Global Partnership partner and a Quad member. The 2+2 format (foreign + defence ministers) is the highest institutional security dialogue. Themes: defence technology and industrial cooperation, maritime security and sea lanes, tri-service exercises, and resilient connectivity and supply chains. Mains line: \"weaponisation of connectivity\". - Facts to memorise: India: EAM S. Jaishankar and Defence Minister Rajnath Singh. Japan: FM Toshimitsu Motegi and Defence Minister Shinjiro Koizumi. Rajnath visi",
+      "locate": "Approximate study anchor for Japan, Japan. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "daily",
+          "excerpt": "1. India–Japan 4th 2+2 Foreign & Defence Ministerial Dialogue, Tokyo — International Relations - Exam angle: Japan is India's Special Strategic and Global Partnership partner and a Quad member. The 2+2 format (foreign + defence ministers) is the highest institutional security dialogue. Themes: defence technology and industrial cooperation, maritime security and sea lanes, tri-service exercises, and resilient connectivity and supply chains. Mains line: \"weaponisation of connectivity\". - Facts to memorise: India: EAM S. Jaishankar and Defence Minister Rajnath Singh. Japan: FM Toshimitsu Motegi and Defence Minister Shinjiro Koizumi. Rajnath visi"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-mauritius-mauritius",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Mauritius",
+      "country": "Mauritius",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": -20.2995,
+      "lon": 57.5658,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-28",
+      "fact": "(The \"25th\" numbering rests on one source.) - Memorise: IORA est. 1997 (as IOR-ARC), 23 members, Secretariat at Ebene, Mauritius. SAGAR (2015) = Security and Growth for All in the Region. MAHASAGAR = Mutual and Holistic Advancement for Security and Growth Across Regions. - Notebook: GS2 – International Relations (Indian Ocean / neighbourhood). - Static anchor: Shankar IAS / Mrunal IR pillar \"Indian Ocean Region & maritime groupings (IORA, IONS, BIMSTEC)\". Nudge: add a row for MAHASAGAR next to SAGAR and cross-link the IORA six priority areas (maritime safety and security; trade and investment facilitation; fisheries; disaster risk management",
+      "locate": "Approximate study anchor for Mauritius, Mauritius. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-28.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-28.md",
+          "date": "2026-11-28",
+          "cadence": "daily",
+          "excerpt": "(The \"25th\" numbering rests on one source.) - Memorise: IORA est. 1997 (as IOR-ARC), 23 members, Secretariat at Ebene, Mauritius. SAGAR (2015) = Security and Growth for All in the Region. MAHASAGAR = Mutual and Holistic Advancement for Security and Growth Across Regions. - Notebook: GS2 – International Relations (Indian Ocean / neighbourhood). - Static anchor: Shankar IAS / Mrunal IR pillar \"Indian Ocean Region & maritime groupings (IORA, IONS, BIMSTEC)\". Nudge: add a row for MAHASAGAR next to SAGAR and cross-link the IORA six priority areas (maritime safety and security; trade and investment facilitation; fisheries; disaster risk management"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-italy-italy",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Italy",
+      "country": "Italy",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 44.7325,
+      "lon": 11.0769,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-22",
+      "fact": "ientist's presence raises India's voice in global science governance. The group is co-chaired by experts from Ghana and Italy. - Notebook: GS3 Sci-Tech; GS2 IR (multilateral science diplomacy).",
+      "locate": "Approximate study anchor for Italy, Italy. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "ientist's presence raises India's voice in global science governance. The group is co-chaired by experts from Ghana and Italy. - Notebook: GS3 Sci-Tech; GS2 IR (multilateral science diplomacy)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-botswana-botswana",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Botswana",
+      "country": "Botswana",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": -22.1026,
+      "lon": 24.1792,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-22",
+      "fact": "4. Ministry of Environment, Forest & Climate Change: Project Cheetah — Botswana-born cheetah gives birth to four cubs in the wild (20 Nov 2026; Shri Bhupender Yadav) — GS3 Environment / Biodiversity - What / why it matters: Reported as the second recorded wild birth in the programme, a marker of the translocated population establishing itself in Indian habitat. - Key facts: Cheetah population reported at 62, of which 43 are Indian-born; Project Cheetah began in 2022 (Kuno National Park, MP) as the world's first intercontinental large-carnivore translocation; cheetah was declared extinct in India in 1952. - Notebook: GS3 Environment (conservat",
+      "locate": "Approximate study anchor for Botswana, Botswana. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "4. Ministry of Environment, Forest & Climate Change: Project Cheetah — Botswana-born cheetah gives birth to four cubs in the wild (20 Nov 2026; Shri Bhupender Yadav) — GS3 Environment / Biodiversity - What / why it matters: Reported as the second recorded wild birth in the programme, a marker of the translocated population establishing itself in Indian habitat. - Key facts: Cheetah population reported at 62, of which 43 are Indian-born; Project Cheetah began in 2022 (Kuno National Park, MP) as the world's first intercontinental large-carnivore translocation; cheetah was declared extinct in India in 1952. - Notebook: GS3 Environment (conservat"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-ghana-ghana",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Ghana",
+      "country": "Ghana",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 7.7176,
+      "lon": -1.0369,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-22",
+      "fact": "Indian scientist's presence raises India's voice in global science governance. The group is co-chaired by experts from Ghana and Italy. - Notebook: GS3 Sci-Tech; GS2 IR (multilateral science diplomacy).",
+      "locate": "Approximate study anchor for Ghana, Ghana. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "Indian scientist's presence raises India's voice in global science governance. The group is co-chaired by experts from Ghana and Italy. - Notebook: GS3 Sci-Tech; GS2 IR (multilateral science diplomacy)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-pakistan-pakistan",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Pakistan",
+      "country": "Pakistan",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 29.3284,
+      "lon": 68.5456,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-22",
+      "fact": "- and economy-heavy grouping. - Key facts: All 10 SCO members invited plus observers/dialogue partners (~25 countries); Pakistan represented at ministerial level. India's proposals: joint digitisation and translation of ancient manuscripts (including AI), joint research on shared history, museum exhibitions, scholar exchanges, Silk Route and Buddhist heritage circuits, youth-focused cultural festivals. Historic links invoked: Faxian, Xuanzang, Yijing, Kumarajiva, Nalanda. - Notebook: GS2 IR (SCO, soft power); GS1 Culture (Silk Route, Buddhist exchanges).",
+      "locate": "Approximate study anchor for Pakistan, Pakistan. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "- and economy-heavy grouping. - Key facts: All 10 SCO members invited plus observers/dialogue partners (~25 countries); Pakistan represented at ministerial level. India's proposals: joint digitisation and translation of ancient manuscripts (including AI), joint research on shared history, museum exhibitions, scholar exchanges, Silk Route and Buddhist heritage circuits, youth-focused cultural festivals. Historic links invoked: Faxian, Xuanzang, Yijing, Kumarajiva, Nalanda. - Notebook: GS2 IR (SCO, soft power); GS1 Culture (Silk Route, Buddhist exchanges)."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-bhopal",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Bhopal",
+      "country": "India",
+      "region": "Madhya Pradesh",
+      "scope": "india",
+      "lat": 23.4802,
+      "lon": 77.4098,
+      "topic": "Briefing geography",
+      "hook": "Madhya Pradesh · mentioned 2026-11-22",
+      "fact": "riculture & Farmers' Welfare (ICAR / DARE): India's first indigenous H5N1 avian-influenza vaccine for poultry released (Bhopal, 20 Nov 2026; Shri Shivraj Singh Chouhan) — GS3 Science & Tech / Agriculture - What / why it matters: ICAR-National Institute of High Security Animal Diseases (NIHSAD), Bhopal developed an inactivated H5N1 vaccine for chickens, reducing dependence on culling-only control and import reliance, and protecting the poultry sector and (indirectly) human health under the One Health approach. - Key facts: Targets clade 2.3.2.1a (behind most Indian poultry outbreaks); priced at ~₹1–2 per dose; aimed at layer and breeder flocks",
+      "locate": "Approximate study anchor for Bhopal, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "riculture & Farmers' Welfare (ICAR / DARE): India's first indigenous H5N1 avian-influenza vaccine for poultry released (Bhopal, 20 Nov 2026; Shri Shivraj Singh Chouhan) — GS3 Science & Tech / Agriculture - What / why it matters: ICAR-National Institute of High Security Animal Diseases (NIHSAD), Bhopal developed an inactivated H5N1 vaccine for chickens, reducing dependence on culling-only control and import reliance, and protecting the poultry sector and (indirectly) human health under the One Health approach. - Key facts: Targets clade 2.3.2.1a (behind most Indian poultry outbreaks); priced at ~₹1–2 per dose; aimed at layer and breeder flocks"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-mumbai",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Mumbai",
+      "country": "India",
+      "region": "Mahārāshtra",
+      "scope": "india",
+      "lat": 18.9711,
+      "lon": 72.838,
+      "topic": "Briefing geography",
+      "hook": "Mahārāshtra · mentioned 2026-11-22",
+      "fact": "3. Ministry of Statistics & Programme Implementation (MoSPI): Data Users Conference, Mumbai (23 Nov 2026) — new GDP and CPI series in focus — GS3 Economy / Statistics - What / why it matters: MoSPI's announced conference follows the 2026 overhaul of India's headline statistics: GDP base revised to 2022-23 and CPI base to 2024. Base-year revision changes the weights/structure used to measure growth and inflation, improving relevance and credibility of data. - Key facts: New GDP series released 27 Feb 2026 (updated Aug 2026); new CPI base 2024 released 12 Feb 2026, built on HCES 2023-24 and COICOP 2018, ~358 items including 50 services. (Earlie",
+      "locate": "Approximate study anchor for Mumbai, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-22.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-22.md",
+          "date": "2026-11-22",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of Statistics & Programme Implementation (MoSPI): Data Users Conference, Mumbai (23 Nov 2026) — new GDP and CPI series in focus — GS3 Economy / Statistics - What / why it matters: MoSPI's announced conference follows the 2026 overhaul of India's headline statistics: GDP base revised to 2022-23 and CPI base to 2024. Base-year revision changes the weights/structure used to measure growth and inflation, improving relevance and credibility of data. - Key facts: New GDP series released 27 Feb 2026 (updated Aug 2026); new CPI base 2024 released 12 Feb 2026, built on HCES 2023-24 and COICOP 2018, ~358 items including 50 services. (Earlie"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-gandhinagar",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Gandhinagar",
+      "country": "India",
+      "region": "Gujarāt",
+      "scope": "india",
+      "lat": 23.2752,
+      "lon": 72.6762,
+      "topic": "Briefing geography",
+      "hook": "Gujarāt · mentioned 2026-11-24",
+      "fact": "loyment: NCS ONE portal, Occupational Shortage Index (OSI) and e-Shram Livelihood Profile Module launched (22 Nov 2026, Gandhinagar; Dr Mansukh Mandaviya) — GS2 Governance / GS3 Economy (employment) - Launched on the concluding day of the two-day (21–22 Nov) Chintan Shivir of State/UT Labour Ministers. - NCS ONE = National Career Service Open Network for Employment: an interoperable network linking job-seeker apps, employer apps, state employment portals, private job platforms and campuses; adds Voice Bot and Chat Bot. - OSI: data-driven tool to measure demand–supply gaps across occupations — for career choice, employer planning, course align",
+      "locate": "Approximate study anchor for Gandhinagar, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-24.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "pib",
+          "excerpt": "loyment: NCS ONE portal, Occupational Shortage Index (OSI) and e-Shram Livelihood Profile Module launched (22 Nov 2026, Gandhinagar; Dr Mansukh Mandaviya) — GS2 Governance / GS3 Economy (employment) - Launched on the concluding day of the two-day (21–22 Nov) Chintan Shivir of State/UT Labour Ministers. - NCS ONE = National Career Service Open Network for Employment: an interoperable network linking job-seeker apps, employer apps, state employment portals, private job platforms and campuses; adds Voice Bot and Chat Bot. - OSI: data-driven tool to measure demand–supply gaps across occupations — for career choice, employer planning, course align"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-srinagar",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Srinagar",
+      "country": "India",
+      "region": "Jammu and Kashmīr",
+      "scope": "india",
+      "lat": 34.0741,
+      "lon": 74.9378,
+      "topic": "Briefing geography",
+      "hook": "Jammu and Kashmīr · mentioned 2026-11-24",
+      "fact": "3. Ministry of Minority Affairs: First-ever \"Waqf Day\", Srinagar — Hazratbal facilities inaugurated (23 Nov 2026; Kiren Rijiju) — GS2 Governance / Polity - Rijiju (Parliamentary Affairs & Minority Affairs) was chief guest at the first Waqf Day celebrations hosted by the J&K Waqf Board (Chairperson Dr Syed Darakhshan Andrabi). - Inaugurated a Waqf (Revival) Photo Museum, women's prayer hall and guest house at Hazratbal, and facilities at Bibi Halima College of Nursing & Medical Technology (reported cost ₹7.23 crore); released a coffee-table book, the magazine Sada-e-Waqf and a Dargah Development Document; announced a special fund for a Mega Sk",
+      "locate": "Approximate study anchor for Srinagar, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-24.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-24.md",
+          "date": "2026-11-24",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of Minority Affairs: First-ever \"Waqf Day\", Srinagar — Hazratbal facilities inaugurated (23 Nov 2026; Kiren Rijiju) — GS2 Governance / Polity - Rijiju (Parliamentary Affairs & Minority Affairs) was chief guest at the first Waqf Day celebrations hosted by the J&K Waqf Board (Chairperson Dr Syed Darakhshan Andrabi). - Inaugurated a Waqf (Revival) Photo Museum, women's prayer hall and guest house at Hazratbal, and facilities at Bibi Halima College of Nursing & Medical Technology (reported cost ₹7.23 crore); released a coffee-table book, the magazine Sada-e-Waqf and a Dargah Development Document; announced a special fund for a Mega Sk"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-singapore-singapore",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Singapore",
+      "country": "Singapore",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 1.3666,
+      "lon": 103.8169,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-25",
+      "fact": "ainer Terminal at Kamarajar Port Ltd on PPP, DBFOT basis (~₹4,288 crore per news reports); plus Cabinet nod to an India–Singapore MoU on aviation MRO (Civil Aviation). Key facts: DBFOT = Design, Build, Finance, Operate, Transfer. Kamarajar Port (Chennai/Ennore) is the only major port run as a company. Doloo airport boosts North-East connectivity. Post office schemes align with the 16th FC cycle (2026-31). Notebook: GS3 Economy (infrastructure, manufacturing, ports/aviation); GS2 Governance. (PIB listing was partly read via summary; figures cross-checked against news headlines — verify exact outlays on PIB.)",
+      "locate": "Approximate study anchor for Singapore, Singapore. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-25.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "pib",
+          "excerpt": "ainer Terminal at Kamarajar Port Ltd on PPP, DBFOT basis (~₹4,288 crore per news reports); plus Cabinet nod to an India–Singapore MoU on aviation MRO (Civil Aviation). Key facts: DBFOT = Design, Build, Finance, Operate, Transfer. Kamarajar Port (Chennai/Ennore) is the only major port run as a company. Doloo airport boosts North-East connectivity. Post office schemes align with the 16th FC cycle (2026-31). Notebook: GS3 Economy (infrastructure, manufacturing, ports/aviation); GS2 Governance. (PIB listing was partly read via summary; figures cross-checked against news headlines — verify exact outlays on PIB.)"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-puducherry",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Puducherry",
+      "country": "India",
+      "region": "Puducherry",
+      "scope": "india",
+      "lat": 11.4891,
+      "lon": 79.7552,
+      "topic": "Briefing geography",
+      "hook": "Puducherry · mentioned 2026-11-25",
+      "fact": "4. Ministry of Health & Family Welfare: JIPMER, Puducherry — projects worth ₹172.27 crore inaugurated by Shri J.P. Nadda (reported 24 Nov 2026) — GS2 Health What & why: Cardiac cath-lab complex (₹60 cr, CSR support of ICICI Foundation), Regional Cancer Centre linac (₹26 cr) and 4D CT simulator (₹9 cr), Centre for Research, Innovation & Entrepreneurship (₹30.28 cr), 64-slice CT at Yanam (₹4.73 cr), 400-bed hostel (₹42.26 cr), three more AMRIT pharmacies. Shows tertiary-care capacity building in an Institution of National Importance. Notebook: GS2 Health / Governance.",
+      "locate": "Approximate study anchor for Puducherry, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-25.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-25.md",
+          "date": "2026-11-25",
+          "cadence": "pib",
+          "excerpt": "4. Ministry of Health & Family Welfare: JIPMER, Puducherry — projects worth ₹172.27 crore inaugurated by Shri J.P. Nadda (reported 24 Nov 2026) — GS2 Health What & why: Cardiac cath-lab complex (₹60 cr, CSR support of ICICI Foundation), Regional Cancer Centre linac (₹26 cr) and 4D CT simulator (₹9 cr), Centre for Research, Innovation & Entrepreneurship (₹30.28 cr), 64-slice CT at Yanam (₹4.73 cr), 400-bed hostel (₹42.26 cr), three more AMRIT pharmacies. Shows tertiary-care capacity building in an Institution of National Importance. Notebook: GS2 Health / Governance."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-patna",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Patna",
+      "country": "India",
+      "region": "Bihār",
+      "scope": "india",
+      "lat": 25.484,
+      "lon": 85.3894,
+      "topic": "Briefing geography",
+      "hook": "Bihār · mentioned 2026-11-26",
+      "fact": "5. Ministry of Fisheries, Animal Husbandry & Dairying: National Milk Day 2026, Patna (Bihar) — launch of key initiatives and dedication of dairy/livestock infrastructure projects (26 Nov) — GS3 Agriculture What & why: Celebrated annually on 26 Nov to mark the birth anniversary of Dr Verghese Kurien (\"Father of the White Revolution\", Operation Flood/Amul model). Key facts: India is the world's largest milk producer; dairying is largely a cooperative, smallholder sector; National Gopal Ratna Awards are given on this day. (Specific launches not verified.) Notebook: GS3 Agriculture (dairy, cooperatives); GS3 Economy.",
+      "locate": "Approximate study anchor for Patna, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-26.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-26.md",
+          "date": "2026-11-26",
+          "cadence": "pib",
+          "excerpt": "5. Ministry of Fisheries, Animal Husbandry & Dairying: National Milk Day 2026, Patna (Bihar) — launch of key initiatives and dedication of dairy/livestock infrastructure projects (26 Nov) — GS3 Agriculture What & why: Celebrated annually on 26 Nov to mark the birth anniversary of Dr Verghese Kurien (\"Father of the White Revolution\", Operation Flood/Amul model). Key facts: India is the world's largest milk producer; dairying is largely a cooperative, smallholder sector; National Gopal Ratna Awards are given on this day. (Specific launches not verified.) Notebook: GS3 Agriculture (dairy, cooperatives); GS3 Economy."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-india-lucknow",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "Lucknow",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "scope": "india",
+      "lat": 26.8305,
+      "lon": 80.8899,
+      "topic": "Briefing geography",
+      "hook": "Uttar Pradesh · mentioned 2026-11-27",
+      "fact": "6. Ministry of Science & Technology (CSIR): BSL-3 facility inaugurated at CSIR-CDRI Lucknow (PIB headline, 27 Nov 2026) — GS3 Sci-Tech / Health - BSL-3 labs handle indigenous/exotic agents that can cause serious disease via inhalation (e.g., TB, SARS-CoV-2-class work). Strengthens pandemic preparedness and drug/vaccine research capacity. - Headline only — details unverified.",
+      "locate": "Approximate study anchor for Lucknow, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-27.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-27.md",
+          "date": "2026-11-27",
+          "cadence": "pib",
+          "excerpt": "6. Ministry of Science & Technology (CSIR): BSL-3 facility inaugurated at CSIR-CDRI Lucknow (PIB headline, 27 Nov 2026) — GS3 Sci-Tech / Health - BSL-3 labs handle indigenous/exotic agents that can cause serious disease via inhalation (e.g., TB, SARS-CoV-2-class work). Strengthens pandemic preparedness and drug/vaccine research capacity. - Headline only — details unverified."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-22-library-united-arab-emirates-united-arab-emirates",
+      "weekId": "2026-11-22-library",
+      "layer": "current",
+      "name": "United Arab Emirates",
+      "country": "United Arab Emirates",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 23.4663,
+      "lon": 54.5473,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-28",
+      "fact": "5. Ministry of Defence: 14th India–UAE Joint Defence Cooperation Committee (JDCC), Abu Dhabi (26 Nov 2026) — GS2 International Relations / GS3 Security Reported by aggregators citing DD News; verify on PIB/MoD. - Co-chaired by Defence Secretary Rajesh Kumar Singh and UAE's Lt Gen Ibrahim Nasser M. Al Alawi. Agreed to accelerate co-development and co-production; areas: defence industry, AI, cyber, military training, maritime safety. - Rooted in the India–UAE Strategic Defence Partnership Framework (signed May 2026). Previous editions: 12th (Abu Dhabi, Jul 2024), 13th (New Delhi, Jul 2025). - Why it matters: Gulf strategic depth, defence-indust",
+      "locate": "Approximate study anchor for United Arab Emirates, United Arab Emirates. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-28.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-28.md",
+          "date": "2026-11-28",
+          "cadence": "pib",
+          "excerpt": "5. Ministry of Defence: 14th India–UAE Joint Defence Cooperation Committee (JDCC), Abu Dhabi (26 Nov 2026) — GS2 International Relations / GS3 Security Reported by aggregators citing DD News; verify on PIB/MoD. - Co-chaired by Defence Secretary Rajesh Kumar Singh and UAE's Lt Gen Ibrahim Nasser M. Al Alawi. Agreed to accelerate co-development and co-production; areas: defence industry, AI, cyber, military training, maritime safety. - Rooted in the India–UAE Strategic Defence Partnership Framework (signed May 2026). Previous editions: 12th (Abu Dhabi, Jul 2024), 13th (New Delhi, Jul 2025). - Why it matters: Gulf strategic depth, defence-indust"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-china-china",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "China",
+      "country": "China",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 32.4982,
+      "lon": 106.3373,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-29",
+      "fact": "4. First foreign astronaut at China's Tiangong: Pakistan's payload specialist on Shenzhou-24 — Science & Technology / IR - Exam angle: China's space diplomacy (China–Pak agreement, Feb 2025); contrast with India's SAARC satellite → 2017 South Asia Satellite and Gaganyaan. A 28 Nov digest reports lift-off on 25 Nov; pre-launch reports said \"before end-November\" and named two candidates (Muhammad Zeeshan Ali, Khurram Daud). Launch date/identity reported inconsistently — verify. - Memorize: Tiangong modules: Tianhe (core), Wentian, Mengtian; Shenzhou-24 carries 3 (1 Pakistani payload specialist + 2 Chinese); ~1 week stay reported; 4 payloads cho",
+      "locate": "Approximate study anchor for China, China. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "daily",
+          "excerpt": "4. First foreign astronaut at China's Tiangong: Pakistan's payload specialist on Shenzhou-24 — Science & Technology / IR - Exam angle: China's space diplomacy (China–Pak agreement, Feb 2025); contrast with India's SAARC satellite → 2017 South Asia Satellite and Gaganyaan. A 28 Nov digest reports lift-off on 25 Nov; pre-launch reports said \"before end-November\" and named two candidates (Muhammad Zeeshan Ali, Khurram Daud). Launch date/identity reported inconsistently — verify. - Memorize: Tiangong modules: Tianhe (core), Wentian, Mengtian; Shenzhou-24 carries 3 (1 Pakistani payload specialist + 2 Chinese); ~1 week stay reported; 4 payloads cho"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-united-states-of-america-united-states-of-america",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "United States of America",
+      "country": "United States of America",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 39.5385,
+      "lon": -97.4826,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-29",
+      "fact": "- Static anchor: Spectrum/Shankar — Space technology; Outer Space Treaty 1967. Nudge: add a \"space diplomacy\" box: ISS (US-led), Tiangong (China), Gaganyaan/Bharatiya Antariksh Station (India).",
+      "locate": "Approximate study anchor for United States of America, United States of America. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "daily",
+          "excerpt": "- Static anchor: Spectrum/Shankar — Space technology; Outer Space Treaty 1967. Nudge: add a \"space diplomacy\" box: ISS (US-led), Tiangong (China), Gaganyaan/Bharatiya Antariksh Station (India)."
+        },
+        {
+          "source": "daily/daily_pib/PIB_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "pib",
+          "excerpt": "ed for women; family income ceiling ₹6 lakh/year; one child per family. Benefits cover tuition, maintenance (USD 15,400 US / GBP 9,900 UK a year), visa fees, insurance and airfare. About 400 students supported so far. - Contrast: The SC NOS (Ministry of Social Justice & Empowerment) offers 125 awards a year, with an ₹8 lakh income ceiling."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-pakistan-pakistan",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "Pakistan",
+      "country": "Pakistan",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 29.3284,
+      "lon": 68.5456,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-29",
+      "fact": "4. First foreign astronaut at China's Tiangong: Pakistan's payload specialist on Shenzhou-24 — Science & Technology / IR - Exam angle: China's space diplomacy (China–Pak agreement, Feb 2025); contrast with India's SAARC satellite → 2017 South Asia Satellite and Gaganyaan. A 28 Nov digest reports lift-off on 25 Nov; pre-launch reports said \"before end-November\" and named two candidates (Muhammad Zeeshan Ali, Khurram Daud). Launch date/identity reported inconsistently — verify. - Memorize: Tiangong modules: Tianhe (core), Wentian, Mengtian; Shenzhou-24 carries 3 (1 Pakistani payload specialist + 2 Chinese); ~1 week stay reported; 4 payloads cho",
+      "locate": "Approximate study anchor for Pakistan, Pakistan. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "daily",
+          "excerpt": "4. First foreign astronaut at China's Tiangong: Pakistan's payload specialist on Shenzhou-24 — Science & Technology / IR - Exam angle: China's space diplomacy (China–Pak agreement, Feb 2025); contrast with India's SAARC satellite → 2017 South Asia Satellite and Gaganyaan. A 28 Nov digest reports lift-off on 25 Nov; pre-launch reports said \"before end-November\" and named two candidates (Muhammad Zeeshan Ali, Khurram Daud). Launch date/identity reported inconsistently — verify. - Memorize: Tiangong modules: Tianhe (core), Wentian, Mengtian; Shenzhou-24 carries 3 (1 Pakistani payload specialist + 2 Chinese); ~1 week stay reported; 4 payloads cho"
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-india-amravati",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "Amravati",
+      "country": "India",
+      "region": "Mahārāshtra",
+      "scope": "india",
+      "lat": 21.1544,
+      "lon": 77.538,
+      "topic": "Briefing geography",
+      "hook": "Mahārāshtra · mentioned 2026-11-29",
+      "fact": "5. SC refers the two-child-norm precedent to a larger bench — Mangala Bhimrao Ingle v. Addl. Commissioner, Amravati (4 Nov; 2026 INSC 1193) — Society / Governance - Exam angle: Bench (P.S. Narasimha, Alok Aradhe) observed that laws penalising more than two children have lost relevance and referred the precedent upholding them (Javed v. State of Haryana, 2003) to a larger bench. Validity of the Maharashtra provision (Sec. 14(1)(j-1), Village Panchayats Act 1959) was not itself challenged. - Memorize: India's TFR is below replacement (2.1) — link to demography and delimitation debate (item 1). - Notebook: GS1 Society (population) / GS2 Polity (",
+      "locate": "Approximate study anchor for Amravati, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_current_affairs/UPSC_CA_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "daily",
+          "excerpt": "5. SC refers the two-child-norm precedent to a larger bench — Mangala Bhimrao Ingle v. Addl. Commissioner, Amravati (4 Nov; 2026 INSC 1193) — Society / Governance - Exam angle: Bench (P.S. Narasimha, Alok Aradhe) observed that laws penalising more than two children have lost relevance and referred the precedent upholding them (Javed v. State of Haryana, 2003) to a larger bench. Validity of the Maharashtra provision (Sec. 14(1)(j-1), Village Panchayats Act 1959) was not itself challenged. - Memorize: India's TFR is below replacement (2.1) — link to demography and delimitation debate (item 1). - Notebook: GS1 Society (population) / GS2 Polity ("
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-india-prayagraj-sangam",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "Prayagraj / Sangam",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "scope": "india",
+      "lat": 25.43,
+      "lon": 81.88,
+      "topic": "Briefing geography",
+      "hook": "Uttar Pradesh · mentioned 2026-11-29",
+      "fact": "ion. About 1,400 delegates from Tamil Nadu will travel in seven groups of about 200 on an eight-day programme (Varanasi–Prayagraj–Ayodhya). - Theme: \"Thirukkural Payilvom – Thirukkural Abhyas Karen\". The Thirukkural has 1,330 couplets. - New features: A Students' Engagement Programme across 1,000 HEIs (₹10,000 stipend for selected students); 50 Tamil Nadu teachers to teach the Thirukkural in UP schools; a CICT app with all 1,330 couplets in 22 languages. - Partners: IIT Madras, BHU, the Central Institute of Classical Tamil (CICT), and the UP Government.",
+      "locate": "Approximate study anchor for Prayagraj / Sangam, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/atlas/news.json",
+      "source": "daily/daily_pib/PIB_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "pib",
+          "excerpt": "ion. About 1,400 delegates from Tamil Nadu will travel in seven groups of about 200 on an eight-day programme (Varanasi–Prayagraj–Ayodhya). - Theme: \"Thirukkural Payilvom – Thirukkural Abhyas Karen\". The Thirukkural has 1,330 couplets. - New features: A Students' Engagement Programme across 1,000 HEIs (₹10,000 stipend for selected students); 50 Tamil Nadu teachers to teach the Thirukkural in UP schools; a CICT app with all 1,330 couplets in 22 languages. - Partners: IIT Madras, BHU, the Central Institute of Classical Tamil (CICT), and the UP Government."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-united-arab-emirates-united-arab-emirates",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "United Arab Emirates",
+      "country": "United Arab Emirates",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 23.4663,
+      "lon": 54.5473,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-29",
+      "fact": "l Jal Mitra, Bal Vivah Mukt Bharat, NAVYA 2.0, Delimitation Bill, Power Ministers' Conference, PSB asset quality, India–UAE JDCC, INS Vindhyagiri. PIB listing pages were only partly readable today, so each item notes how it was verified.",
+      "locate": "Approximate study anchor for United Arab Emirates, United Arab Emirates. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "pib",
+          "excerpt": "l Jal Mitra, Bal Vivah Mukt Bharat, NAVYA 2.0, Delimitation Bill, Power Ministers' Conference, PSB asset quality, India–UAE JDCC, INS Vindhyagiri. PIB listing pages were only partly readable today, so each item notes how it was verified."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-united-kingdom-united-kingdom",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "United Kingdom",
+      "country": "United Kingdom",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 54.4027,
+      "lon": -2.1163,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-29",
+      "fact": "amily income ceiling ₹6 lakh/year; one child per family. Benefits cover tuition, maintenance (USD 15,400 US / GBP 9,900 UK a year), visa fees, insurance and airfare. About 400 students supported so far. - Contrast: The SC NOS (Ministry of Social Justice & Empowerment) offers 125 awards a year, with an ₹8 lakh income ceiling.",
+      "locate": "Approximate study anchor for United Kingdom, United Kingdom. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "pib",
+          "excerpt": "amily income ceiling ₹6 lakh/year; one child per family. Benefits cover tuition, maintenance (USD 15,400 US / GBP 9,900 UK a year), visa fees, insurance and airfare. About 400 students supported so far. - Contrast: The SC NOS (Ministry of Social Justice & Empowerment) offers 125 awards a year, with an ₹8 lakh income ceiling."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-bangladesh-bangladesh",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "Bangladesh",
+      "country": "Bangladesh",
+      "region": "Country study anchor",
+      "scope": "world",
+      "lat": 24.215,
+      "lon": 89.685,
+      "topic": "Briefing geography",
+      "hook": "Country study anchor · mentioned 2026-11-29",
+      "fact": "iliguri–Guwahati corridor is complete. - Why it matters: Links to the Siliguri Corridor / North-East connectivity, Indo-Bangladesh trade via Petrapole (Land Port), and the road-safety \"black spot\" approach.",
+      "locate": "Approximate study anchor for Bangladesh, Bangladesh. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/world_countries_india_pov.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "pib",
+          "excerpt": "iliguri–Guwahati corridor is complete. - Why it matters: Links to the Siliguri Corridor / North-East connectivity, Indo-Bangladesh trade via Petrapole (Land Port), and the road-safety \"black spot\" approach."
+        }
+      ],
+      "libraryDerived": true
+    },
+    {
+      "id": "2026-11-29-library-india-varanasi",
+      "weekId": "2026-11-29-library",
+      "layer": "current",
+      "name": "Varanasi",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "scope": "india",
+      "lat": 25.3754,
+      "lon": 82.9314,
+      "topic": "Briefing geography",
+      "hook": "Uttar Pradesh · mentioned 2026-11-29",
+      "fact": "3. Ministry of Education (Dept. of Higher Education): Kashi Tamil Sangamam 5.0 — 28 Nov to 12 Dec 2026, Varanasi (PIB release 27 Nov 2026) — GS1 Art & Culture / GS2 Governance Verified on the PIB release text. UPDATE: KTS 5.0 was listed earlier in the 27 Nov newspaper briefing and as a one-liner on 16 and 23 Nov. New here are the PIB programme details. - What: The Vice-President, C. P. Radhakrishnan, is to inaugurate it, and Defence Minister Rajnath Singh is scheduled for the valedictory session. About 1,400 delegates from Tamil Nadu will travel in seven groups of about 200 on an eight-day programme (Varanasi–Prayagraj–Ayodhya). - Theme: \"Thi",
+      "locate": "Approximate study anchor for Varanasi, India. Country and district anchors represent a region, not the exact site mentioned in the briefing.",
+      "coordinatePrecision": "regional-study-anchor",
+      "coordinateSource": "data/maps/bharatrajya-india-districts.geojson",
+      "source": "daily/daily_pib/PIB_2026-11-29.md",
+      "references": [
+        {
+          "source": "daily/daily_pib/PIB_2026-11-29.md",
+          "date": "2026-11-29",
+          "cadence": "pib",
+          "excerpt": "3. Ministry of Education (Dept. of Higher Education): Kashi Tamil Sangamam 5.0 — 28 Nov to 12 Dec 2026, Varanasi (PIB release 27 Nov 2026) — GS1 Art & Culture / GS2 Governance Verified on the PIB release text. UPDATE: KTS 5.0 was listed earlier in the 27 Nov newspaper briefing and as a one-liner on 16 and 23 Nov. New here are the PIB programme details. - What: The Vice-President, C. P. Radhakrishnan, is to inaugurate it, and Defence Minister Rajnath Singh is scheduled for the valedictory session. About 1,400 delegates from Tamil Nadu will travel in seven groups of about 200 on an eight-day programme (Varanasi–Prayagraj–Ayodhya). - Theme: \"Thi"
         }
       ],
       "libraryDerived": true

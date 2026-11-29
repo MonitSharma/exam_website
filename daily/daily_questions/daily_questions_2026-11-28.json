@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the 25th Council of Ministers meeting of the Indian Ocean Rim Association (IORA) held in New Delhi on 27 November 2026, consider the following statements:\n1. IORA was founded in 1997 and currently has 23 member states.\n2. India's 'MAHASAGAR' vision is presented as a widening of the 2015 'SAGAR' doctrine.\n3. The IORA Secretariat is located in Colombo.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "IORA (founded 1997 as IOR-ARC) has 23 members and PM Modi met FMs of all 23 on 27 Nov 2026; MAHASAGAR (Mutual and Holistic Advancement for Security and Growth Across Regions) broadens SAGAR (2015). The Secretariat is at Ebene, Mauritius, not Colombo.",
+    "subject": "International Relations",
+    "theme": "Indian Ocean Region",
+    "micro_topic": "IORA Council of Ministers; MAHASAGAR",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "In a judgment delivered on 18 November 2026 (UP Ground Water Department Non-Gazetted Employees Association v. Chief Secretary, 2026 INSC 1252), the Supreme Court:",
+    "options": [
+      "(a) upheld the Uttar Pradesh pension validation laws as a valid exercise of legislative power",
+      "(b) struck down two Uttar Pradesh Validation Acts that retrospectively excluded pre-regularisation service from qualifying service for pension",
+      "(c) held that pension is a mere bounty that the State may withdraw by retrospective legislation",
+      "(d) referred the question of pension rights of daily-wage employees to a Constitution Bench"
+    ],
+    "answer": "(b)",
+    "explanation": "A bench of Justices Dipankar Datta and Satish Chandra Sharma declared the UP Qualifying Service for Pension and Validation Act, 2021 and the UP Entitlement to Pension and Validation Act, 2025 unconstitutional; pre-regularisation (work-charged/temporary/daily-wage) service cannot be retrospectively excluded from pension.",
+    "subject": "Polity & Governance",
+    "theme": "Judiciary vs Legislature; service law",
+    "micro_topic": "Validating Acts; pension and regularised service",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The National Biodiversity Authority (NBA) recently disbursed about Rs 13.76 crore to 28 States and 4 Union Territories. Which one of the following is NOT correct in this context?",
+    "options": [
+      "(a) The money comes from Access and Benefit Sharing (ABS) contributions by AYUSH product manufacturers for commercial use of medicinal plants",
+      "(b) The allocation takes into account State forest cover and the occurrence of medicinal plants",
+      "(c) Ten species, including Guggul and Ashwagandha, accounted for roughly Rs 6.45 crore of the contributions",
+      "(d) The NBA is a constitutional body established under Article 48A"
+    ],
+    "answer": "(d)",
+    "explanation": "NBA (Chennai) is a statutory body set up under the Biological Diversity Act, 2002, not a constitutional body. Options (a)-(c) match the PIB release of 27 Nov 2026 (234 species across three applications).",
+    "subject": "Environment",
+    "theme": "Biodiversity governance",
+    "micro_topic": "Access and Benefit Sharing; NBA",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "INS Vindhyagiri, delivered to the Indian Navy on 27 November 2026, is significant because it:",
+    "options": [
+      "(a) is the lead ship of the Project 17A (Nilgiri class) frigates",
+      "(b) was built by Mazagon Dock Shipbuilders Limited, Mumbai",
+      "(c) is the seventh and final Project 17A stealth frigate, built by GRSE, Kolkata, with about 75% indigenous content",
+      "(d) is the first aircraft carrier built under Project 17A"
+    ],
+    "answer": "(c)",
+    "explanation": "Vindhyagiri (about 6,670 t) is the seventh and last P17A frigate, delivered by GRSE, Kolkata (third P17A built there; MDL built four). Lead ship was INS Nilgiri; P17A are frigates, not carriers.",
+    "subject": "Internal Security",
+    "theme": "Defence indigenisation",
+    "micro_topic": "Project 17A; naval shipbuilding",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which one of the following is correct regarding the International Telecommunication Union (ITU), in the context of India's offer to host its 2030 Plenipotentiary Conference?",
+    "options": [
+      "(a) The Plenipotentiary Conference is the ITU's supreme policy-making body and meets every four years; PP-26 was held in Doha",
+      "(b) The Plenipotentiary Conference meets every two years",
+      "(c) The ITU is not a UN agency and was founded in 1945",
+      "(d) PP-26, at which India's proposal was accepted, was held in Geneva"
+    ],
+    "answer": "(a)",
+    "explanation": "The ITU is the UN specialised agency for ICTs (HQ Geneva); its Plenipotentiary meets every four years and sets policy and elects Council members. PP-26 was in Doha (Qatar), concluding 27 Nov 2026; the ITU Council had earlier backed India's bid to host PP-30.",
+    "subject": "Science & Technology",
+    "theme": "Global digital governance",
+    "micro_topic": "ITU; Plenipotentiary Conference",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The Nagoya Protocol, to which India is a Party, is:",
+    "options": [
+      "(a) a supplementary agreement to the Convention on Biological Diversity on Access and Benefit Sharing, adopted in 2010",
+      "(b) a supplementary agreement to the UNFCCC on emission cuts",
+      "(c) the agreement that regulates transboundary movement of living modified organisms",
+      "(d) the agreement that regulates international trade in endangered species"
+    ],
+    "answer": "(a)",
+    "explanation": "Nagoya Protocol (adopted 2010, in force 2014) deals with fair sharing of benefits from genetic resources. Biosafety/LMOs is the Cartagena Protocol; trade in endangered species is CITES.",
+    "subject": "Environment",
+    "theme": "International environmental conventions",
+    "micro_topic": "CBD; Nagoya Protocol",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Regarding legislative 'validation' of acts declared invalid by courts in India, which one of the following is the settled position?",
+    "options": [
+      "(a) The legislature may directly overrule a judicial decision by declaring it void",
+      "(b) The legislature may remove the basis of a judgment by curing the defect identified, but cannot merely nullify the judgment while leaving the defect",
+      "(c) Validating laws are immune from judicial review on grounds of Article 14",
+      "(d) Validating laws can be enacted only by Parliament, never by State legislatures"
+    ],
+    "answer": "(b)",
+    "explanation": "Under the validation doctrine, a legislature can cure the defect that led to invalidity (even retrospectively) but cannot sit in appeal over or simply override a judgment; validating laws remain subject to judicial review, including Article 14.",
+    "subject": "Polity & Governance",
+    "theme": "Separation of powers",
+    "micro_topic": "Validation of laws; judicial review",
+    "nature": "Conceptual",
+    "difficulty": "Hard"
+  }
+]

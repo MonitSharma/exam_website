@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to India's solar energy sector (PIB backgrounder, Nov 2026), consider:\n1. PM-KUSUM Component C covers solarisation of existing grid-connected agricultural pumps and feeders.\n2. India's module-making capacity is far larger than its solar cell capacity.\n3. The Solar Parks Scheme target was lowered from 40 GW to 20 GW in 2017.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "The Solar Parks Scheme target was raised from 20 GW to 40 GW in 2017; statements 1 and 2 are correct.",
+    "subject": "Economy",
+    "theme": "Energy",
+    "micro_topic": "Solar energy schemes (PM-KUSUM, Solar Parks)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "At COP31, India's reference to \"Article 9.1\" of the Paris Agreement relates to:",
+    "options": [
+      "(a) Obligation of developed countries to provide financial resources to developing countries",
+      "(b) Global stocktake every five years",
+      "(c) Voluntary cooperation through carbon markets",
+      "(d) Loss and damage mechanism"
+    ],
+    "answer": "(a)",
+    "explanation": "Article 9.1 obliges developed countries to provide climate finance to developing countries; India invoked it in its 10 Nov opening statement.",
+    "subject": "Environment",
+    "theme": "Climate negotiations",
+    "micro_topic": "Paris Agreement climate finance, COP31",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The National Naturopathy Day, observed on 18 November, is connected with which of the following?",
+    "options": [
+      "(a) Gandhi becoming Lifetime Chairman of the All India Nature Cure Foundation Trust, Pune in 1945",
+      "(b) Establishment of CCRYN in 1978",
+      "(c) Enactment of the NCISM Act, 2020",
+      "(d) Inauguration of Nisarg Gram, Pune"
+    ],
+    "answer": "(a)",
+    "explanation": "The day marks Gandhi's 18 Nov 1945 association with the nature-cure movement; observed since 2018 under the Ministry of Ayush.",
+    "subject": "Society",
+    "theme": "Health and traditional medicine",
+    "micro_topic": "Naturopathy Day, Ayush",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]

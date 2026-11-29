@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "book_topics_2026_11_29_01",
+    "question_number": 1,
+    "question": "Under Article 159 of the Constitution of India, the oath of office of the Governor of a State is administered by",
+    "options": [
+      {
+        "key": "a",
+        "text": "the President of India"
+      },
+      {
+        "key": "b",
+        "text": "the Chief Justice of India"
+      },
+      {
+        "key": "c",
+        "text": "the Chief Justice of the High Court exercising jurisdiction in that State, or in his absence the senior-most judge of that Court available"
+      },
+      {
+        "key": "d",
+        "text": "the Speaker of the State Legislative Assembly"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Article 159: the Governor takes the oath before the Chief Justice of the High Court of the State (or, in his absence, the senior-most judge of that Court available). The President's oath (Art 60) is before the CJI; do not swap the two.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "Governor - Article 159, oath of office",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_02",
+    "question_number": 2,
+    "question": "With reference to the Advocate General of a State, consider the following statements:\n1. A person must be qualified to be appointed a judge of a High Court to be appointed Advocate General.\n2. The Constitution fixes the term of the Advocate General at five years.\n3. The Advocate General has the right to speak and take part in the proceedings of the State Legislature, but not to vote.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 3"
+      },
+      {
+        "key": "d",
+        "text": "1 and 3 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Art 165: appointed by the Governor; must be qualified to be a High Court judge; holds office during the pleasure of the Governor (no fixed term); remuneration determined by the Governor. Art 177 gives the AG (like ministers) the right to speak in either House and its committees, without a vote.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "Advocate General - Articles 165 and 177",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_03",
+    "question_number": 3,
+    "question": "Consider the following statements:\n1. The Governor is a part of the State Legislature.\n2. At present, the Governor may nominate one member of the Anglo-Indian community to the Legislative Assembly.\n3. Members nominated by the Governor to a Legislative Council are drawn from persons with special knowledge or practical experience in literature, science, art, the co-operative movement and social service.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Art 168: the State Legislature consists of the Governor and the House(s). The Anglo-Indian nomination (Art 333) lapsed on 25 Jan 2020 because the 104th Amendment Act, 2019 did not extend it. Art 171(5) lists literature, science, art, co-operative movement and social service for the 1/6 nominated seats.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "Governor and the State Legislature - Arts 168, 171(5), 104th Amendment (PYQ-pattern, 2019 stem type)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_04",
+    "question_number": 4,
+    "question": "With reference to a Money Bill in a State having a bicameral legislature, consider the following statements:\n1. If a question arises whether a Bill is a Money Bill, the decision of the Chairman of the Legislative Council is final.\n2. A Money Bill can be introduced only in the Legislative Assembly, and only on the recommendation of the Governor.\n3. The Legislative Council must return the Bill within 14 days, and the Assembly may accept or reject its recommendations.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Art 199(3): the Speaker of the Legislative Assembly decides finally whether a Bill is a Money Bill. Art 198 bars introduction in the Council and gives it 14 days; Art 207(1) requires the Governor's recommendation. The Council can only recommend.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "State Money Bill - Articles 198, 199, 207",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_05",
+    "question_number": 5,
+    "question": "With reference to disqualification of a member of a State Legislature, consider the following statements:\n1. A question whether a member has incurred a disqualification under Article 191(1) is decided by the Governor, whose decision is final.\n2. Before deciding such a question, the Governor must obtain the opinion of the Election Commission and act according to it.\n3. A question of disqualification on the ground of defection is also decided by the Governor on the opinion of the Election Commission.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Art 192: the Governor decides, but is bound by the ECI's opinion. Defection under the Tenth Schedule is decided by the Speaker of the Assembly or the Chairman of the Council (subject to judicial review, Kihoto Hollohan 1992), not the Governor.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "Disqualification of MLAs - Article 192 vs Tenth Schedule",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_06",
+    "question_number": 6,
+    "question": "Which one of the following States does NOT have a Legislative Council at present?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Karnataka"
+      },
+      {
+        "key": "b",
+        "text": "Bihar"
+      },
+      {
+        "key": "c",
+        "text": "Telangana"
+      },
+      {
+        "key": "d",
+        "text": "Tamil Nadu"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Six States have Councils: Andhra Pradesh, Telangana, Uttar Pradesh, Bihar, Maharashtra and Karnataka. Tamil Nadu's Council was abolished in 1986 and a later attempt to revive it was dropped. Under Art 169, Parliament creates or abolishes a Council on the Assembly's special-majority resolution.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "States with Legislative Councils",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_07",
+    "question_number": 7,
+    "question": "Consider the following pairs:\nArticle : Subject\n1. Article 154 : Executive power of the State vested in the Governor\n2. Article 166 : Conduct of business of the Government of a State\n3. Article 174 : Sessions of the State Legislature, prorogation and dissolution\n4. Article 167 : Power of the Governor to grant pardons\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "Only three"
+      },
+      {
+        "key": "d",
+        "text": "All four"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Pardons are under Article 161. Article 167 sets out the Chief Minister's duties to communicate Cabinet decisions to the Governor and furnish information. Pairs 1-3 are correct.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "State executive - article map",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_08",
+    "question_number": 8,
+    "question": "With reference to the High Courts, consider the following statements:\n1. An acting Chief Justice of a High Court is appointed by the President.\n2. Additional judges may be appointed for a period not exceeding two years to deal with a temporary increase in business or arrears.\n3. An additional judge may continue in office beyond the age of 62 years to complete the period of appointment.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Art 223 (acting CJ) and Art 224(1) (additional judges, up to two years) are both Presidential appointments. Art 224(3): no additional or acting judge can hold office after attaining 62. Retired judges can sit under Art 224A.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "High Court - Articles 223 and 224",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_09",
+    "question_number": 9,
+    "question": "With reference to Article 200 of the Constitution of India, consider the following statements:\n1. The Governor must reserve for the President's consideration any Bill that would, if it became law, so derogate from the powers of the High Court as to endanger its constitutional position.\n2. The Governor may return a Money Bill to the House with a message requesting reconsideration.\n3. If a Bill returned by the Governor is passed again by the House, with or without amendment, the Governor shall not withhold assent from it.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The second proviso to Art 200 makes reservation mandatory for Bills endangering the High Court's position. Only a Bill 'other than a Money Bill' can be returned. The first proviso bars withholding assent from a re-passed Bill.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "Governor - Article 200 provisos (PYQ-theme, 2025)",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_10",
+    "question_number": 10,
+    "question": "With reference to elections to a State Legislative Council under Article 171, consider the following statements:\n1. One-twelfth of the members are elected by electorates of persons residing in the State who have been graduates of an Indian university for at least three years.\n2. One-twelfth are elected by persons who have been engaged for at least three years in teaching in educational institutions not lower in standard than a secondary school.\n3. One-third are elected by the members of the Legislative Assembly from among persons who are not members of the Assembly.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "d",
+    "explanation": "All three follow Art 171(3)(b), (c) and (d). The remaining one-third come from local authorities (Art 171(3)(a)) and one-sixth are nominated by the Governor. The Council's size is at most 1/3 of the Assembly and at least 40.",
+    "subject": "Polity",
+    "theme": "Polity - Laxmikanth: Governor, Chief Minister, State Council of Ministers, State Legislature, High Court (Pass-2 revision round)",
+    "micro_topic": "Legislative Council - Article 171(3) electorates",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_11",
+    "question_number": 11,
+    "question": "With reference to the Pradhan Mantri Jan Dhan Yojana (2014), consider the following statements:\n1. It provides a basic savings bank deposit account that needs no minimum balance.\n2. Account holders get a RuPay debit card with in-built accident insurance cover.\n3. The scheme is administered by NABARD.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "PMJDY (28 Aug 2014) is run by the Department of Financial Services, Ministry of Finance. It offers a zero-balance BSBD account, a RuPay card with accident cover and an overdraft facility (up to Rs 10,000). NABARD runs SHG-bank linkage, not PMJDY.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "PM Jan Dhan Yojana - features",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_12",
+    "question_number": 12,
+    "question": "Which one of the following statements about the Stand-Up India scheme (2016) is correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "It finances only the expansion of existing MSMEs."
+      },
+      {
+        "key": "b",
+        "text": "It is implemented only through Regional Rural Banks under NABARD."
+      },
+      {
+        "key": "c",
+        "text": "It is restricted to women entrepreneurs in manufacturing."
+      },
+      {
+        "key": "d",
+        "text": "It facilitates bank loans between Rs 10 lakh and Rs 1 crore to at least one SC or ST borrower and at least one woman borrower per bank branch for a greenfield enterprise."
+      }
+    ],
+    "answer": "d",
+    "explanation": "Stand-Up India targets greenfield enterprises (manufacturing, services, trading, and allied agriculture) through scheduled commercial bank branches. Loans run from Rs 10 lakh to Rs 1 crore, with at least one SC/ST and one woman borrower per branch.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "Stand-Up India",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_13",
+    "question_number": 13,
+    "question": "Consider the following statements:\n1. The SHG-Bank Linkage Programme was launched as a pilot by NABARD in 1992.\n2. The National Rural Livelihoods Mission (Aajeevika) was launched in 2011 by the Ministry of Rural Development.\n3. The Deendayal Antyodaya Yojana-National Urban Livelihoods Mission is implemented by the Ministry of Rural Development.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "NABARD's SHG-BLP pilot began in 1992. NRLM (June 2011, MoRD) was renamed DAY-NRLM in 2016. DAY-NULM is run by the Ministry of Housing and Urban Affairs. Rural/urban ministry swaps are a common trap.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "SHG-Bank Linkage, DAY-NRLM, DAY-NULM",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_14",
+    "question_number": 14,
+    "question": "Which Five-Year Plan had 'Towards Faster and More Inclusive Growth' as its central theme?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Ninth Plan"
+      },
+      {
+        "key": "b",
+        "text": "Tenth Plan"
+      },
+      {
+        "key": "c",
+        "text": "Eleventh Plan"
+      },
+      {
+        "key": "d",
+        "text": "Twelfth Plan"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The Eleventh Plan (2007-12) made inclusive growth its central aim. The Twelfth Plan (2012-17) was titled 'Faster, More Inclusive and Sustainable Growth'. Vivek Singh's inclusive-growth chapter begins with this framing.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "Inclusive growth as a Plan objective",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_15",
+    "question_number": 15,
+    "question": "With reference to targeted welfare schemes, consider the following statements:\n1. An inclusion error occurs when benefits reach people who are not eligible.\n2. Universal coverage tends to lower exclusion errors, but at a higher fiscal cost.\n3. Direct Benefit Transfer eliminates exclusion errors because it removes intermediaries.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Inclusion error = ineligible people covered; exclusion error = eligible people left out. Universalising trades fiscal cost for fewer exclusion errors. DBT cuts leakage, but people can still be excluded through failed authentication, unseeded accounts or bad beneficiary lists. That is why 'eliminates' makes statement 3 wrong.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "Targeting errors in welfare delivery",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_16",
+    "question_number": 16,
+    "question": "With reference to the 'peace clause' at the WTO, consider the following statements:\n1. Subject to conditions, it shields developing countries' public stockholding programmes for food security from legal challenge even if they breach their domestic-support limits under the Agreement on Agriculture.\n2. It was adopted at the Bali Ministerial Conference (2013) as the final, permanent solution on public stockholding.\n3. India has invoked it for its support to rice.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bali (Dec 2013) adopted an interim mechanism. The General Council decision of Nov 2014 kept it in force until a permanent solution is agreed, and none has been agreed yet. India invoked it first in 2020 (rice, 2018-19), the first WTO member to do so, and has invoked it again since.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "WTO peace clause - public stockholding",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_17",
+    "question_number": 17,
+    "question": "With reference to neem-coated urea, made mandatory in India in 2015, consider the following statements:\n1. The neem coating slows nitrification and improves nitrogen-use efficiency.\n2. It discourages the diversion of subsidised urea to non-agricultural uses.\n3. It brought urea under the Nutrient Based Subsidy scheme.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Neem oil acts as a nitrification inhibitor, so nitrogen is released more slowly. The coating also makes urea unsuitable for industrial uses such as plywood and dairy adulteration. Urea stays outside NBS (2010, for P&K) and is sold at a statutorily fixed MRP.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "Neem-coated urea",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_18",
+    "question_number": 18,
+    "question": "With reference to the Financial Inclusion Index (FI-Index), consider the following statements:\n1. A value of 100 on the index represents complete financial exclusion.\n2. It is constructed and published by the Reserve Bank of India.\n3. It is built on three parameters (access, usage and quality), with usage carrying the largest weight.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "RBI launched the FI-Index in August 2021 and publishes it annually. The scale runs from 0 (complete exclusion) to 100 (full inclusion). Its weights are access 35%, usage 45% and quality 20%. It covers banking, investments, insurance, postal and pension services.",
+    "subject": "Economy",
+    "theme": "Economy - Vivek Singh Ch 8-9: Inclusive Growth; Subsidies (Pass-2 revision round)",
+    "micro_topic": "RBI Financial Inclusion Index",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_19",
+    "question_number": 19,
+    "question": "The Karachi session of the Indian National Congress (1931) is best remembered for",
+    "options": [
+      {
+        "key": "a",
+        "text": "the Purna Swaraj resolution"
+      },
+      {
+        "key": "b",
+        "text": "the resolutions on Fundamental Rights and the National Economic Programme"
+      },
+      {
+        "key": "c",
+        "text": "authorising the Quit India Movement"
+      },
+      {
+        "key": "d",
+        "text": "adopting the Nehru Report as the Congress constitution"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Karachi (March 1931, presided by Vallabhbhai Patel) endorsed the Gandhi-Irwin Pact and adopted the resolutions on Fundamental Rights and the National Economic Programme. Purna Swaraj was declared at Lahore (1929).",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Karachi session 1931",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_20",
+    "question_number": 20,
+    "question": "Consider the following pairs:\nPlace : Leader of salt satyagraha / CDM activity\n1. Vedaranyam : C. Rajagopalachari\n2. Dharasana : Sarojini Naidu\n3. Payyanur : K. Kelappan\n4. Peshawar : Rani Gaidinliu\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Rajagopalachari marched from Trichy to Vedaranyam. Sarojini Naidu led the Dharasana raid. Kelappan marched from Calicut to Payyanur. Peshawar was the Khudai Khidmatgars' movement under Khan Abdul Ghaffar Khan. Rani Gaidinliu led resistance in Manipur and the Naga areas.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Regional spread of the Civil Disobedience Movement",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_21",
+    "question_number": 21,
+    "question": "Consider the following statements about the Swaraj Party:\n1. Vithalbhai Patel was elected President (Speaker) of the Central Legislative Assembly in 1925.\n2. The Gaya session of the Congress (1922) approved the council-entry programme.\n3. The Swarajists helped defeat the Public Safety Bill in 1928.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The Gaya session, presided over by C.R. Das, rejected council entry. Das resigned and, with Motilal Nehru, formed the Congress-Khilafat Swarajya Party (1 Jan 1923). The Swarajists' record in the Assembly included Vithalbhai Patel's election (1925) and defeating the Public Safety Bill (1928).",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Swarajists in the legislatures",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_22",
+    "question_number": 22,
+    "question": "Consider the following statements about the Indian Statutory Commission (Simon Commission):\n1. All seven of its members were British.\n2. It was chaired by Clement Attlee.\n3. Some groups, such as the Justice Party in Madras and a section of the Muslim League led by Muhammad Shafi, chose not to boycott it.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Sir John Simon chaired the commission. Attlee was a member. It was appointed in November 1927, two years before the ten-year review the 1919 Act provided for, and reached India in February 1928. Most of the Congress and Jinnah's League boycotted it; the Justice Party, the Unionists and the Shafi group did not.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Simon Commission",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_23",
+    "question_number": 23,
+    "question": "Which one of the following was NOT among the 'Eleven Points' that Gandhi put to Lord Irwin in January 1930?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Abolition of the salt tax"
+      },
+      {
+        "key": "b",
+        "text": "Reduction of the rupee-sterling exchange ratio to 1s 4d"
+      },
+      {
+        "key": "c",
+        "text": "Passing of the Coastal Traffic Reservation Bill"
+      },
+      {
+        "key": "d",
+        "text": "Grant of Dominion Status within one year"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The Eleven Points covered general demands (prohibition, release of political prisoners, a 50% cut in military spending and top salaries, CID reform, firearms licences), bourgeois demands (1s 4d ratio, protective tariff on cloth, coastal shipping reserved for Indians) and peasant demands (a 50% cut in land revenue, abolition of the salt tax). Dominion Status was the Nehru Report's demand and had been overtaken by Purna Swaraj.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Gandhi's Eleven Points (1930)",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_24",
+    "question_number": 24,
+    "question": "Arrange the following events in chronological order:\n1. Kakori train action\n2. Chauri Chaura incident\n3. Arrival of the Simon Commission in India\n4. Formation of the Swaraj Party\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "key": "a",
+        "text": "2-4-1-3"
+      },
+      {
+        "key": "b",
+        "text": "4-2-1-3"
+      },
+      {
+        "key": "c",
+        "text": "2-1-4-3"
+      },
+      {
+        "key": "d",
+        "text": "2-4-3-1"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Chauri Chaura (5 Feb 1922) → Swaraj Party (1 Jan 1923) → Kakori (9 Aug 1925) → Simon Commission lands (3 Feb 1928).",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Chronology 1922-1928",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_25",
+    "question_number": 25,
+    "question": "Consider the following statements:\n1. The All India Trade Union Congress was founded in 1920 with Lala Lajpat Rai as its first president.\n2. All the accused in the Meerut Conspiracy Case (1929) were Indians.\n3. The Communist Party of India was formed at Tashkent in 1920 by M.N. Roy and others.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "AITUC was founded in Bombay in 1920 with Lajpat Rai as president. Among the 31 Meerut accused were British communists Philip Spratt, Ben Bradley and Lester Hutchinson. The CPI was formed at Tashkent in 1920 (M.N. Roy). A separate tradition dates it to the Kanpur conference of 1925.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Labour and the Left in the 1920s",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_26",
+    "question_number": 26,
+    "question": "Consider the following statements:\n1. The Congress Socialist Party was formed in 1934 as a group working within the Congress.\n2. The Faizpur session (1936) was the first Congress session held in a village.\n3. Mahatma Gandhi presided over the Faizpur session.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The CSP (1934; Jayaprakash Narayan, Acharya Narendra Dev, Minoo Masani) worked inside the Congress. Jawaharlal Nehru presided over both Lucknow (April 1936, where he spoke for socialism) and Faizpur (December 1936, in rural Maharashtra). Gandhi presided over only one session, Belgaum (1924).",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Debates after the CDM - socialists inside the Congress",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_27",
+    "question_number": 27,
+    "question": "Who presided over the Lahore session of the Indian National Congress (December 1929), which adopted the Purna Swaraj resolution?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Motilal Nehru"
+      },
+      {
+        "key": "b",
+        "text": "Vallabhbhai Patel"
+      },
+      {
+        "key": "c",
+        "text": "Subhas Chandra Bose"
+      },
+      {
+        "key": "d",
+        "text": "Jawaharlal Nehru"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Jawaharlal Nehru presided at Lahore. 26 January 1930 was observed as Independence Day, and the CWC was authorised to launch civil disobedience. Motilal Nehru presided at Calcutta (1928), where the Nehru Report was considered.",
+    "subject": "Modern History",
+    "theme": "Modern History - Spectrum Ch 16-20: Non-Cooperation to the Government of India Act 1935 (Pass-2 revision round)",
+    "micro_topic": "Lahore session 1929",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_28",
+    "question_number": 28,
+    "question": "A high Biochemical Oxygen Demand (BOD) in a water body generally indicates",
+    "options": [
+      {
+        "key": "a",
+        "text": "a high level of dissolved oxygen"
+      },
+      {
+        "key": "b",
+        "text": "the absence of micro-organisms"
+      },
+      {
+        "key": "c",
+        "text": "a high load of biodegradable organic matter, with dissolved oxygen likely to fall"
+      },
+      {
+        "key": "d",
+        "text": "low pollution"
+      }
+    ],
+    "answer": "c",
+    "explanation": "BOD is the oxygen microbes need to decompose organic matter. Sewage and organic effluents raise BOD and deplete dissolved oxygen. COD also captures chemically oxidisable matter, so COD ≥ BOD.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "Biochemical oxygen demand",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_29",
+    "question_number": 29,
+    "question": "With reference to the Commission for Air Quality Management (CAQM), consider the following statements:\n1. It was set up by an executive resolution of the Ministry of Environment, Forest and Climate Change.\n2. It replaced the Environment Pollution (Prevention and Control) Authority (EPCA).\n3. Its jurisdiction covers the National Capital Region and adjoining areas of Haryana, Punjab, Rajasthan and Uttar Pradesh.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "CAQM is a statutory body under the Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021 (after an Ordinance in 2020). It replaced EPCA, which had been set up in 1998 under the EP Act on Supreme Court directions. GRAP is enforced under CAQM.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "Commission for Air Quality Management (CAQM)",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_30",
+    "question_number": 30,
+    "question": "Consider the following statements:\n1. Photochemical smog forms mainly on cold nights in the absence of sunlight.\n2. Photochemical smog is oxidising in nature and contains ozone and peroxyacetyl nitrate (PAN).\n3. Classical (London-type) smog is a mix of smoke, fog and sulphur dioxide, forms in cool humid conditions and is reducing in nature.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Photochemical smog needs sunlight acting on NOx and VOCs, so it peaks on warm, sunny, dry days. Classical smog is chemically reducing. Delhi's winter smog is mostly particulate, trapped under temperature inversions.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "Classical vs photochemical smog",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_31",
+    "question_number": 31,
+    "question": "Consider the following statements:\n1. The Kigali Amendment (2016) brought the phase-down of hydrofluorocarbons (HFCs) under the Montreal Protocol.\n2. India is to freeze its HFC consumption in 2028.\n3. HFCs were targeted because they are major ozone-depleting substances.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "HFCs replaced CFCs/HCFCs because they have almost no ozone-depleting potential, but they are potent greenhouse gases. That is why Kigali uses the ozone treaty for a climate goal. India (baseline 2024-26) freezes in 2028 and cuts 85% by 2047; it ratified the amendment in 2021.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "Kigali Amendment to the Montreal Protocol",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_32",
+    "question_number": 32,
+    "question": "The Intergovernmental Panel on Climate Change (IPCC) was established in 1988 by",
+    "options": [
+      {
+        "key": "a",
+        "text": "UNEP and the World Meteorological Organization"
+      },
+      {
+        "key": "b",
+        "text": "the UNFCCC and UNEP"
+      },
+      {
+        "key": "c",
+        "text": "the World Bank and UNDP"
+      },
+      {
+        "key": "d",
+        "text": "the WMO and FAO"
+      }
+    ],
+    "answer": "a",
+    "explanation": "WMO and UNEP set up the IPCC in 1988, four years before the UNFCCC. It assesses published science rather than doing original research, and it shared the 2007 Nobel Peace Prize with Al Gore.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "IPCC",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_33",
+    "question_number": 33,
+    "question": "With reference to the Loss and Damage Fund under the UNFCCC process, consider the following statements:\n1. Contributions to it are mandatory for Annex I Parties.\n2. The decision to establish it was taken at COP27 (Sharm el-Sheikh).\n3. It was operationalised at COP28, with the World Bank hosting it as a financial intermediary fund for an interim period.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "COP27 (2022) agreed to set it up, and COP28 (Dubai, 2023) operationalised it on its first day, with the World Bank as interim host and trustee. Contributions are voluntary. Developed countries are 'urged' to lead, but there is no binding quota.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "Fund for responding to Loss and Damage",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_34",
+    "question_number": 34,
+    "question": "Consider the following pairs:\nInstitution : Headquarters / Secretariat\n1. Green Climate Fund : Songdo (Incheon)\n2. UNFCCC Secretariat : Bonn\n3. UNEP : Geneva\n4. IPCC Secretariat : Nairobi\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "a",
+    "explanation": "UNEP is headquartered in Nairobi, and the IPCC Secretariat is in Geneva (hosted by WMO), so pairs 3 and 4 are swapped. The GCF was set up at COP16 Cancun (2010) and sits in Songdo, South Korea. The UNFCCC Secretariat is in Bonn.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "Climate and environment institutions - headquarters",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_35",
+    "question_number": 35,
+    "question": "Which one of the following is NOT one of the eight missions under India's National Action Plan on Climate Change (2008)?",
+    "options": [
+      {
+        "key": "a",
+        "text": "National Solar Mission"
+      },
+      {
+        "key": "b",
+        "text": "National Mission for a Green India"
+      },
+      {
+        "key": "c",
+        "text": "National Mission for Sustaining the Himalayan Ecosystem"
+      },
+      {
+        "key": "d",
+        "text": "National Mission for Clean Ganga"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The eight NAPCC missions are Solar, Enhanced Energy Efficiency, Sustainable Habitat, Water, Sustaining the Himalayan Ecosystem, Green India, Sustainable Agriculture and Strategic Knowledge for Climate Change. NMCG is the implementing body for Namami Gange.",
+    "subject": "Environment",
+    "theme": "Environment - Shankar IAS: Environmental Pollution + climate-change institutions (Pass-2 revision round)",
+    "micro_topic": "NAPCC missions",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_36",
+    "question_number": 36,
+    "question": "Consider the following statements:\n1. The Nine Degree Channel separates Minicoy from the Maldives.\n2. The Ten Degree Channel separates the Andaman group from the Nicobar group.\n3. The Six Degree Channel separates Great Nicobar from Sumatra.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The Eight Degree Channel separates Minicoy from the Maldives. The Nine Degree Channel separates Minicoy from the main Lakshadweep group. The Six Degree Channel, off Indira Point, is a main shipping route toward Malacca.",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "Channels of the Indian Ocean",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_37",
+    "question_number": 37,
+    "question": "Which one of the following pairs is NOT correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hambantota port : Sri Lanka"
+      },
+      {
+        "key": "b",
+        "text": "Kyaukpyu port : Bangladesh"
+      },
+      {
+        "key": "c",
+        "text": "Gwadar port : Pakistan"
+      },
+      {
+        "key": "d",
+        "text": "PLA Support Base (2017) : Djibouti"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Kyaukpyu is on Myanmar's Rakhine coast. It is the terminal of the China-Myanmar oil and gas pipelines and part of the CMEC. Hambantota was leased to a Chinese firm for 99 years in 2017. Gwadar is in Balochistan and anchors CPEC.",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "Chinese-built or Chinese-operated facilities in the IOR",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_38",
+    "question_number": 38,
+    "question": "Consider the following pairs:\nFacility : Country\n1. Duqm : Oman\n2. Sabang : Indonesia\n3. Agalega : Mauritius\n4. Chabahar : Oman\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 and 4 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Chabahar is in Iran's Sistan-Baluchestan province, on the Gulf of Oman west of Gwadar. Duqm (Oman) gives the Indian Navy access. Sabang is at the northern tip of Sumatra. India built the Agalega airstrip and jetty, inaugurated in 2024.",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "India's access points in the IOR",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_39",
+    "question_number": 39,
+    "question": "Consider the following statements:\n1. The Indian Ocean Naval Symposium (IONS) was launched by the Indian Navy in 2008.\n2. China is a member of IONS.\n3. The Information Fusion Centre-Indian Ocean Region (IFC-IOR) was set up at Gurugram in 2018.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 3"
+      },
+      {
+        "key": "d",
+        "text": "1 and 3 only"
+      }
+    ],
+    "answer": "d",
+    "explanation": "IONS (2008) is a forum of the navies of IOR littoral states. China is not a member: membership is open to the navies of IOR littoral states. The IFC-IOR (Dec 2018) at Gurugram, hosted by the Indian Navy, shares maritime domain awareness and hosts liaison officers from partner countries.",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "IONS and IFC-IOR",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_40",
+    "question_number": 40,
+    "question": "Consider the following statements:\n1. Under its 1963 boundary agreement with China, Pakistan ceded the Shaksgam valley to China.\n2. The Johnson Line (1865) placed Aksai Chin within the territory of Jammu and Kashmir.\n3. China signed and ratified the Simla Convention of 1914, which drew the McMahon Line.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Shaksgam (Trans-Karakoram Tract) went to China under the March 1963 Sino-Pakistani agreement; India does not recognise it. The Johnson Line underpins India's Aksai Chin claim, as against the Macartney-MacDonald line of 1899. At Simla, China's delegate Ivan Chen initialled the draft, but Beijing repudiated it and never signed or ratified.",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "India-China boundary - western and eastern sectors",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_41",
+    "question_number": 41,
+    "question": "The Kailash Mansarovar Yatra organised by the Ministry of External Affairs is conducted through which of the following passes?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Shipki La and Nathu La"
+      },
+      {
+        "key": "b",
+        "text": "Lipulekh and Zoji La"
+      },
+      {
+        "key": "c",
+        "text": "Lipulekh and Nathu La"
+      },
+      {
+        "key": "d",
+        "text": "Bomdi La and Shipki La"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The two MEA routes run through Lipulekh Pass (Pithoragarh, Uttarakhand) and Nathu La (Sikkim). Lipulekh, Shipki La (Himachal) and Nathu La are also the three India-China border-trade points. Zoji La links Srinagar and Ladakh, and Bomdi La is a town in Arunachal Pradesh.",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "Kailash Mansarovar Yatra routes",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_42",
+    "question_number": 42,
+    "question": "Which one of the following pairs of bilateral naval exercise and partner country is NOT correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Varuna : United Kingdom"
+      },
+      {
+        "key": "b",
+        "text": "SIMBEX : Singapore"
+      },
+      {
+        "key": "c",
+        "text": "SLINEX : Sri Lanka"
+      },
+      {
+        "key": "d",
+        "text": "JIMEX : Japan"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Varuna is the India-France naval exercise. The India-UK naval exercise is Konkan. Malabar is the Quad naval exercise (India, US, Japan, Australia).",
+    "subject": "International Relations",
+    "theme": "IR - India-China + Indian Ocean (Pass-2 revision round)",
+    "micro_topic": "Bilateral naval exercises",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_43",
+    "question_number": 43,
+    "question": "The Capitol Complex at Chandigarh, part of a transnational UNESCO World Heritage inscription (2016), was designed by",
+    "options": [
+      {
+        "key": "a",
+        "text": "Edwin Lutyens"
+      },
+      {
+        "key": "b",
+        "text": "Laurie Baker"
+      },
+      {
+        "key": "c",
+        "text": "Charles Correa"
+      },
+      {
+        "key": "d",
+        "text": "Le Corbusier"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Le Corbusier designed the Capitol Complex (Secretariat, Assembly, High Court). It is inscribed as part of 'The Architectural Work of Le Corbusier' across seven countries. Lutyens and Baker planned New Delhi; Laurie Baker is known for low-cost Kerala buildings.",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Modern architecture - Chandigarh",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_44",
+    "question_number": 44,
+    "question": "Consider the following pairs:\nBuilding : Architect\n1. Chhatrapati Shivaji Maharaj Terminus, Mumbai : F.W. Stevens\n2. Victoria Memorial, Kolkata : William Emerson\n3. Gateway of India, Mumbai : George Wittet\n4. Rashtrapati Bhavan, New Delhi : Herbert Baker\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1, 2, 3 and 4"
+      },
+      {
+        "key": "b",
+        "text": "2, 3 and 4 only"
+      },
+      {
+        "key": "c",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1 and 2 only"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Rashtrapati Bhavan (Viceroy's House) is by Edwin Lutyens. Herbert Baker designed the North and South Blocks and Parliament House (with Lutyens). CSMT is Victorian Gothic (UNESCO, 2004).",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Colonial buildings and architects",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_45",
+    "question_number": 45,
+    "question": "Consider the following statements about the Indo-Saracenic style:\n1. It combined Indo-Islamic and Indian elements with Gothic revival and neo-classical features.\n2. The Mysore Palace (Amba Vilas) was designed by Henry Irwin in this style.\n3. It was developed by Mughal architects under Shah Jahan.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 only"
+      },
+      {
+        "key": "c",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Indo-Saracenic was a late-19th-century colonial style, used in the Madras High Court, the Victoria Public Hall in Chennai and the Mysore Palace (Henry Irwin). Shah Jahan's buildings are Mughal, not Indo-Saracenic.",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Indo-Saracenic style",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_46",
+    "question_number": 46,
+    "question": "Consider the following pairs:\nForm : Associated with\n1. Dhrupad : Court of Raja Man Singh Tomar of Gwalior\n2. Thumri : Lucknow court of Wajid Ali Shah\n3. Tappa : Shori Miyan\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 only"
+      },
+      {
+        "key": "b",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "c",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Dhrupad flourished under Man Singh Tomar (15th-16th century) and Tansen, and survives in the Dagar tradition. Thumri, a romantic-devotional light form, rose at Wajid Ali Shah's court. Tappa grew from the songs of Punjab's camel drivers and was refined by Shori Miyan.",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Hindustani vocal forms and patrons",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_47",
+    "question_number": 47,
+    "question": "Who is regarded as the 'Pitamaha' (father) of Carnatic music for systematising its teaching?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tyagaraja"
+      },
+      {
+        "key": "b",
+        "text": "Purandara Dasa"
+      },
+      {
+        "key": "c",
+        "text": "Syama Sastri"
+      },
+      {
+        "key": "d",
+        "text": "Muthuswami Dikshitar"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Purandara Dasa (16th century, Vijayanagara period) framed the graded lessons (sarali, janta varisai, alankaras, raga Mayamalavagowla) still used in teaching. Tyagaraja, Dikshitar and Syama Sastri are the 18th-19th century Trinity.",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Father of Carnatic music",
+    "nature": "Static",
+    "difficulty": "Easy",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_48",
+    "question_number": 48,
+    "question": "Consider the following statements:\n1. Nritya is pure rhythmic dance movement without any expression of mood or meaning.\n2. The Abhinaya Darpana is attributed to Nandikeshvara.\n3. The Natyashastra classifies musical instruments into four groups: tata, sushira, avanaddha and ghana.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "b",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "c",
+        "text": "3 only"
+      },
+      {
+        "key": "d",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Nritta is pure dance. Nritya adds expression (bhava, rasa), and natya adds the dramatic element. The four instrument classes are tata (stringed), sushira (wind), avanaddha (membrane) and ghana (solid).",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Dance theory - Natyashastra and Abhinaya Darpana",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_49",
+    "question_number": 49,
+    "question": "Consider the following pairs:\nFeature : Dance form\n1. Tarangam (dancing on the rim of a brass plate) : Kuchipudi\n2. Tribhanga posture : Odissi\n3. Dancers traditionally do not wear ankle bells : Manipuri\n4. 'Pacha' green make-up for noble characters : Mohiniyattam\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Only one"
+      },
+      {
+        "key": "b",
+        "text": "Only two"
+      },
+      {
+        "key": "c",
+        "text": "Only three"
+      },
+      {
+        "key": "d",
+        "text": "All four"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Pacha make-up belongs to Kathakali. Mohiniyattam is a solo, lasya-dominated female dance of Kerala with simple make-up. Manipuri's soft, flowing movements are performed without ghungroos.",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Classical dance - signature features",
+    "nature": "Static",
+    "difficulty": "Hard",
+    "source_type": "sectional"
+  },
+  {
+    "id": "book_topics_2026_11_29_50",
+    "question_number": 50,
+    "question": "Which one of the following pairs is NOT correctly matched?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Charminar : Qutb Shahi dynasty"
+      },
+      {
+        "key": "b",
+        "text": "Gol Gumbaz : Adil Shahi dynasty"
+      },
+      {
+        "key": "c",
+        "text": "Madrasa of Mahmud Gawan : Bidar"
+      },
+      {
+        "key": "d",
+        "text": "Ibrahim Rauza : Golconda"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Ibrahim Rauza, the tomb of Ibrahim Adil Shah II, is in Bijapur. Charminar (1591) was built by Muhammad Quli Qutb Shah. Gol Gumbaz, Muhammad Adil Shah's tomb, has the whispering gallery. Mahmud Gawan's madrasa at Bidar is a Bahmani building with Persian influence.",
+    "subject": "Art & Culture",
+    "theme": "Art & Culture - Nitin Singhania: Indo-Islamic and modern architecture, Indian music, Indian dance forms (Pass-2 revision round)",
+    "micro_topic": "Deccan Indo-Islamic monuments",
+    "nature": "Static",
+    "difficulty": "Moderate",
+    "source_type": "sectional"
+  }
+]

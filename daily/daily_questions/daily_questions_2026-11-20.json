@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the Supreme Court's 6 November 2026 order in State of Himachal Pradesh v. Union of India on Bhakra-Beas power, consider the following statements: 1. HP's arrears are to be met through cashless supply of power over 20 lean winter seasons. 2. HP's entitlement traces to Section 78 of the Punjab Reorganisation Act, 1966. 3. The Bhakra dam is built on the Beas river. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "Cashless in-kind supply over 20 lean winter seasons and Section 78 of the Punjab Reorganisation Act 1966 are correct (per press summaries). Bhakra dam is on the Sutlej, not the Beas.",
+    "subject": "Polity & Governance",
+    "theme": "Federalism / Inter-State disputes",
+    "micro_topic": "Bhakra-Beas power settlement",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about ISRO's recent cryogenic engine test for the GSLV-F19 mission: 1. It was a flight acceptance test conducted at the ISRO Propulsion Complex, Mahendragiri. 2. The engine is for the GSLV mission carrying the NVS-04 navigation satellite. 3. Mahendragiri is located in Kerala. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "Test (200 s) was at IPRC Mahendragiri for GSLV-F19/NVS-04. Mahendragiri is in Tamil Nadu (Tirunelveli district).",
+    "subject": "Science & Technology",
+    "theme": "Space technology",
+    "micro_topic": "GSLV cryogenic stage / NVS-04",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "With reference to Cyclone Akvan and cyclone forecasting in India, consider the following statements: 1. The India Meteorological Department is a Regional Specialised Meteorological Centre for tropical cyclones over the North Indian Ocean. 2. A 'severe cyclonic storm' in IMD's scale has sustained winds of 48-63 knots. 3. Names of North Indian Ocean cyclones are allotted by IMD alone, without inputs from member countries. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "IMD is the RSMC for the North Indian Ocean and SCS is 48-63 kt. Names come from a list contributed by member countries of the WMO/ESCAP Panel on Tropical Cyclones, so statement 3 is wrong.",
+    "subject": "Geography",
+    "theme": "Climatology / Cyclones",
+    "micro_topic": "Cyclone classification and naming",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The 62nd Session and Ministerial Meeting of the International Coconut Community was recently held in Kochi. Consider the following statements: 1. The ICC is headquartered in Jakarta. 2. The meeting was jointly organised with the Coconut Development Board. 3. The Coconut Development Board functions under the Ministry of Commerce and Industry. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "ICC is headquartered in Jakarta and the meeting was co-organised with the Coconut Development Board, which works under the Ministry of Agriculture and Farmers Welfare.",
+    "subject": "Agriculture",
+    "theme": "Plantation crops / commodity bodies",
+    "micro_topic": "International Coconut Community",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "In its November 2026 judgment on bonded labour (Surendra Manjhi v. Union of India), the Supreme Court prescribed a uniform SOP for release and rehabilitation. As reported, which one of the following is NOT part of it?",
+    "options": [
+      "(a) Issue of a release certificate within about 24 hours",
+      "(b) Release of financial aid within 7 days",
+      "(c) A rehabilitation plan within 90 days",
+      "(d) Completion of rehabilitation within 30 days of the release certificate"
+    ],
+    "answer": "(d)",
+    "explanation": "Reported timelines are release certificate ~24 hours, aid within 7 days and a rehabilitation plan within 90 days; no 30-day completion rule is reported.",
+    "subject": "Society",
+    "theme": "Bonded labour / vulnerable sections",
+    "micro_topic": "Bonded labour release SOP",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Which one of the following is correct about the Indian Regional Navigation Satellite System (NavIC)?",
+    "options": [
+      "(a) It provides global coverage similar to GPS",
+      "(b) It is the operational name of IRNSS, with a primary service area extending about 1,500 km beyond India's boundary",
+      "(c) Its constellation uses only geostationary satellites",
+      "(d) It is developed and operated by DRDO"
+    ],
+    "answer": "(b)",
+    "explanation": "NavIC is regional (India plus about 1,500 km), uses geostationary and geosynchronous satellites, and is built and run by ISRO.",
+    "subject": "Science & Technology",
+    "theme": "Space applications",
+    "micro_topic": "NavIC / IRNSS",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which of the following is correct regarding Article 23 of the Constitution of India?",
+    "options": [
+      "(a) It is available only against the State",
+      "(b) It is available against private persons as well as the State, and the State may impose compulsory service for public purposes without discrimination on grounds only of religion, race, caste or class",
+      "(c) It is available only to citizens",
+      "(d) It prohibits every form of compulsory service, including for public purposes"
+    ],
+    "answer": "(b)",
+    "explanation": "Article 23 prohibits traffic in human beings, begar and forced labour, binds private persons too, protects citizens and non-citizens, and 23(2) allows compulsory public service.",
+    "subject": "Polity & Governance",
+    "theme": "Fundamental Rights",
+    "micro_topic": "Right against Exploitation (Art. 23)",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  }
+]

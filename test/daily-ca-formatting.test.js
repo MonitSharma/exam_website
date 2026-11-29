@@ -96,7 +96,8 @@ test('all daily CA and PIB briefings keep heading anchors, links and numbers', (
       const raw = fs.readFileSync(path.join(dir, file), 'utf8');
       const before = MarkdownView({ text: raw });
       const after = MarkdownView({ text: raw, cadence });
-      if (cadence === 'daily') assert.ok(groups(after).length >= 5, file);
+      // Light news days ship 4 stories; each story renders at least one group.
+      if (cadence === 'daily') assert.ok(groups(after).length >= 4, file);
       const headings = [...nodes(after, 'h2'), ...nodes(after, 'h3'), ...nodes(after, 'h4')];
       assert.deepEqual(headings.map((h) => h.props.id).sort(), parseNoteHeadings(raw).map((h) => h.id).sort(), file);
       assert.deepEqual(nodes(after, 'a').map((a) => a.props.href), nodes(before, 'a').map((a) => a.props.href), file);

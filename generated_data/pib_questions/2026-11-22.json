@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the Shanghai Cooperation Organisation (SCO), consider the following statements:\n1. The SCO was formally established in 2001 and its Permanent Secretariat is located in Beijing.\n2. The Regional Anti-Terrorist Structure (RATS) of the SCO is headquartered in Tashkent.\n3. India has been a full SCO member since its inception.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "SCO was set up in 2001 with its Secretariat in Beijing and RATS in Tashkent; India became a full member only in 2017, so statement 3 is wrong.",
+    "subject": "International Relations",
+    "theme": "Multilateral Groupings",
+    "micro_topic": "SCO",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements regarding the recently released indigenous H5N1 poultry vaccine:\n1. It has been developed by ICAR-NIHSAD, Bhopal.\n2. H5N1 avian influenza is caused by a bacterium.\n3. ICAR functions under the Department of Agricultural Research and Education.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "H5N1 is an influenza A virus, not a bacterium; the vaccine is from ICAR-NIHSAD Bhopal and ICAR functions under DARE.",
+    "subject": "Science & Technology",
+    "theme": "Biotechnology & Animal Health",
+    "micro_topic": "Avian influenza vaccine",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "India's headline economic statistics were recently re-based. Which one of the following pairs of base years correctly represents the new series released in 2026?",
+    "options": [
+      "(a) GDP: 2011-12; CPI: 2012",
+      "(b) GDP: 2022-23; CPI: 2024",
+      "(c) GDP: 2017-18; CPI: 2024",
+      "(d) GDP: 2022-23; CPI: 2012"
+    ],
+    "answer": "(b)",
+    "explanation": "The new GDP series uses base 2022-23 and the new CPI series uses base 2024 (earlier 2011-12 and 2012).",
+    "subject": "Economy",
+    "theme": "National Income & Inflation Measurement",
+    "micro_topic": "Base year revision (GDP, CPI)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  }
+]

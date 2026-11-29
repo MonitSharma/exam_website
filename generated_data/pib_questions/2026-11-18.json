@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to Consent Managers under India's data-protection framework, consider:\n1. They register with the Data Protection Board of India through its portal.\n2. An applicant must be an Indian-incorporated company with a minimum net worth of ₹2 crore.\n3. Appeals against decisions of the Board lie to the Supreme Court.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "Registration is with the Data Protection Board; net worth must be at least ₹2 crore. Appeals lie to TDSAT, not the Supreme Court.",
+    "subject": "Polity & Governance",
+    "theme": "Data Protection",
+    "micro_topic": "DPDP Act Consent Managers",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following about the Cabinet decision on the Credit Guarantee Fund for Micro Units (CGFMU):\n1. The fund has been extended up to 31 March 2031 with a ₹5,000 crore corpus.\n2. Guarantees are issued through the National Credit Guarantee Trustee Company.\n3. It primarily targets farmers' crop loans under the Kisan Credit Card.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Extended to Mar 2031 with ₹5,000 crore corpus, guarantees via NCGTC; it supports micro-enterprise (Mudra) loans, not KCC crop loans.",
+    "subject": "Economy",
+    "theme": "Financial Inclusion",
+    "micro_topic": "CGFMU / PM Mudra Yojana",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Forest Rights Act, 2006, consider:\n1. Individual forest land rights are recognised up to 4 hectares.\n2. The cut-off date for eligibility of occupation is 13 December 2005.\n3. The Ministry of Tribal Affairs is the nodal ministry for its implementation.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(d)",
+    "explanation": "All three are correct: 4 ha cap, 13 Dec 2005 cut-off, and MoTA is the nodal ministry.",
+    "subject": "Society",
+    "theme": "Tribal Rights",
+    "micro_topic": "Forest Rights Act 2006",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]

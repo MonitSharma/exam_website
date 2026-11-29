@@ -1,0 +1,35 @@
+[
+  {
+    "question": "With reference to NAVYA 2.0, launched in Haridwar on 28 November 2026, consider the following statements:\n1. It is a joint initiative of the Ministry of Women and Child Development and the Ministry of Skill Development and Entrepreneurship.\n2. The original NAVYA pilot was launched in Haridwar, Uttarakhand.\n3. The eligible age group has been widened from 16–18 years to 16–25 years.\n4. Training progress is tracked through the Skill India Digital Hub.\nWhich of the statements given above are correct?",
+    "options": ["(a) 1 and 2 only", "(b) 2, 3 and 4 only", "(c) 1, 3 and 4 only", "(d) 1, 2, 3 and 4"],
+    "answer": "(c)",
+    "explanation": "NAVYA is a joint MWCD–MSDE initiative; NAVYA 2.0 widens eligibility to 16–25 years and uses the Skill India Digital Hub for real-time tracking. Statement 2 is wrong: the pilot was launched on 24 June 2025 in Sonbhadra, Uttar Pradesh (Haridwar hosted the 2.0 launch).",
+    "subject": "Society",
+    "theme": "Women Empowerment & Skilling",
+    "micro_topic": "NAVYA 2.0 (MWCD–MSDE)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The freeze on inter-state readjustment of Lok Sabha seats based on the 1971 Census, which the proposed Delimitation (Second) Bill, 2026 is reported to extend till 2051 in terms of proportional shares, was last constitutionally extended by which Amendment?",
+    "options": ["(a) 42nd Amendment Act, 1976", "(b) 61st Amendment Act, 1988", "(c) 84th Amendment Act, 2001", "(d) 87th Amendment Act, 2003"],
+    "answer": "(c)",
+    "explanation": "The 42nd Amendment (1976) first froze seat allocation till 2000; the 84th Amendment (2001) extended the freeze until the first Census after 2026. The 87th Amendment (2003) only changed the Census base (2001) for delimiting constituencies within States, and the 61st lowered the voting age. Note: details of the 2026 Bill are from press reports, not an official text.",
+    "subject": "Polity & Governance",
+    "theme": "Parliament & Electoral Reforms",
+    "micro_topic": "Delimitation and constitutional freeze on seats",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Finance Ministry data released on 26 November 2026 showed a 'slippage ratio' of 0.62% for public sector banks in H1 FY2026-27 (against 2.35% in FY2021-22). The 'slippage ratio' of a bank refers to:",
+    "options": ["(a) Fresh NPAs added during a period as a percentage of standard advances at the beginning of the period", "(b) Gross NPAs as a percentage of gross advances at the end of the period", "(c) Provisions held against NPAs as a percentage of gross NPAs", "(d) Net NPAs as a percentage of net advances"],
+    "answer": "(a)",
+    "explanation": "Slippage ratio = fresh accretion to NPAs during the period ÷ standard advances at the start of the period. (b) is the GNPA ratio, (c) is the provision coverage ratio, (d) is the net NPA ratio. The release also reported PSB gross advances of ₹127 lakh crore (Sep 2026) and a net NPA ratio of 0.33%.",
+    "subject": "Economy",
+    "theme": "Banking & Financial Sector",
+    "micro_topic": "PSB asset quality; slippage ratio",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]

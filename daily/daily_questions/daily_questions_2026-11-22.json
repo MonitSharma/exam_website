@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the Climate Change Performance Index (CCPI) released during COP31 (Antalya) in November 2026, consider the following statements:\n1. India was ranked 28th, five places lower than in the previous edition.\n2. Greenhouse-gas emissions carry the highest weight (40%) among the index's four categories.\n3. The index is published by the UNEP.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "As reported, India ranks 28th (down from 23rd) and GHG emissions weigh 40% (renewables, energy use, climate policy 20% each). The CCPI is published by Germanwatch, NewClimate Institute and Climate Action Network, not UNEP. (Note: sources label the edition 2026 or 2027.)",
+    "subject": "Reports & Indices",
+    "theme": "Climate Change Performance Index",
+    "micro_topic": "CCPI India rank and category weights",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the 'Pralay' missile, flight-tested by DRDO off the Odisha coast on 5 November 2026, consider the following statements:\n1. It is a solid-propellant, surface-to-surface quasi-ballistic missile.\n2. Its reported range is about 150-500 km.\n3. It was developed by DRDO's Research Centre Imarat, with Bharat Dynamics Limited as a development-cum-production partner.\n4. It is a surface-to-air missile meant for air defence.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 4 only",
+      "(b) 2 and 3 only",
+      "(c) 1, 2 and 3 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(c)",
+    "explanation": "Pralay is a solid-propellant surface-to-surface quasi-ballistic missile (150-500 km, 500-1,000 kg payload) developed by RCI Hyderabad with BDL as partner. Statement 4 is wrong.",
+    "subject": "Internal Security",
+    "theme": "Defence technology",
+    "micro_topic": "Pralay quasi-ballistic missile",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "With reference to the first India-Somalia Foreign Office Consultations held in November 2026, consider the following statements:\n1. A Memorandum of Understanding on consultations between the two foreign ministries was signed on 14 November 2026 in Mogadishu.\n2. The Indian side was led by the Foreign Secretary.\n3. The next round is to be held in India.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 3 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 3 only"
+    ],
+    "answer": "(a)",
+    "explanation": "The MoU was signed 14 Nov and the first FOC held in Mogadishu on 15 Nov; the next round will be in India. India was represented by the MEA's Joint Secretary (WANA), not the Foreign Secretary. Piracy and maritime security were discussed.",
+    "subject": "International Relations",
+    "theme": "India-Africa",
+    "micro_topic": "India-Somalia Foreign Office Consultations",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "As reported in November 2026, the Centre is considering a constitutional amendment Bill linking women's reservation in the Lok Sabha to delimitation. Consider the following statements:\n1. A Bill to amend the Constitution under Article 368 requires a majority of the total membership of each House and a two-thirds majority of members present and voting.\n2. Under Article 85, the President summons each House of Parliament.\n3. As reported, the Monsoon Session 2026 was prorogued after being adjourned sine die on 13 August.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Statements 1 and 2 are correct constitutional provisions. Statement 3 is wrong: the Monsoon Session was adjourned sine die on 13 August but, as reported, left unprorogued. Note that the winter session timing and Bill are reported, not officially announced.",
+    "subject": "Polity & Governance",
+    "theme": "Parliament",
+    "micro_topic": "Constitutional amendment procedure; summoning and prorogation",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "The Union Cabinet on 11 November 2026 approved an extension of the Noida-Greater Noida Aqua Line metro. Which of the following is correct as per the reported details?",
+    "options": [
+      "(a) The extension is about 8.45 km with five elevated stations, costing about ₹2,390 crore",
+      "(b) The extension is about 24 km underground, costing about ₹12,000 crore",
+      "(c) The extension is a light-rail line with no elevated stations",
+      "(d) It is funded entirely by the Asian Development Bank"
+    ],
+    "answer": "(a)",
+    "explanation": "The approved extension runs from Noida Sector 51 to Greater Noida Sector 4: about 8.45 km, five elevated stations, about ₹2,390 crore, taking the active network to about 71.9 km. Other components of the same Cabinet package were covered on 11-12 Nov.",
+    "subject": "Economy",
+    "theme": "Infrastructure",
+    "micro_topic": "Urban metro projects",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which one of the following Articles of the Constitution of India provides for the readjustment of the allocation of seats in the House of the People and the division of each State into territorial constituencies after each Census?",
+    "options": [
+      "(a) Article 81",
+      "(b) Article 82",
+      "(c) Article 83",
+      "(d) Article 84"
+    ],
+    "answer": "(b)",
+    "explanation": "Article 82 provides for readjustment after each Census. The 84th Amendment (2001) froze seat allocation on the basis of the 1971 Census until the first Census after 2026. Article 81 deals with the composition of the House.",
+    "subject": "Polity & Governance",
+    "theme": "Parliament",
+    "micro_topic": "Delimitation and Article 82",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Which one of the following missiles was NOT developed under India's Integrated Guided Missile Development Programme (IGMDP)?",
+    "options": [
+      "(a) Prithvi",
+      "(b) Akash",
+      "(c) BrahMos",
+      "(d) Nag"
+    ],
+    "answer": "(c)",
+    "explanation": "IGMDP produced Prithvi, Agni, Trishul, Akash and Nag. BrahMos is a joint venture between DRDO and Russia's NPO Mashinostroyeniya (BrahMos Aerospace), not an IGMDP missile.",
+    "subject": "Science & Technology",
+    "theme": "Defence technology",
+    "micro_topic": "IGMDP",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  }
+]

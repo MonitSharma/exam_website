@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the National Overseas Scholarship (NOS) for Scheduled Tribe students, consider the following statements:\n1. It is a Central Sector Scheme funded entirely by the Centre.\n2. From 2026-27, first priority goes to applicants holding an admission offer from a QS top-1,000 university who have not yet joined.\n3. It is a centrally sponsored scheme with costs shared with State Governments.\n4. The annual number of fresh awards is 20, including 3 for PVTGs.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 1, 2 and 4 only",
+      "(c) 2, 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(b)",
+    "explanation": "NOS (Ministry of Tribal Affairs) is a 100% Centre-funded Central Sector Scheme, so statement 3 is wrong. It offers 20 fresh awards a year (17 ST, 3 PVTG) and, from 2026-27, gives first priority to QS top-1,000 admission-offer holders.",
+    "subject": "Society",
+    "theme": "Tribal Welfare & Education",
+    "micro_topic": "National Overseas Scholarship (ST)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about Kashi Tamil Sangamam 5.0:\n1. It is being held from 28 November to 12 December 2026, with Varanasi as the main venue.\n2. The Ministry of Education, with partners such as IIT Madras and BHU, is involved.\n3. Its theme is based on the Thirukkural, which is attributed to the poet Kamban.\n4. The Thirukkural comprises 1,330 couplets.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 2 and 4 only",
+      "(b) 1 and 3 only",
+      "(c) 2, 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "KTS 5.0 (28 Nov–12 Dec 2026, Varanasi) is a Ministry of Education initiative with IIT Madras, BHU and CICT as partners. Its theme is the Thirukkural, which has 1,330 couplets and is attributed to Thiruvalluvar, not Kamban.",
+    "subject": "Art & Culture",
+    "theme": "Cultural Integration Initiatives",
+    "micro_topic": "Kashi Tamil Sangamam 5.0",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In the National Highway projects announced for West Bengal by the Ministry of Road Transport & Highways, consider the following statements:\n1. A four-lane Ganga bridge at Farakka was among the inaugurated works.\n2. The Palsit–Dankuni section of NH-19 was inaugurated as a six-lane section.\n3. Vehicular underpasses on NH-12 and NH-19 are funded under the Setubandhan Scheme.\n4. The Gorakhpur–Siliguri greenfield highway (570 km) was mentioned as approved.\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 2 and 3 only",
+      "(b) 1, 2 and 4 only",
+      "(c) 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(b)",
+    "explanation": "The 57 VUPs/LVUPs on NH-12 and NH-19 come under the Road Safety Scheme. The Setubandhan Scheme covers the bridges (Norghat, Dwarkeshwar), so statement 3 is wrong. The rest match the PIB release.",
+    "subject": "Economy",
+    "theme": "Infrastructure & Connectivity",
+    "micro_topic": "NH projects for West Bengal (MoRTH)",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  }
+]

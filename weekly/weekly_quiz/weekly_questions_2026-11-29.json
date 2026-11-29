@@ -1,0 +1,242 @@
+[
+  {
+    "question": "With reference to the Governor of a State, consider the following statements:\n1. The same person can be appointed Governor of two or more States.\n2. The oath of office of the Governor is administered by the Chief Justice of the High Court concerned.\n3. The Governor can pardon a death sentence awarded for an offence against a State law.\n4. The Governor may reserve a Bill passed by the State Legislature for the consideration of the President.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 1, 2 and 4 only",
+      "(c) 2, 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(b)",
+    "explanation": "The 7th Amendment (1956) allows one person to be Governor of two or more States; the oath is administered by the Chief Justice of the High Court (Art 159). Under Art 161 the Governor cannot pardon a death sentence (that power is the President's under Art 72) but can suspend, remit or commute it. Art 200 lets the Governor reserve a Bill for the President.",
+    "subject": "Polity & Governance",
+    "theme": "State Executive",
+    "micro_topic": "Governor: 7th Am two States, oath by HC CJ, no pardon of death sentence (Art 161), Art 200 reservation",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about the State Legislative Council:\n1. A Council is created or abolished by a law of Parliament on a resolution of the State Legislative Assembly passed by a special majority, and such a law is not deemed an amendment under Article 368.\n2. The total membership of a Council cannot exceed one-third of the membership of the Assembly, subject to a minimum of 40.\n3. One-sixth of its members are elected by graduates residing in the State.\n4. A Council can delay a Money Bill for a maximum of 14 days.\n\nHow many of the statements given above are correct?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) Only three",
+      "(d) All four"
+    ],
+    "answer": "(c)",
+    "explanation": "1, 2 and 4 are correct (Art 169; Art 171(1); Art 198). Composition: one-twelfth elected by graduates and one-twelfth by teachers; one-sixth are nominated by the Governor.",
+    "subject": "Polity & Governance",
+    "theme": "State Legislature",
+    "micro_topic": "Legislative Council: Art 169 creation, max one-third/min 40, 1/12 graduates, 14-day Money Bill delay",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the High Courts in India, consider the following statements:\n1. The writ jurisdiction of a High Court under Article 226 is wider than that of the Supreme Court under Article 32.\n2. A judge of a High Court holds office until the age of 65 years.\n3. Parliament may by law establish a common High Court for two or more States.\n4. The Chief Justice of a High Court may, with the previous consent of the President, request a retired High Court judge to sit and act as a judge of that court.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 3 and 4 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "Art 226 allows writs for enforcing Fundamental Rights \"and for any other purpose\", so it is wider than Art 32. HC judges retire at 62 (SC judges at 65). Art 231: common HC; Art 224A: retired judges.",
+    "subject": "Polity & Governance",
+    "theme": "Judiciary",
+    "micro_topic": "High Court: Art 226 wider than 32, retirement 62, Art 231 common HC, Art 224A retired judges",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "In the context of a proposal to change the name of a State, consider the following statements:\n1. A Bill for this purpose can be introduced in Parliament only on the recommendation of the President.\n2. Parliament is bound by the views expressed by the State Legislature on the Bill.\n3. Such a law is not considered an amendment of the Constitution under Article 368 and can be passed by a simple majority.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "Art 3: a Bill needs the President's recommendation; the President refers it to the State Legislature, but its views are not binding on Parliament (Babulal Parante, 1960). Art 4: not an Art 368 amendment; simple majority. Hook: the proposal to rename West Bengal \"Paschim Banga\".",
+    "subject": "Polity & Governance",
+    "theme": "Union and its Territory",
+    "micro_topic": "Art 3 renaming: Presidential recommendation, State views non-binding, Art 4 simple majority (Paschim Banga)",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Consider the following statements about the measurement of poverty:\n1. The Tendulkar methodology estimated India's poverty ratio for 2011-12 at about 21.9%.\n2. The Rangarajan Expert Group's estimate for 2011-12 was higher than the Tendulkar estimate.\n3. The national Multidimensional Poverty Index released by NITI Aayog draws on National Family Health Survey data.\n4. The World Bank's revised international extreme-poverty line is US$ 3.00 a day at 2021 PPP.\n\nHow many of the statements given above are correct?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) Only three",
+      "(d) All four"
+    ],
+    "answer": "(d)",
+    "explanation": "All four are correct. Tendulkar: 21.9% (2011-12); Rangarajan: 29.5%. NITI's national MPI uses NFHS rounds. The World Bank moved its extreme-poverty line to US$ 3.00 (2021 PPP) in June 2025.",
+    "subject": "Economy",
+    "theme": "Poverty and Inclusive Growth",
+    "micro_topic": "Tendulkar 21.9% vs Rangarajan 29.5% (2011-12), NITI MPI on NFHS, World Bank $3.00 at 2021 PPP",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the WTO Agreement on Agriculture, consider the following statements:\n1. Green Box support must be minimally trade-distorting and is not subject to reduction commitments.\n2. The de minimis limit of trade-distorting support for developing countries is 10% of the value of production.\n3. Blue Box support is linked to programmes that limit production.\n4. The interim \"peace clause\" for public stockholding for food security was first agreed at the Nairobi Ministerial Conference in 2015.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2, 3 and 4 only",
+      "(c) 1, 2 and 3 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(c)",
+    "explanation": "1–3 are correct. The interim peace clause was agreed at Bali (2013) and made open-ended by the General Council in Nov 2014; Nairobi (2015) is known for the decision to eliminate agricultural export subsidies.",
+    "subject": "Economy",
+    "theme": "Subsidies and WTO",
+    "micro_topic": "WTO AoA boxes: Green not reducible, de minimis 10%, Blue production-limiting, peace clause Bali 2013",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements:\n1. The scheme for construction and infrastructure equipment manufacturing approved by the Union Cabinet in November 2026 offers incentives linked to incremental sales.\n2. India's crude oil import dependence exceeded 85% in 2025-26.\n3. The Index of Eight Core Industries is compiled by the National Statistics Office, Ministry of Statistics and Programme Implementation.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "The ₹11,000 crore CIE scheme (25 Nov 2026) pays 13% falling to 8% of incremental sales. Crude import dependence was 88.7% in 2025-26 (prov.). The Index of Eight Core Industries is compiled by the Office of the Economic Adviser, DPIIT, not the NSO.",
+    "subject": "Economy",
+    "theme": "Industry",
+    "micro_topic": "CIE scheme sales-linked incentive (Nov 2026), crude import dependence 88.7%, core index by OEA-DPIIT",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Non-Cooperation Movement and its aftermath, consider the following statements:\n1. The special session of the Congress at Calcutta in September 1920, which approved non-cooperation, was presided over by Lala Lajpat Rai.\n2. The Nagpur session of December 1920 ratified the non-cooperation programme.\n3. The \"no-changers\", including Vallabhbhai Patel and C. Rajagopalachari, favoured entry into the legislative councils.\n4. The movement was called off by a resolution adopted at Bardoli in February 1922.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 1, 2 and 4 only",
+      "(c) 3 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(b)",
+    "explanation": "1, 2 and 4 are correct. The no-changers opposed council entry; council entry was the Swarajist position (C.R. Das, Motilal Nehru). Chauri Chaura (5 Feb 1922) led to the Bardoli resolution (12 Feb 1922).",
+    "subject": "Modern History",
+    "theme": "Gandhian Phase",
+    "micro_topic": "NCM: Calcutta 1920 (Lajpat Rai), Nagpur ratification, no-changers vs Swarajists, Bardoli 1922",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Arrange the following in chronological order:\n1. Poona Pact\n2. Nehru Report\n3. Gandhi–Irwin Pact\n4. Purna Swaraj resolution at the Lahore session\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "(a) 2-3-4-1",
+      "(b) 4-2-3-1",
+      "(c) 2-4-1-3",
+      "(d) 2-4-3-1"
+    ],
+    "answer": "(d)",
+    "explanation": "Nehru Report (Aug 1928) → Lahore, Purna Swaraj (Dec 1929) → Gandhi–Irwin Pact (5 Mar 1931) → Poona Pact (24 Sept 1932).",
+    "subject": "Modern History",
+    "theme": "Gandhian Phase",
+    "micro_topic": "Chronology: Nehru Report 1928, Lahore 1929, Gandhi-Irwin 1931, Poona Pact 1932",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Consider the following pairs relating to the Civil Disobedience Movement:\n\n| Place / region | Leader associated |\n|---|---|\n| 1. Vedaranyam | C. Rajagopalachari |\n| 2. Peshawar | Khan Abdul Ghaffar Khan |\n| 3. Dharasana | Sarojini Naidu |\n| 4. Payyanur (Malabar) | Rani Gaidinliu |\n\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      "(a) 1, 2 and 3 only",
+      "(b) 2 and 4 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "Pairs 1–3 are correct. The salt march to Payyanur in Malabar was led by K. Kelappan; Rani Gaidinliu led the Naga resistance in the North-East.",
+    "subject": "Modern History",
+    "theme": "Civil Disobedience Movement",
+    "micro_topic": "CDM regional leaders: Vedaranyam-Rajagopalachari, Peshawar-Ghaffar Khan, Dharasana-Naidu, Payyanur-Kelappan",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements:\n1. The Commission for Air Quality Management in the National Capital Region and Adjoining Areas is a statutory body.\n2. The National Clean Air Programme is a statutory programme notified under the Air (Prevention and Control of Pollution) Act, 1981.\n3. India's National Air Quality Index takes into account ammonia and lead among its pollutants.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "CAQM was set up under the CAQM in NCR and Adjoining Areas Act, 2021. NCAP (2019) is a scheme, not a statute. National AQI covers eight pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, Pb.",
+    "subject": "Environment",
+    "theme": "Pollution",
+    "micro_topic": "CAQM statutory (2021 Act), NCAP a scheme, National AQI eight pollutants incl. NH3 and Pb",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements about climate governance:\n1. The Climate Change Performance Index is published by Germanwatch, NewClimate Institute and Climate Action Network.\n2. India was ranked among the top ten countries in the latest Climate Change Performance Index.\n3. The Fund for responding to Loss and Damage was operationalised at COP28 in Dubai.\n4. The New Collective Quantified Goal agreed at COP29 calls on developed countries to take the lead in mobilising at least US$ 300 billion a year by 2035.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1, 3 and 4 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 4 only",
+      "(d) 1, 2, 3 and 4"
+    ],
+    "answer": "(a)",
+    "explanation": "1, 3 and 4 are correct. In the latest CCPI (released during COP31) India fell to 28th from 23rd, rated \"medium\"; the top three places were left vacant.",
+    "subject": "Environment",
+    "theme": "Climate Change",
+    "micro_topic": "CCPI publishers and India 28th; Loss and Damage Fund at COP28; NCQG $300 bn by 2035",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the International Court of Justice (ICJ) judgment in *The Gambia v. Myanmar* (November 2026), consider the following statements:\n1. It is the first case in which the ICJ found a State itself responsible for committing genocide.\n2. The case was brought under the Convention on the Prevention and Punishment of the Crime of Genocide, 1948.\n3. An ICJ judgment in a contentious case can be appealed before the UN General Assembly.\n4. India is a party to the 1951 Convention relating to the Status of Refugees.\n\nWhich of the statements given above are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1, 2 and 4 only",
+      "(d) 1 and 2 only"
+    ],
+    "answer": "(d)",
+    "explanation": "1 and 2 are correct (judgment of 19 Nov 2026, 9–6). Earlier cases (Bosnia v. Serbia 2007; Croatia v. Serbia 2015) did not find a State had committed genocide. ICJ judgments are final and without appeal. India is not a party to the 1951 Refugee Convention or its 1967 Protocol.",
+    "subject": "International Relations",
+    "theme": "International Institutions",
+    "micro_topic": "ICJ Gambia v Myanmar 2026: first State genocide finding, Genocide Convention, no appeal; India not in 1951 Refugee Convention",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Indian Ocean Rim Association (IORA) and India's maritime outreach, consider the following statements:\n1. The IORA Secretariat is located in Mauritius.\n2. All member countries of SAARC are members of IORA.\n3. MAHASAGAR has been presented by India as an expansion of the SAGAR vision announced in 2015.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "The Secretariat is at Ebene, Mauritius; IORA has 23 members. Pakistan, Nepal, Bhutan and Afghanistan are not members, so statement 2 is wrong. MAHASAGAR (announced in Mauritius, March 2025) widens SAGAR (2015).",
+    "subject": "International Relations",
+    "theme": "Indian Ocean Region",
+    "micro_topic": "IORA Secretariat Ebene Mauritius, non-member SAARC states, MAHASAGAR widens SAGAR",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Consider the following pairs:\n\n| Monument | Place |\n|---|---|\n| 1. Gol Gumbaz | Bijapur |\n| 2. Atala Masjid | Jaunpur |\n| 3. Adina Mosque | Pandua |\n| 4. Jahaz Mahal | Fatehpur Sikri |\n\nHow many of the pairs given above are correctly matched?",
+    "options": [
+      "(a) Only one",
+      "(b) Only two",
+      "(c) Only three",
+      "(d) All four"
+    ],
+    "answer": "(c)",
+    "explanation": "Gol Gumbaz (Bijapur, Adil Shahi), Atala Masjid (Jaunpur, Sharqi) and Adina Mosque (Pandua, Bengal Sultanate) are correct. Jahaz Mahal is at Mandu (Malwa).",
+    "subject": "Art & Culture",
+    "theme": "Indo-Islamic Architecture",
+    "micro_topic": "Provincial architecture: Gol Gumbaz Bijapur, Atala Masjid Jaunpur, Adina Mosque Pandua, Jahaz Mahal Mandu",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  }
+]

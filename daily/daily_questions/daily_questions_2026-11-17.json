@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to India's wholesale price inflation for October 2026, as reported, consider the following statements:\n1. Headline WPI inflation rose to 12.29%, the highest since the new WPI series was launched in June 2026.\n2. The new WPI series uses 2022-23 as its base year.\n3. The WPI is compiled and released by the National Statistics Office (MoSPI).\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "1 and 2 are correct: WPI inflation rose to 12.29% in Oct 2026 (11.39% in Sept), driven by fuel & power (32.84%); the new series has base 2022-23. 3 is wrong: WPI is compiled by the Office of the Economic Adviser, DPIIT (Ministry of Commerce & Industry); CPI is the NSO/MoSPI series.",
+    "subject": "Economy",
+    "theme": "Inflation",
+    "micro_topic": "WPI new series (base 2022-23), October 2026",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the 23rd ASEAN-India Summit and 21st East Asia Summit held in Manila (17 November 2026), consider the following statements:\n1. 2026 has been designated the 'ASEAN-India Year of Maritime Cooperation'.\n2. The East Asia Summit has 18 members, including India, the United States and Russia.\n3. The ASEAN Secretariat is headquartered in Manila.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "1 and 2 are correct: 2026 is the ASEAN-India Year of Maritime Cooperation; EAS = 10 ASEAN states + Australia, China, India, Japan, NZ, South Korea, Russia, US (18). 3 is wrong: the ASEAN Secretariat is in Jakarta, Indonesia; the Philippines is only the 2026 ASEAN chair and host of the summits.",
+    "subject": "International Relations",
+    "theme": "Act East / ASEAN",
+    "micro_topic": "23rd ASEAN-India Summit, EAS, Manila",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "With reference to the Gaganyaan programme, consider the following statements:\n1. The first uncrewed test flight (G1) is planned on the human-rated HLVM3 launch vehicle from Sriharikota.\n2. The half-humanoid robot 'Vyommitra' is expected to fly on G1 to simulate human presence.\n3. The crewed mission envisages a three-member crew in a low-Earth orbit of about 400 km.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(d)",
+    "explanation": "All three are correct. ISRO's chairman said (reported 12 Nov 2026) G1 is scheduled for December 2026 with ~7,700 of 10,000 planned tests complete; remaining qualification runs to ~March 2027. Vyommitra is a half-humanoid; the crewed mission plans 3 crew at ~400 km for up to 3 days.",
+    "subject": "Science & Technology",
+    "theme": "Space",
+    "micro_topic": "Gaganyaan G1 uncrewed flight",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Supreme Court's recent ruling awarding Rs 30 lakh to Devilal Gond, who stayed in a Chhattisgarh jail for over seven years after his acquittal, consider the following statements:\n1. The Court held that the State's remissness violated the right to life and personal liberty under Article 21 and that monetary compensation was an appropriate remedy.\n2. The Court noted that India has no statute laying down principles for compensating wrongful incarceration, a gap flagged by the Law Commission's 277th Report.\n3. The Court directed all High Courts to frame binding guidelines on tracking release of acquitted prisoners.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "1 and 2 are correct. 3 is wrong: the Court only asked High Courts to CONSIDER issuing guidelines (like the Madhya Pradesh HC's after Sohan Singh @ Bablu, 2025) and a Criminal Justice Ecosystem; these are requests, not binding directions. Bench: Justices A.G. Masih and Sanjeev Sachdeva (16 Nov 2026).",
+    "subject": "Polity & Governance",
+    "theme": "Fundamental Rights",
+    "micro_topic": "Article 21 - compensation for wrongful incarceration",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "At COP31 in Antalya, India's Environment Ministry and the International Big Cat Alliance (IBCA) held a side event on big cats and climate mitigation. Consider the following statements:\n1. IBCA is focused on the seven big cat species: tiger, lion, leopard, snow leopard, puma, jaguar and cheetah.\n2. India's tiger reserves number 58, covering about 85,000 sq km, and India holds over 70% of the world's wild tigers.\n3. The National Tiger Conservation Authority is a constitutional body under Article 48A.\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 3 only",
+      "(c) 1 and 2 only",
+      "(d) 2 and 3 only"
+    ],
+    "answer": "(c)",
+    "explanation": "1 and 2 are correct (reported figures: 58 reserves, ~85,000 sq km, 3,682 tigers in 2022). 3 is wrong: the NTCA is a statutory body created by the 2006 amendment to the Wildlife (Protection) Act, 1972; Article 48A is a DPSP on protecting the environment and wildlife, not a body.",
+    "subject": "Environment",
+    "theme": "Wildlife conservation",
+    "micro_topic": "International Big Cat Alliance, Project Tiger, NTCA",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "Which one of the following Supreme Court cases first recognised the award of monetary compensation by the Court for violation of Article 21 in proceedings under Article 32?",
+    "options": [
+      "(a) Rudul Sah v. State of Bihar (1983)",
+      "(b) Maneka Gandhi v. Union of India (1978)",
+      "(c) Kesavananda Bharati v. State of Kerala (1973)",
+      "(d) A.K. Gopalan v. State of Madras (1950)"
+    ],
+    "answer": "(a)",
+    "explanation": "In Rudul Sah (1983), the Court awarded compensation to a man jailed 14 years after acquittal, establishing public-law compensation under Art 32; it was developed in Bhim Singh (1985) and Nilabati Behera (1993). Maneka Gandhi expanded Art 21 ('procedure established by law' must be fair, just, reasonable).",
+    "subject": "Polity & Governance",
+    "theme": "Fundamental Rights",
+    "micro_topic": "Public-law compensation (Rudul Sah)",
+    "nature": "Factual",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Which of the following is NOT correct about the Wholesale Price Index (WPI) in India?",
+    "options": [
+      "(a) It is compiled by the Office of the Economic Adviser in DPIIT.",
+      "(b) It tracks price changes at the level of the first bulk transaction.",
+      "(c) It includes the prices of services such as transport and education.",
+      "(d) Its major groups are primary articles, fuel and power, and manufactured products."
+    ],
+    "answer": "(c)",
+    "explanation": "WPI covers goods only; it excludes services (unlike the CPI, which has some services, and the GDP deflator, which is broad-based). It is compiled by the Office of the Economic Adviser, DPIIT, and has three major groups: primary articles, fuel & power, and manufactured products.",
+    "subject": "Economy",
+    "theme": "Inflation",
+    "micro_topic": "WPI vs CPI - coverage",
+    "nature": "Conceptual",
+    "difficulty": "Easy"
+  }
+]

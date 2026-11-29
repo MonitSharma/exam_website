@@ -1,0 +1,114 @@
+[
+  {
+    "question": "With reference to the Viability Gap Funding (VGF) scheme for grid-scale energy storage approved by the Union Cabinet in November 2026, consider the following statements: 1. The scheme targets 92 GWh of storage, of which the largest share is pumped hydro storage. 2. A mandatory 40% Domestic Content Requirement applies to battery energy storage projects. 3. Capacity is allocated to DISCOMs through nomination by the Ministry of Power. Which of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "60 of 92 GWh is pumped hydro (30 BESS, 2 emerging) and BESS has a 40% DCR; allocation is by tariff-based competitive bidding to DISCOMs, not nomination.",
+    "subject": "Environment",
+    "theme": "Energy transition",
+    "micro_topic": "VGF scheme for grid-scale energy storage",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Capex Support Scheme for critical mineral processing approved in November 2026, which one of the following is correct?",
+    "options": [
+      "(a) It is implemented by the Ministry of New and Renewable Energy and covers lithium brines.",
+      "(b) It provides a 30% capital subsidy for four plants — two lithium and two nickel.",
+      "(c) Beneficiaries are selected on a first-come-first-served basis.",
+      "(d) It replaces the National Critical Mineral Mission."
+    ],
+    "answer": "(b)",
+    "explanation": "Ministry of Mines scheme (₹2,814 cr): 30% capex subsidy for two lithium (≥30 kt) and two nickel (≥50 kt) plants; brines are excluded; selection by competitive bidding on least subsidy sought; it complements NCMM.",
+    "subject": "Economy",
+    "theme": "Critical minerals",
+    "micro_topic": "Capex support for lithium and nickel processing",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to the Fast Track Special Courts (FTSC) scheme extended till 2031, consider the following statements: 1. It is a Centrally Sponsored Scheme and the Centre's share is funded through the Nirbhaya Fund. 2. It targets up to 850 courts, including exclusive POCSO courts. 3. It was first launched in 2019 following the Criminal Law (Amendment) Act, 2018. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(d)",
+    "explanation": "All three hold: CSS with Centre's ₹2,353 cr share from the Nirbhaya Fund, target up to 850 courts including POCSO courts, launched Oct 2019 after the 2018 amendment.",
+    "subject": "Polity & Governance",
+    "theme": "Judicial reforms",
+    "micro_topic": "Fast Track Special Courts scheme",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Under the Industrial Relations Code, which came into force along with the other Labour Codes on 21 November 2025, the threshold of workers above which prior government permission is required for layoff, retrenchment or closure was raised from",
+    "options": [
+      "(a) 50 to 100",
+      "(b) 100 to 300",
+      "(c) 100 to 500",
+      "(d) 300 to 500"
+    ],
+    "answer": "(b)",
+    "explanation": "The Industrial Relations Code raised the prior-permission threshold from 100 to 300 workers.",
+    "subject": "Society",
+    "theme": "Labour reforms",
+    "micro_topic": "Labour Codes — layoff threshold",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "A recent McKinsey Global Institute report, as reported in November 2026, identifies four maritime chokepoints with no viable sea alternative. Which one of the following is NOT among them?",
+    "options": [
+      "(a) Strait of Hormuz",
+      "(b) Bosporus",
+      "(c) Danish Straits",
+      "(d) Strait of Malacca"
+    ],
+    "answer": "(d)",
+    "explanation": "The four are Hormuz, Bosporus, Bohai Strait and Danish Straits; Malacca is not listed among them.",
+    "subject": "International Relations",
+    "theme": "Maritime security",
+    "micro_topic": "Maritime chokepoints and trade",
+    "nature": "Current Affairs",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "The Strait of Hormuz connects which of the following water bodies?",
+    "options": [
+      "(a) Red Sea and Gulf of Aden",
+      "(b) Persian Gulf and Gulf of Oman",
+      "(c) Mediterranean Sea and Black Sea",
+      "(d) Arabian Sea and Bay of Bengal"
+    ],
+    "answer": "(b)",
+    "explanation": "Hormuz links the Persian Gulf with the Gulf of Oman (Arabian Sea), lying between Iran and Oman.",
+    "subject": "Geography",
+    "theme": "Straits and canals",
+    "micro_topic": "Strait of Hormuz",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Under the Seventh Schedule of the Constitution of India, 'Trade unions; industrial and labour disputes' fall under the",
+    "options": [
+      "(a) Union List",
+      "(b) State List",
+      "(c) Concurrent List",
+      "(d) Residuary powers of Parliament"
+    ],
+    "answer": "(c)",
+    "explanation": "Entry 22 of the Concurrent List (List III); Entries 23–24 cover social security and labour welfare.",
+    "subject": "Polity & Governance",
+    "theme": "Centre-State relations",
+    "micro_topic": "Seventh Schedule — labour subjects",
+    "nature": "Conceptual",
+    "difficulty": "Moderate"
+  }
+]

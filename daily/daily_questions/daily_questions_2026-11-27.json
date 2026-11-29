@@ -1,0 +1,114 @@
+[
+ {
+  "question": "With reference to the US Trade Representative's proposed Section 301 action announced on 25 November 2026, consider the following statements:\n1. It relates to 'structural excess capacity' in the manufacturing sectors of 14 economies, including India.\n2. The proposed additional tariff on Indian goods is up to 25%, which could reportedly be capped at 17% if India and the US conclude a trade deal.\n3. The additional tariffs on Indian goods are already in force.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "(a) 1 only",
+   "(b) 1 and 2 only",
+   "(c) 2 and 3 only",
+   "(d) 1, 2 and 3"
+  ],
+  "answer": "(b)",
+  "explanation": "USTR made affirmative determinations and PROPOSED tariffs (up to 25% on India; 17% with a deal). They are proposals, not in force, so statement 3 is wrong.",
+  "subject": "International Relations",
+  "theme": "India-US trade",
+  "micro_topic": "US Section 301 excess-capacity tariffs",
+  "nature": "Current Affairs",
+  "difficulty": "Easy"
+ },
+ {
+  "question": "In Twinstar Technologies Ltd. v. Bank of Maharashtra (Videocon insolvency, 16 November 2026), the Supreme Court held that:",
+  "options": [
+   "(a) the Committee of Creditors becomes functus officio once it approves a resolution plan",
+   "(b) the Committee of Creditors is not an adjudicatory authority and can revisit its decision if the plan's approval is set aside on appeal",
+   "(c) the NCLAT has no power to remand a resolution plan to the Committee of Creditors",
+   "(d) foreign oil and gas assets held through subsidiaries are assets of the corporate debtor"
+  ],
+  "answer": "(b)",
+  "explanation": "The Court held the CoC is not functus officio after approving a plan; it continues until implementation or liquidation and may revisit if approval is set aside. NCLAT's remand was upheld (with guardrails) and subsidiaries' foreign assets are not the corporate debtor's assets.",
+  "subject": "Economy",
+  "theme": "Insolvency regime",
+  "micro_topic": "IBC: Committee of Creditors",
+  "nature": "Current Affairs",
+  "difficulty": "Moderate"
+ },
+ {
+  "question": "As per the Ministry of Home Affairs' account of the end of Left-Wing Extremism (reported November 2026), which one of the following is correct?",
+  "options": [
+   "(a) LWE violence peaked in 2014 with 1,936 incidents",
+   "(b) The number of 'most affected' districts fell from 35 to 10",
+   "(c) LWE-affected districts fell from 126 in 2014 to zero by March-April 2026",
+   "(d) No funds under the Security Related Expenditure (SRE) scheme have been released since 2014-15"
+  ],
+  "answer": "(c)",
+  "explanation": "MHA says LWE-affected districts fell from 126 (2014) to zero and 'most affected' districts from 35 to zero. Violence peaked in 2010 (1,936 incidents, 1,005 fatalities), and SRE funds of Rs 3,877.98 crore have been released since 2014-15. These are government figures.",
+  "subject": "Internal Security",
+  "theme": "Left-wing extremism",
+  "micro_topic": "LWE trends and government claims",
+  "nature": "Current Affairs",
+  "difficulty": "Moderate"
+ },
+ {
+  "question": "With reference to India's dairy sector and National Milk Day (26 November), consider the following statements:\n1. White Revolution 2.0 aims to set up 75,000 new dairy cooperative societies by 2028-29 and is implemented by the Ministry of Cooperation with NDDB.\n2. India's milk production in 2024-25 was about 247.87 million tonnes, roughly one-fourth of world output.\n3. Rajasthan is the largest milk-producing State, followed by Uttar Pradesh.\nWhich of the statements given above are correct?",
+  "options": [
+   "(a) 1 and 2 only",
+   "(b) 2 and 3 only",
+   "(c) 1 and 3 only",
+   "(d) 1, 2 and 3"
+  ],
+  "answer": "(a)",
+  "explanation": "Uttar Pradesh (15.66%) is first and Rajasthan (14.82%) second in 2024-25, so statement 3 is reversed. Statements 1 and 2 match the PIB backgrounder.",
+  "subject": "Agriculture",
+  "theme": "Dairy and cooperatives",
+  "micro_topic": "White Revolution 2.0, milk production",
+  "nature": "Current Affairs",
+  "difficulty": "Moderate"
+ },
+ {
+  "question": "With reference to Kashi Tamil Sangamam 5.0 (28 November-12 December 2026), consider the following statements:\n1. Its theme is centred on the Thirukkural.\n2. The Thirukkural is attributed to the poet Kamban.\n3. The Ministry of Education, with IIT Madras and BHU among the nodal bodies, is involved in organising it.\nWhich of the statements given above are correct?",
+  "options": [
+   "(a) 1 only",
+   "(b) 1 and 2",
+   "(c) 1 and 3",
+   "(d) 2 and 3"
+  ],
+  "answer": "(c)",
+  "explanation": "The theme is 'Thirukkural Payilvom'. The Thirukkural is attributed to Thiruvalluvar (Kamban wrote the Tamil Ramayana). IIT Madras and BHU are among the nodal bodies under the Ministry of Education.",
+  "subject": "Art & Culture",
+  "theme": "Cultural diplomacy and Tamil heritage",
+  "micro_topic": "Kashi Tamil Sangamam, Thirukkural",
+  "nature": "Current Affairs",
+  "difficulty": "Easy"
+ },
+ {
+  "question": "The 97th Constitutional Amendment Act, 2011 relating to cooperative societies:",
+  "options": [
+   "(a) added Article 43B as a Fundamental Right",
+   "(b) was passed as part of the 73rd Amendment package for Panchayats",
+   "(c) was upheld in full by the Supreme Court in Union of India v. Rajendra N. Shah (2021) for all State cooperatives",
+   "(d) made the right to form cooperative societies a fundamental right under Article 19(1)(c) and added Article 43B and Part IX-B"
+  ],
+  "answer": "(d)",
+  "explanation": "The 97th Amendment added 'cooperative societies' to Article 19(1)(c), the DPSP Article 43B and Part IX-B. In Rajendra N. Shah (2021) the SC struck down the Part IX-B provisions as applied to State cooperatives for lack of ratification by half the States, retaining them for multi-state societies.",
+  "subject": "Polity & Governance",
+  "theme": "Cooperative federalism",
+  "micro_topic": "97th Amendment, Art 43B",
+  "nature": "Factual",
+  "difficulty": "Moderate"
+ },
+ {
+  "question": "In Nandini Sundar v. State of Chhattisgarh (2011), the Supreme Court:",
+  "options": [
+   "(a) upheld the use of Special Police Officers (SPOs) against Maoists",
+   "(b) declared Salwa Judum and the appointment of tribal youth as SPOs for counter-insurgency illegal and unconstitutional",
+   "(c) banned all paramilitary deployment in Bastar",
+   "(d) laid down guidelines on the Forest Rights Act, 2006"
+  ],
+  "answer": "(b)",
+  "explanation": "The Court held that arming poorly trained tribal youth as SPOs violated Articles 14 and 21 and ordered Salwa Judum disbanded.",
+  "subject": "Internal Security",
+  "theme": "Left-wing extremism",
+  "micro_topic": "Salwa Judum judgment",
+  "nature": "Factual",
+  "difficulty": "Hard"
+ }
+]

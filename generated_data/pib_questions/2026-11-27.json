@@ -1,0 +1,50 @@
+[
+  {
+    "question": "With reference to the National Biodiversity Authority (NBA), consider:\n1. It is a statutory body established under the Biological Diversity Act, 2002.\n2. It is headquartered at Chennai.\n3. The Nagoya Protocol, which underpins access and benefit sharing, is a protocol to the UNFCCC.\nWhich of the statements is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "NBA is statutory under the BD Act 2002, HQ Chennai; the Nagoya Protocol supplements the CBD, not the UNFCCC.",
+    "subject": "Environment",
+    "theme": "Biodiversity governance",
+    "micro_topic": "NBA and ABS benefit sharing",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Under the Prohibition of Child Marriage Act, 2006, consider:\n1. The minimum age of marriage is 18 years for females and 21 years for males.\n2. Child Marriage Prohibition Officers are appointed by the State Government.\n3. A child marriage is void ab initio.\nWhich of the statements is/are correct?",
+    "options": [
+      "(a) 1 and 2 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(a)",
+    "explanation": "Ages 18/21 and State-appointed CMPOs are correct; child marriages are voidable at the option of the child party, not void ab initio.",
+    "subject": "Society",
+    "theme": "Women & child",
+    "micro_topic": "Prohibition of Child Marriage Act 2006",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Consider the following statements:\n1. Rice is predominantly a kharif crop, while wheat is predominantly a rabi crop in India.\n2. Advance estimates of crop production are compiled by the Directorate of Economics and Statistics of the Ministry of Agriculture and Farmers Welfare.\n3. The Minimum Support Price is fixed by the Commission for Agricultural Costs and Prices.\nWhich of the statements is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "CACP only recommends MSP; the CCEA approves it. Statements 1 and 2 are correct.",
+    "subject": "Agriculture",
+    "theme": "Crop production statistics",
+    "micro_topic": "Advance estimates and MSP",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]

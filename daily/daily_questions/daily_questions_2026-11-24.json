@@ -1,0 +1,98 @@
+[
+  {
+    "question": "With reference to the New START treaty, consider: 1. It was signed in Prague in 2010 between the US and Russia. 2. It capped each side at 1,550 deployed strategic warheads. 3. It also placed binding limits on China's arsenal. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 2 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "1 and 2 are correct; New START bound only the US and Russia, not China. It lapsed in Feb 2026.",
+    "subject": "International Relations",
+    "theme": "Nuclear arms control",
+    "micro_topic": "New START lapse",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "With reference to the Small Hydro Power (SHP) Development Scheme for FY 2026-27 to FY 2030-31, consider: 1. It has an outlay of about Rs 2,584 crore. 2. It targets about 1,500 MW of new capacity. 3. It covers hydro projects of up to 100 MW. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 and 3 only",
+      "(c) 1 and 2 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(c)",
+    "explanation": "Outlay ~Rs 2,584 crore and ~1,500 MW target are correct; SHP means projects up to 25 MW.",
+    "subject": "Environment",
+    "theme": "Renewable energy",
+    "micro_topic": "Small hydro power scheme",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "The proposal to rename West Bengal as 'Paschim Banga' is in the news. Under the Constitution of India, which one of the following is correct?",
+    "options": [
+      "(a) A law renaming a State is a constitutional amendment under Article 368 needing a special majority.",
+      "(b) A Bill under Article 3 can be introduced only on the President's recommendation, who refers it to the State Legislature for its views, which are not binding on Parliament.",
+      "(c) A resolution of the State Legislature alone is sufficient to change the State's name.",
+      "(d) Such a Bill can be introduced only after the State Legislature passes it by a two-thirds majority."
+    ],
+    "answer": "(b)",
+    "explanation": "Art 3 Bill needs presidential recommendation and reference to the State legislature; its views are not binding. Art 4 says such laws are not Art 368 amendments.",
+    "subject": "Polity & Governance",
+    "theme": "Federalism",
+    "micro_topic": "Renaming of States - Article 3",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "With reference to India's crude oil import dependence, as reported in 2026, consider: 1. It reached a record of about 88.7% in 2025-26 (provisional). 2. Domestic crude output fell from 29.7 MMT in 2021-22 to 28.0 MMT in 2025-26. 3. Net domestic natural gas production fell every year over the same period. Which of the statements given above are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1 and 2 only"
+    ],
+    "answer": "(d)",
+    "explanation": "1 and 2 are per the Rajya Sabha reply (27 Jul 2026). Gas output rose overall, peaking in 2023-24, so 3 is wrong.",
+    "subject": "Economy",
+    "theme": "Energy security",
+    "micro_topic": "Crude oil import dependence",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Laws made under Articles 2 and 3 are not to be deemed amendments of the Constitution for the purposes of Article 368 by virtue of which one of the following Articles?",
+    "options": [
+      "(a) Article 2",
+      "(b) Article 4",
+      "(c) Article 5",
+      "(d) Article 3"
+    ],
+    "answer": "(b)",
+    "explanation": "Article 4 provides that laws under Articles 2 and 3 are not Art 368 amendments and are passed by simple majority.",
+    "subject": "Polity & Governance",
+    "theme": "Union and its territory",
+    "micro_topic": "Articles 1-4",
+    "nature": "Factual",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which one of the following is correct about India's Hydrocarbon Exploration and Licensing Policy (HELP)?",
+    "options": [
+      "(a) It retained the Production Sharing Contract with cost recovery of NELP.",
+      "(b) It introduced a uniform licence for all hydrocarbons, a revenue-sharing model and Open Acreage Licensing.",
+      "(c) It restricted exploration blocks to state-owned companies.",
+      "(d) It fixed administered prices for all domestic gas."
+    ],
+    "answer": "(b)",
+    "explanation": "HELP (2016) replaced PSC/cost recovery with revenue sharing, one licence for all hydrocarbons, OALP and marketing/pricing freedom.",
+    "subject": "Economy",
+    "theme": "Energy security",
+    "micro_topic": "HELP and OALP",
+    "nature": "Conceptual",
+    "difficulty": "Hard"
+  }
+]

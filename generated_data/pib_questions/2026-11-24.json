@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Consider the following about the NCS ONE portal launched in November 2026:\n1. It is an open-network platform linking job-seeker apps, employer apps and state employment portals.\n2. It is administered by the Ministry of Skill Development and Entrepreneurship.\n3. The Occupational Shortage Index launched with it measures demand–supply gaps across occupations.\nWhich is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 1 and 3 only",
+      "(c) 2 and 3 only",
+      "(d) 1, 2 and 3"
+    ],
+    "answer": "(b)",
+    "explanation": "NCS ONE is run by the Ministry of Labour & Employment (National Career Service), not MSDE; statements 1 and 3 are correct.",
+    "subject": "Economy",
+    "theme": "Employment & Labour",
+    "micro_topic": "NCS ONE portal and Occupational Shortage Index",
+    "nature": "Current Affairs",
+    "difficulty": "Moderate"
+  },
+  {
+    "question": "Under the Small Hydro Power Development Scheme 2026-27 to 2030-31, which Union Ministry deals with hydro projects up to 25 MW capacity?",
+    "options": [
+      "(a) Ministry of Power",
+      "(b) Ministry of Jal Shakti",
+      "(c) Ministry of New and Renewable Energy",
+      "(d) Ministry of Environment, Forest and Climate Change"
+    ],
+    "answer": "(c)",
+    "explanation": "Small hydro up to 25 MW is under MNRE; larger hydro projects fall under the Ministry of Power.",
+    "subject": "Economy",
+    "theme": "Energy",
+    "micro_topic": "Small hydro power",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "The UMEED central portal, referred to in the context of Waqf Day celebrations, relates to the management of Waqf properties under which Ministry?",
+    "options": [
+      "(a) Ministry of Law and Justice",
+      "(b) Ministry of Minority Affairs",
+      "(c) Ministry of Housing and Urban Affairs",
+      "(d) Ministry of Social Justice and Empowerment"
+    ],
+    "answer": "(b)",
+    "explanation": "The UMEED portal for Waqf property registration and management is run by the Ministry of Minority Affairs.",
+    "subject": "Polity & Governance",
+    "theme": "Governance",
+    "micro_topic": "Waqf management and UMEED portal",
+    "nature": "Current Affairs",
+    "difficulty": "Easy"
+  }
+]
