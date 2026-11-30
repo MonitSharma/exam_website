@@ -51,7 +51,7 @@ jobs:
     if: github.event_name != 'pull_request'
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry1.outputs.page_url || steps.deployment_retry2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -62,5 +62,27 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
+      # GitHub's artifact API is eventually consistent: deploy-pages sometimes
+      # looks up the just-uploaded "github-pages" artifact before it is listed
+      # and fails with 'No artifacts named "github-pages" were found' (seen on
+      # 25 Nov and 30 Nov 2026). A short settle delay plus two spaced retries
+      # absorbs that without masking a real failure — the last attempt still
+      # fails the job.
+      - name: Let the Pages artifact become visible
+        run: sleep 15
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - id: deployment_retry1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before final deploy attempt
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry1.outcome == 'failure'
+        run: sleep 90
+      - id: deployment_retry2
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry1.outcome == 'failure'
         uses: actions/deploy-pages@v5
