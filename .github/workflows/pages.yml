@@ -4,12 +4,11 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Manual "Run workflow" button in the Actions tab, for a redeploy on demand.
+  # No nightly schedule: every push to main already deploys, so a cron run only
+  # rebuilt the same commit. Days with missing or partial content are fine —
+  # the manifest is rebuilt from whatever files are committed.
   workflow_dispatch:
-  # Rebuild + redeploy in the cloud every day at 01:00 UTC (~06:30 IST), so the
-  # live site always reflects the latest committed content even if no push
-  # happened to trigger a deploy that day.
-  schedule:
-    - cron: '0 1 * * *'
 
 permissions:
   contents: read
